@@ -22,5 +22,5 @@ import '../whats_new/whats_new.dart';
 part 'controller/splash_screen_controller.dart';
 part 'controller/splash_screen_state.dart';
 part 'screen/splash_screen.dart';
-part 'screen/widgets/alheekmah_and_loading.dart';
+part 'screen/widgets/app_logo_and_loading.dart';
 part 'screen/widgets/logo_and_title.dart';

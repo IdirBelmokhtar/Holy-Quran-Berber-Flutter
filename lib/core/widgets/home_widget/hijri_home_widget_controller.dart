@@ -22,7 +22,7 @@ class HijriHomeWidgetController extends GetxController {
 
   // Widget IDs for Android
   static const String androidWidgetName = 'HijriCalendarWidget';
-  static const String groupId = 'group.com.alquranalkareem.widget';
+  static const String groupId = 'group.com.quran.berber.widget';
 
   @override
   void onInit() {

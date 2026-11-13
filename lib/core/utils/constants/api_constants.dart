@@ -7,20 +7,22 @@ class ApiConstants {
   static const surahUrl4 = "https://server6.mp3quran.net/";
   static const surahUrl5 = "https://server11.mp3quran.net/";
   static const downloadAppUrl =
-      "https://alheekmahlib.github.io/alheekmahlib/#/download/quran";
+      "https://holy-quran-tamazight.web.app";
 
-  // ملاحظة: للوصول المباشر للملفات الخام في GitHub نستخدم raw.githubusercontent.com لتفادي صفحات HTML البطيئة.
+  // Note: For direct access to raw files on GitHub we use raw.githubusercontent.com to avoid slow HTML pages.
   static const baseUrl = "https://raw.githubusercontent.com/";
   static const String notificationsUrl =
-      'alheekmahlib/thegarlanded/master/noti.json';
+      'IdirBelmokhtar/Holy-Quran-Berber-Flutter/main/assets/app_icon.png';
   static const String ourAppsUrl =
-      'alheekmahlib/thegarlanded/master/ourApps.json';
+      'IdirBelmokhtar/Holy-Quran-Berber-Flutter/main/assets/app_icon.png';
   static const String appUrl =
-      'https://alheekmahlib.github.io/alheekmahlib/#/download/quran';
+      'https://holy-quran-tamazight.web.app';
   static const String downloadAppsUrl =
-      'https://alheekmahlib.github.io/alheekmahlib/#/download/';
+      'https://holy-quran-tamazight.web.app';
   static const String quranShareUrl =
-      'https://alheekmahlib.github.io/alheekmahlib/#/quran?page=';
+      'https://holy-quran-tamazight.web.app/#/quran?page=';
   static const String berberTranslateUrlAssets = 
       'https://holy-quran-tamazight.web.app/assets/';
+  static const String tafsirBooksUrl =
+      'https://raw.githubusercontent.com/alheekmahlib/Tafsir_books/main/';
 }

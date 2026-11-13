@@ -146,7 +146,7 @@ class SettingsList extends StatelessWidget {
           _buildSettingsItem(
             context,
             icon: customSvgWithColor(
-              SvgPath.svgAlheekmahLogo,
+              SvgPath.svgAppLogo,
               width: 50.0,
               color: Get.theme.colorScheme.primary,
             ),

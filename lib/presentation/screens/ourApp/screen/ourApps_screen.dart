@@ -63,7 +63,7 @@ class OurApps extends StatelessWidget {
               const Spacer(),
               Padding(
                 padding: const EdgeInsets.only(bottom: 32.0),
-                child: customSvgWithColor(SvgPath.svgAlheekmahLogo,
+                child: customSvgWithColor(SvgPath.svgAppLogo,
                     width: 80.0.w, color: Get.theme.colorScheme.primary),
               ),
             ],
@@ -83,7 +83,7 @@ class OurApps extends StatelessWidget {
                       padding: context.customOrientation(
                           const EdgeInsets.symmetric(vertical: 40.0).r,
                           const EdgeInsets.symmetric(vertical: 32.0).r),
-                      child: customSvgWithColor(SvgPath.svgAlheekmahLogo,
+                      child: customSvgWithColor(SvgPath.svgAppLogo,
                           width: 80.0.w, color: Get.theme.colorScheme.surface),
                     ),
                   ],

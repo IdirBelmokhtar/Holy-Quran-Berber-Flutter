@@ -89,13 +89,13 @@ BEGIN
     BEGIN
         BLOCK "040904e4"
         BEGIN
-            VALUE "CompanyName", "com.alheekmah.alquranalkareem.alquranalkareem" "\0"
-            VALUE "FileDescription", "alquranalkareem" "\0"
+            VALUE "CompanyName", "com.quran.berber" "\0"
+            VALUE "FileDescription", "quran_berber" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "alquranalkareem" "\0"
-            VALUE "LegalCopyright", "Copyright (C) 2023 com.alheekmah.alquranalkareem.alquranalkareem. All rights reserved." "\0"
-            VALUE "OriginalFilename", "alquranalkareem.exe" "\0"
-            VALUE "ProductName", "alquranalkareem" "\0"
+            VALUE "InternalName", "quran_berber" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2023 com.quran.berber. All rights reserved." "\0"
+            VALUE "OriginalFilename", "quran_berber.exe" "\0"
+            VALUE "ProductName", "quran_berber" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

@@ -1,4 +1,4 @@
-import 'package:alquranalkareem/presentation/screens/quran_page/quran.dart';
+import 'package:quran_berber/presentation/screens/quran_page/quran.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:gap/gap.dart';

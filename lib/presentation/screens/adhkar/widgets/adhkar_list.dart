@@ -1,7 +1,7 @@
 import 'dart:developer';
 
-import 'package:alquranalkareem/core/utils/constants/extensions/alignment_rotated_extension.dart';
-import 'package:alquranalkareem/core/utils/constants/extensions/bottom_sheet_extension.dart';
+import 'package:quran_berber/core/utils/constants/extensions/alignment_rotated_extension.dart';
+import 'package:quran_berber/core/utils/constants/extensions/bottom_sheet_extension.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_staggered_animations/flutter_staggered_animations.dart';
 import 'package:gap/gap.dart';

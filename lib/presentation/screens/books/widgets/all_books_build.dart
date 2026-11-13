@@ -1,4 +1,4 @@
-import 'package:alquranalkareem/presentation/screens/books/widgets/book_cover_widget.dart';
+import 'package:quran_berber/presentation/screens/books/widgets/book_cover_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 

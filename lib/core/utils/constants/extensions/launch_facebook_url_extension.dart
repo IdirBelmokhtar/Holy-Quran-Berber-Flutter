@@ -1,7 +1,7 @@
 import 'package:url_launcher/url_launcher.dart';
 
-extension LaunchAlheekmahUrlExtension on void {
-  Future<void> launchAlheekmahUrl() async {
+extension LaunchFacebookUrlExtension on void {
+  Future<void> launchFacebookUrl() async {
     String uri = 'https://www.facebook.com/idir.belmokhtar/';
     if (await canLaunchUrl(Uri.parse(uri))) {
       await launchUrl(Uri.parse(uri));

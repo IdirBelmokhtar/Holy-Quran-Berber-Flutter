@@ -5,10 +5,10 @@
 // 'flutter create' template.
 
 // The application's name. By default this is also the title of the Flutter window.
-PRODUCT_NAME = alquranalkareem
+PRODUCT_NAME = quran_berber
 
 // The application's bundle identifier
-PRODUCT_BUNDLE_IDENTIFIER = com.alheekmah.alquranalkareem.alquranalkareem
+PRODUCT_BUNDLE_IDENTIFIER = com.quran.berber
 
 // The copyright displayed in application information
-PRODUCT_COPYRIGHT = Copyright © 2024 com.alheekmah.alquranalkareem. All rights reserved.
+PRODUCT_COPYRIGHT = Copyright © 2024 com.quran.berber. All rights reserved.

@@ -16,7 +16,7 @@ Simple flat structure with 3 files — no separate controller or state managemen
 
 ## Key Dependencies
 - **Extensions**: `alignment_rotated_extension`, `svg_extensions`, `extensions` (from `core/utils/constants/extensions/`)
-- **Extensions for actions**: `contact_us_extension`, `launch_alheekmah_url_extension`, `share_app_extension`
+- **Extensions for actions**: `contact_us_extension`, `launch_facebook_url_extension`, `share_app_extension`
 - **Widgets**: `ContainerWithBorder` (from `core/widgets/`)
 - **Localization**: GetX `.tr` for all strings
 - **SVG**: `SvgPath.svgSplashIcon`, `SvgPath.svgSplashIconS`

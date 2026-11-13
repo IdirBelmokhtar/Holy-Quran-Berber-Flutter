@@ -4,13 +4,14 @@ import 'dart:io';
 
 import 'package:flutter/foundation.dart' show kIsWeb;
 
-import 'package:alquranalkareem/core/utils/constants/extensions/custom_error_snackBar.dart';
+import 'package:quran_berber/core/utils/constants/extensions/custom_error_snackBar.dart';
 import 'package:dio/dio.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:get/get.dart';
 import 'package:path_provider/path_provider.dart';
 
 import '/presentation/screens/books/controller/extensions/books_storage_getters.dart';
+import '../../../../core/utils/constants/api_constants.dart';
 import '../../../../core/services/connectivity_service.dart';
 import '../../quran_page/widgets/search/search_extensions/highlight_extension.dart';
 import '../data/models/books_model.dart';
@@ -78,7 +79,7 @@ class BooksController extends GetxController {
         state.downloading[bookNumber] = true;
         state.downloadProgress[bookNumber] = 0.0;
         var response = await Dio().get(
-          'https://raw.githubusercontent.com/alheekmahlib/Tafsir_books/main/$bookNumber.json',
+          '${ApiConstants.tafsirBooksUrl}$bookNumber.json',
           options: Options(responseType: ResponseType.stream),
           onReceiveProgress: (received, total) {
             if (total != -1) {

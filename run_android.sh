@@ -1,6 +1,7 @@
 #!/bin/bash
 # ──────────────────────────────────────────────────────
-#  ./run_android.sh — Run Flutter app on Android
+#  ./run_android.sh [flutter run options]
+#  Prepare translation assets and launch Flutter on the selected device.
 #
 #  Moves large Kabyle translation assets out of assets/
 #  so they are NOT bundled into the APK.
@@ -42,7 +43,7 @@ sed -i '' 's|^    - assets/data/translate_kabyle_voix_hafs/|    # - assets/data/
 sed -i '' 's|^    - assets/data/translate_kabyle_image_hafs/|    # - assets/data/translate_kabyle_image_hafs/|' pubspec.yaml
 echo "✅ pubspec.yaml updated (translation paths commented out)"
 
-# ── Run on Android ──
+# ── Run Flutter on the selected device ──
 echo ""
-echo "🚀 Running Flutter on Android..."
-flutter run
+echo "🚀 Running Flutter..."
+flutter run "$@"

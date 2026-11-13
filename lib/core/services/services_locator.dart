@@ -138,7 +138,7 @@ class ServicesLocator {
       //         builder: () => AudioPlayerHandler(),
       //         config: const AudioServiceConfig(
       //           androidNotificationChannelId:
-      //               'com.alheekmah.alquranalkareem.alquranalkareem',
+      //               'com.quran.berber',
       //           androidNotificationChannelName: 'Audio playback',
       //           androidNotificationOngoing: true,
       //         ),
@@ -149,7 +149,7 @@ class ServicesLocator {
     // if (Platform.isIOS) {
     // await AudioService.init(
     //   androidNotificationChannelId:
-    //       'com.alheekmah.alquranalkareem.alquranalkareem',
+    //       'com.quran.berber',
     //   androidNotificationChannelName: 'Audio playback',
     //   androidNotificationOngoing: true,
     // );

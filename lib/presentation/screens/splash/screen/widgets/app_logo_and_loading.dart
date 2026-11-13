@@ -1,7 +1,7 @@
 part of '../../splash.dart';
 
-class AlheekmahAndLoading extends StatelessWidget {
-  const AlheekmahAndLoading({super.key});
+class AppLogoAndLoading extends StatelessWidget {
+  const AppLogoAndLoading({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -11,7 +11,7 @@ class AlheekmahAndLoading extends StatelessWidget {
         alignment: Alignment.center,
         children: [
           SvgPicture.asset(
-            'assets/svg/alheekmah_logo.svg',
+            'assets/svg/splash_icon.svg',
             colorFilter: ColorFilter.mode(
                 Theme.of(context).colorScheme.primaryContainer,
                 BlendMode.srcIn),

@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:alquranalkareem/core/utils/constants/extensions/alignment_rotated_extension.dart';
+import 'package:quran_berber/core/utils/constants/extensions/alignment_rotated_extension.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 

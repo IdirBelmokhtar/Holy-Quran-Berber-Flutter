@@ -33,7 +33,7 @@ class SplashScreen extends StatelessWidget {
               // Bottom branding
               const Align(
                 alignment: Alignment.bottomCenter,
-                child: AlheekmahAndLoading(),
+                child: AppLogoAndLoading(),
               ),
               // Decorative background icon
               Align(

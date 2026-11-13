@@ -3,7 +3,7 @@ import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:get/get.dart';
 
 import '/core/utils/constants/extensions/contact_us_extension.dart';
-import '/core/utils/constants/extensions/launch_alheekmah_url_extension.dart';
+import '/core/utils/constants/extensions/launch_facebook_url_extension.dart';
 import '/core/utils/constants/extensions/launch_linkedin_url_extension.dart';
 import '/core/utils/constants/extensions/launch_whatsapp_url_extension.dart';
 import '/core/utils/constants/extensions/share_app_extension.dart';
@@ -77,7 +77,7 @@ class UserOptions extends StatelessWidget {
             ),
             const Divider(),
             InkWell(
-              onTap: () => launchAlheekmahUrl(),
+              onTap: () => launchFacebookUrl(),
               child: Row(
                 children: [
                   FaIcon(

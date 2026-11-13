@@ -5,9 +5,9 @@
 // gestures. You can also use WidgetTester to find child widgets in the widget
 // tree, read text, and verify that the values of widget properties are correct.
 
-import 'package:alquranalkareem/core/services/languages/dependency_inj.dart'
+import 'package:quran_berber/core/services/languages/dependency_inj.dart'
     as dep;
-import 'package:alquranalkareem/myApp.dart';
+import 'package:quran_berber/myApp.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 

@@ -1,4 +1,4 @@
-import 'package:alquranalkareem/core/utils/constants/extensions/custom_error_snackBar.dart';
+import 'package:quran_berber/core/utils/constants/extensions/custom_error_snackBar.dart';
 import 'package:drift/drift.dart' as drift;
 import 'package:get/get.dart';
 

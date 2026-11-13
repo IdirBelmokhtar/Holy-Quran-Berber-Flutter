@@ -1,5 +1,5 @@
-import 'package:alquranalkareem/core/utils/constants/extensions/text_span_extension.dart';
-import 'package:alquranalkareem/presentation/controllers/general/general_controller.dart';
+import 'package:quran_berber/core/utils/constants/extensions/text_span_extension.dart';
+import 'package:quran_berber/presentation/controllers/general/general_controller.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:quran_library/quran.dart';

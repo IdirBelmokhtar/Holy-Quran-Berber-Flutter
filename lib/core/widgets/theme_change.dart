@@ -1,4 +1,4 @@
-import 'package:alquranalkareem/core/utils/constants/extensions/svg_extensions.dart';
+import 'package:quran_berber/core/utils/constants/extensions/svg_extensions.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';

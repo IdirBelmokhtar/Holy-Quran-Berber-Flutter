@@ -16,7 +16,7 @@ splash/
     ├── splash_screen.dart               # SplashScreen widget (part)
     └── widgets/
         ├── logo_and_title.dart          # Logo + title widget (part)
-        └── alheekmah_and_loading.dart   # Loading indicator widget (part)
+        └── app_logo_and_loading.dart   # Loading indicator widget (part)
 ```
 
 ## Controller: `SplashScreenController`

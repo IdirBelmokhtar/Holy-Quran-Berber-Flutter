@@ -11,7 +11,7 @@ class UiHelper {
     minLaunches: 7,
     remindDays: 15,
     remindLaunches: 20,
-    googlePlayIdentifier: 'com.alheekmah.alquranalkareem.alquranalkareem',
+    googlePlayIdentifier: 'com.quran.berber',
     appStoreIdentifier: '1500153222',
   );
 

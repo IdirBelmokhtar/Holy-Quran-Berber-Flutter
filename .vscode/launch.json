@@ -11,18 +11,18 @@
         "program": "lib/main.dart"
     },
         {
-            "name": "alquranalkareem",
+            "name": "quran_berber",
             "request": "launch",
             "type": "dart"
         },
         {
-            "name": "alquranalkareem (profile mode)",
+            "name": "quran_berber (profile mode)",
             "request": "launch",
             "type": "dart",
             "flutterMode": "profile"
         },
         {
-            "name": "alquranalkareem (release mode)",
+            "name": "quran_berber (release mode)",
             "request": "launch",
             "type": "dart",
             "flutterMode": "release"

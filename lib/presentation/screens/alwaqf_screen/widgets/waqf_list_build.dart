@@ -1,4 +1,4 @@
-import 'package:alquranalkareem/core/utils/constants/extensions/alignment_rotated_extension.dart';
+import 'package:quran_berber/core/utils/constants/extensions/alignment_rotated_extension.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:scrollable_positioned_list/scrollable_positioned_list.dart';

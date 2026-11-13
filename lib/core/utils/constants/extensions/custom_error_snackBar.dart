@@ -1,4 +1,4 @@
-import 'package:alquranalkareem/core/utils/constants/svg_constants.dart';
+import 'package:quran_berber/core/utils/constants/svg_constants.dart';
 import 'package:bot_toast/bot_toast.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';

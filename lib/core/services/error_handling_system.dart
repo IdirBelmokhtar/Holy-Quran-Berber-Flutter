@@ -58,6 +58,9 @@ class ErrorHandler implements Exception {
         return Failure(501, "Unknown resource with this certificate");
       case DioExceptionType.connectionError:
         return Failure(500, "Internal Server Error");
+      case DioExceptionType.transformTimeout:
+        // TODO: Handle this case.
+        throw UnimplementedError();
     }
   }
 }

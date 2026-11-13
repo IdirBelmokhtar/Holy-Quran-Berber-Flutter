@@ -1,6 +1,6 @@
 import 'package:drift/drift.dart';
 
-import 'package:alquranalkareem/database/bookmark_db/connection/connection.dart';
+import 'package:quran_berber/database/bookmark_db/connection/connection.dart';
 
 part 'books_bookmark_database.g.dart';
 

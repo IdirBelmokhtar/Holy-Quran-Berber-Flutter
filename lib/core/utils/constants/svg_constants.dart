@@ -6,9 +6,9 @@ class SvgPath {
   /// assets/svg/alert.svg
   static const String svgAlert = "assets/svg/alert.svg";
 
-  /// Assets for svgAlheekmahLogo
-  /// assets/svg/alheekmah_logo.svg
-  static const String svgAlheekmahLogo = "assets/svg/alheekmah_logo.svg";
+  /// Assets for svgAppLogo
+  /// assets/svg/splash_icon.svg
+  static const String svgAppLogo = "assets/svg/splash_icon.svg";
 
   /// Assets for svgAlwaqf
   /// assets/svg/alwaqf.svg

@@ -1,4 +1,4 @@
-import 'package:alquranalkareem/database/bookmark_db/connection/connection.dart';
+import 'package:quran_berber/database/bookmark_db/connection/connection.dart';
 import 'package:drift/drift.dart';
 
 part 'khatmah_database.g.dart';
