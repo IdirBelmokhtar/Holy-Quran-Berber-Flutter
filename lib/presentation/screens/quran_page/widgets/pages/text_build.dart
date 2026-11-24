@@ -18,7 +18,6 @@ class TextBuild extends StatelessWidget {
         builder: (quranCtrl) => QuranLibraryScreen(
           parentContext: context,
           isDark: themeCtrl.isDarkMode,
-          isFontsLocal: true,
           withPageView: false,
           useDefaultAppBar: false,
           isShowAudioSlider: false,
@@ -26,7 +25,6 @@ class TextBuild extends StatelessWidget {
           pageIndex: pageIndex,
           appLanguageCode: Get.locale!.languageCode,
           bookmarkList: BookmarksController.instance.bookmarkTextList,
-          fontsName: 'page${pageIndex + 1}',
           backgroundColor: Colors.transparent,
           textColor: Get.theme.colorScheme.inversePrimary,
           ayahSelectedBackgroundColor: Get.theme.highlightColor,

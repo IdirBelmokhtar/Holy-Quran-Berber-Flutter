@@ -35,7 +35,7 @@ Future<void> main() async {
 Future<void> initializeApp() async {
   Future.delayed(const Duration(seconds: 0));
   await GetStorage.init();
-  QuranLibrary().setFontsSelected = 1;
+  QuranLibrary().setFontsSelected = 0; // 4.x: only index 0 (hafsMushafTajweed) exists
   await QuranLibrary.init();
   NotifyHelper.initAwesomeNotifications();
   await ServicesLocator().init();
