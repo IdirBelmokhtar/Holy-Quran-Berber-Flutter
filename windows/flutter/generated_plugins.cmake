@@ -8,7 +8,6 @@ list(APPEND FLUTTER_PLUGIN_LIST
   connectivity_plus
   desktop_window
   flutter_timezone
-  media_kit_libs_windows_audio
   share_plus
   url_launcher_windows
 )

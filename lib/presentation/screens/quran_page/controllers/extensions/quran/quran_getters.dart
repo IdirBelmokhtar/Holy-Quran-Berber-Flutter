@@ -18,7 +18,6 @@ extension QuranGetters on QuranController {
   /// you can use [ayahs.last].
   int getSurahNumberFromPage(int pageNumber) => QuranLibrary
       .quranCtrl
-      .state
       .surahs
       .firstWhere(
         (s) => s.ayahs.firstWhereOrNull((a) => a.page == pageNumber) != null,
@@ -45,7 +44,7 @@ extension QuranGetters on QuranController {
       ? true.obs
       : false.obs;
 
-  PageController getPageController(BuildContext context) {
+  PreloadPageController getPageController(BuildContext context) {
     final Orientation orientation = MediaQuery.of(context).orientation;
 
     // احسب قيمة الـ viewportFraction الهدف بناءً على حجم/اتجاه الشاشة
@@ -85,7 +84,7 @@ extension QuranGetters on QuranController {
       currentIndex = currentIndex.clamp(0, 603);
 
       final oldController = QuranLibrary.quranCtrl.quranPagesController;
-      QuranLibrary.quranCtrl.quranPagesController = PageController(
+      QuranLibrary.quranCtrl.quranPagesController = PreloadPageController(
         initialPage: currentIndex,
         keepPage: kIsWeb || GetPlatform.isDesktop,
         viewportFraction: targetFraction,

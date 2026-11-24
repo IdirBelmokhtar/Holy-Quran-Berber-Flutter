@@ -34,6 +34,7 @@ import 'package:get_storage/get_storage.dart';
 import 'package:intl/intl.dart' as intl;
 import 'package:path/path.dart';
 import 'package:path_provider/path_provider.dart';
+import 'package:preload_page_view/preload_page_view.dart';
 import 'package:quran_library/quran_library.dart';
 import 'package:rate_my_app/rate_my_app.dart';
 import 'package:rxdart/rxdart.dart' as R;

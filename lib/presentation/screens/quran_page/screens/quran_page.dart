@@ -23,10 +23,9 @@ class QuranPages extends StatelessWidget {
           autofocus: true,
           onKeyEvent: (node, event) =>
               quranCtrl.controlRLByKeyboard(node, event),
-          child: PageView.builder(
+          child: PreloadPageView.builder(
             controller: quranCtrl.getPageController(context),
             itemCount: 604,
-            padEnds: false,
             scrollDirection: Axis.horizontal,
             physics: const ClampingScrollPhysics(),
             onPageChanged: quranCtrl.pageChanged,

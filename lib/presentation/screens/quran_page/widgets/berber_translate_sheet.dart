@@ -338,7 +338,6 @@ class _BerberTranslateSheetState extends State<BerberTranslateSheet> {
                             isSingleAyah: true,
                             isDark: isDark,
                             textColor: isDark ? Colors.white : Colors.black87,
-                            useDefaultFont: true,
                           ),
                         ),
                         const SizedBox(height: 12),
