@@ -37,7 +37,6 @@ class HomeScreen extends StatelessWidget {
                 child: Column(
                   children: [
                     const TabBarWidget(
-                      isFirstChild: false,
                       isCenterChild: false,
                       isQuranSetting: false,
                       isNotification: true,

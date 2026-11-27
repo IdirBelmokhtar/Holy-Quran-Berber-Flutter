@@ -23,14 +23,27 @@ extension QuranUi on QuranController {
     }
   }
 
+  /// Opens the Read tab at [page] (1-based Mushaf page number).
   void changeSurahListOnTap(int page) {
     state.currentPageNumber.value = page;
-    if (state.isPages == 1) {
-      state.itemScrollController.jumpTo(index: page - 1);
-    } else {
-      QuranLibrary.quranCtrl.quranPagesController.jumpToPage(page);
+    // Page jumps always land in the Read tab (never a second reader).
+    final shell = MainShellController.instance;
+    if (!shell.isOnRead) {
+      // Switch tabs first; openRead calls back here once the reader is ready.
+      shell.openRead(page: page);
+      return;
     }
-    GlobalKeyManager().drawerKey.currentState!.closeSlider();
+    if (state.isPages == 1) {
+      if (state.itemScrollController.isAttached) {
+        state.itemScrollController.jumpTo(index: page - 1);
+      }
+    } else if (QuranLibrary.quranCtrl.quranPagesController.hasClients) {
+      // [page] is 1-based; the page view is 0-based.
+      QuranLibrary.quranCtrl.quranPagesController.jumpToPage(
+        (page - 1).clamp(0, 603),
+      );
+    }
+    GlobalKeyManager().drawerKey.currentState?.closeSlider();
   }
 
   void toggleAyahSelection(int index) {

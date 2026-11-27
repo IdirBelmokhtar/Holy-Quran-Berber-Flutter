@@ -6,16 +6,12 @@ import 'package:get/get.dart';
 import '/core/utils/constants/extensions/bottom_sheet_extension.dart';
 import '/core/utils/constants/extensions/svg_extensions.dart';
 import '/core/utils/constants/svg_constants.dart';
-import '/presentation/screens/home/home_screen.dart';
 import '../../presentation/controllers/general/general_controller.dart';
-import '../../presentation/screens/quran_page/quran.dart';
-import '../services/services_locator.dart';
 import 'local_notification/notification_screen.dart';
 import 'local_notification/widgets/notification_icon_widget.dart';
 import 'settings_list.dart';
 
 class TabBarWidget extends StatelessWidget {
-  final bool isFirstChild;
   final bool isCenterChild;
   final Widget? centerChild;
   final bool? isQuranSetting;
@@ -23,7 +19,6 @@ class TabBarWidget extends StatelessWidget {
   final void Function()? settingOnTap;
   const TabBarWidget({
     super.key,
-    required this.isFirstChild,
     required this.isCenterChild,
     this.centerChild,
     this.isQuranSetting,
@@ -68,23 +63,10 @@ class TabBarWidget extends StatelessWidget {
                 // Left button
                 _buildPillButton(
                   context,
-                  isFirstChild
-                      ? () {
-                          Get.offAll(() => const HomeScreen());
-                          sl<QuranController>().state.selectedAyahIndexes
-                              .clear();
-                        }
-                      : isNotification
+                  isNotification
                       ? () => customBottomSheet(NotificationsScreen())
                       : null,
-                  isFirstChild
-                      ? customSvgWithColor(
-                          SvgPath.svgHome,
-                          height: 22.0,
-                          width: 22.0,
-                          color: Get.theme.colorScheme.secondary,
-                        )
-                      : isNotification
+                  isNotification
                       ? const NotificationIconWidget(
                           isCurve: false,
                           iconHeight: 22,
@@ -126,6 +108,8 @@ class TabBarWidget extends StatelessWidget {
     VoidCallback? onTap,
     Widget child,
   ) {
+    // No action: keep the space (so the center stays centered) but no pill.
+    if (onTap == null) return const SizedBox(width: 40, height: 40);
     return GestureDetector(
       onTap: onTap,
       child: Container(

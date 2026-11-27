@@ -64,7 +64,8 @@ class BookmarkAyahsBuild extends StatelessWidget {
                                             bookmark.pageNumber,
                                           );
 
-                                          Get.back();
+                                          if (Get.isBottomSheetOpen ?? false)
+                                            Get.back();
                                         },
                                         child: Container(
                                           width: MediaQuery.sizeOf(

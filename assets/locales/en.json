@@ -1288,5 +1288,41 @@
   "Fri": "Fri",
   "Sat": "Sat",
   "manager_ayah_downloads": "Manage Ayah Downloads",
-  "amazigh": "Amazigh"
+  "amazigh": "Amazigh",
+  "tabRead": "Read",
+  "@tabRead": {
+    "description": "tabRead",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tabListen": "Listen",
+  "@tabListen": {
+    "description": "tabListen",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tabSaved": "Saved",
+  "@tabSaved": {
+    "description": "tabSaved",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tabMore": "More",
+  "@tabMore": {
+    "description": "tabMore",
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareApp": "Share the app",
+  "@shareApp": {
+    "description": "shareApp",
+    "type": "text",
+    "placeholders": {}
+  },
+  "licenses": "Licenses",
+  "@licenses": {
+    "description": "licenses",
+    "type": "text",
+    "placeholders": {}
+  }
 }

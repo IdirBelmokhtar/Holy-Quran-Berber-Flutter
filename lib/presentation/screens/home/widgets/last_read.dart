@@ -1,5 +1,6 @@
 import 'package:quran_berber/core/widgets/surah_name_text.dart';
 import 'package:flutter/material.dart';
+import 'package:quran_berber/presentation/screens/main_shell/main_shell.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
 
@@ -20,12 +21,9 @@ class LastRead extends StatelessWidget {
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: () {
-        Get.to(() => QuranHome());
-        Future.delayed(const Duration(milliseconds: 300), () {
-          quranCtrl.changeSurahListOnTap(
-            quranCtrl.state.currentPageNumber.value,
-          );
-        });
+        MainShellController.instance.openRead(
+          page: quranCtrl.state.currentPageNumber.value,
+        );
       },
       child: Container(
         height: 125,

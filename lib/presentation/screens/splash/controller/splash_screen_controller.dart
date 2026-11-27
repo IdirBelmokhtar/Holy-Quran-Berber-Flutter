@@ -39,9 +39,6 @@ class SplashScreenController extends GetxController {
     QuranController.instance.loadSwitchValue();
     QuranController.instance.getLastPage();
     GeneralController.instance.updateGreeting();
-    final int savedScreen = state.box.read(SCREEN_SELECTED_VALUE) ?? 0;
-    GeneralController.instance.state.screenSelectedValue.value =
-        savedScreen < screensList.length ? savedScreen : 0;
   }
 
   Future startTime() async {
@@ -49,7 +46,7 @@ class SplashScreenController extends GetxController {
     state.animate.value = true;
     await Future.delayed(const Duration(seconds: 3));
     WidgetsBinding.instance.addPostFrameCallback(
-      (_) => Get.offAll(() => ScreenTypeL()),
+      (_) => Get.offAll(() => MainShell()),
     );
   }
 

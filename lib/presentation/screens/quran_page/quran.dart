@@ -80,6 +80,7 @@ import '../../../database/bookmark_db/bookmark_database.dart';
 import '../../../database/bookmark_db/db_bookmark_helper.dart';
 import '../../controllers/settings_controller.dart';
 import '../../controllers/theme_controller.dart';
+import '../main_shell/main_shell.dart';
 import 'widgets/khatmah/data/data_source/khatmah_database.dart';
 import 'widgets/playlist/data/models/playList_model.dart';
 import 'widgets/search/controller/quran_search_controller.dart';

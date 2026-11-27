@@ -7,14 +7,12 @@ import 'package:get_storage/get_storage.dart';
 import '/core/utils/constants/extensions/extensions.dart';
 import '/presentation/controllers/general/extensions/general_getters.dart';
 import '../../../../core/utils/constants/status_visual.dart';
-import '../../../../core/utils/constants/shared_preferences_constants.dart';
-import '../../../core/utils/constants/lists.dart';
 import '../../../core/widgets/app_logo.dart';
 import '../../../core/widgets/container_with_border.dart';
 import '../../controllers/general/general_controller.dart';
 import '../../controllers/settings_controller.dart';
 import '../quran_page/quran.dart';
-import '../screen_type.dart';
+import '../main_shell/main_shell.dart';
 
 part 'controller/splash_screen_controller.dart';
 part 'controller/splash_screen_state.dart';

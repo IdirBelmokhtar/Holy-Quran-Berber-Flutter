@@ -32,7 +32,6 @@ class BackDropWidget extends StatelessWidget {
                     alignment: Alignment.topCenter,
                     children: [
                       TabBarWidget(
-                        isFirstChild: true,
                         isCenterChild: true,
                         isQuranSetting: false,
                         isNotification: false,
@@ -96,7 +95,6 @@ class BackDropWidget extends StatelessWidget {
                     alignment: Alignment.topCenter,
                     children: [
                       TabBarWidget(
-                        isFirstChild: true,
                         isCenterChild: true,
                         isQuranSetting: false,
                         isNotification: false,

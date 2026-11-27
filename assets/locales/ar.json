@@ -1280,5 +1280,41 @@
   "Fri": "الجمعة",
   "Sat": "السبت",
   "manager_ayah_downloads": "إدارة تحميل الآيات",
-  "amazigh": "أمازيغي"
+  "amazigh": "أمازيغي",
+  "tabRead": "القرآن",
+  "@tabRead": {
+    "description": "tabRead",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tabListen": "استماع",
+  "@tabListen": {
+    "description": "tabListen",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tabSaved": "المحفوظات",
+  "@tabSaved": {
+    "description": "tabSaved",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tabMore": "المزيد",
+  "@tabMore": {
+    "description": "tabMore",
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareApp": "مشاركة التطبيق",
+  "@shareApp": {
+    "description": "shareApp",
+    "type": "text",
+    "placeholders": {}
+  },
+  "licenses": "التراخيص",
+  "@licenses": {
+    "description": "licenses",
+    "type": "text",
+    "placeholders": {}
+  }
 }

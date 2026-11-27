@@ -1288,5 +1288,41 @@
   "Fri": "Ven",
   "Sat": "Sam",
   "manager_ayah_downloads": "Gérer les téléchargements de versets",
-  "amazigh": "Tamazight"
+  "amazigh": "Tamazight",
+  "tabRead": "Lire",
+  "@tabRead": {
+    "description": "tabRead",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tabListen": "Écouter",
+  "@tabListen": {
+    "description": "tabListen",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tabSaved": "Favoris",
+  "@tabSaved": {
+    "description": "tabSaved",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tabMore": "Plus",
+  "@tabMore": {
+    "description": "tabMore",
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareApp": "Partager l'application",
+  "@shareApp": {
+    "description": "shareApp",
+    "type": "text",
+    "placeholders": {}
+  },
+  "licenses": "Licences",
+  "@licenses": {
+    "description": "licenses",
+    "type": "text",
+    "placeholders": {}
+  }
 }

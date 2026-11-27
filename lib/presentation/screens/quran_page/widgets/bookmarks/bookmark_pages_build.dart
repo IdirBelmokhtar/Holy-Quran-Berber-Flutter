@@ -58,7 +58,8 @@ class BookmarkPagesBuild extends StatelessWidget {
                                           quranCtrl.changeSurahListOnTap(
                                             bookmark.pageNum,
                                           );
-                                          Get.back();
+                                          if (Get.isBottomSheetOpen ?? false)
+                                            Get.back();
                                         },
                                         child: Container(
                                           width: MediaQuery.sizeOf(

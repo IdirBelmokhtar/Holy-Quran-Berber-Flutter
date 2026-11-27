@@ -89,7 +89,7 @@ class KhatmahDaysPage extends StatelessWidget {
                   ),
                   onTap: () {
                     quranCtrl.changeSurahListOnTap(startPage);
-                    Get.back();
+                    if (Get.isBottomSheetOpen ?? false) Get.back();
                   },
                 );
               },
