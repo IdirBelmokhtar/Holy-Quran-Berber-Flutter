@@ -30,7 +30,7 @@ class PlayBanner extends StatelessWidget {
                     number:
                         AudioCtrl.instance.state.currentAudioListSurahNum.value,
                     width: 100,
-                    height: 40,
+                    height: 30,
                     color: context.theme.colorScheme.inversePrimary,
                   ),
                 ),

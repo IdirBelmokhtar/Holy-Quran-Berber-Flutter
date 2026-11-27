@@ -11,7 +11,7 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 |---|---|---|---|
 | 0 | quran_library upgrade | 2.3.5 → 4.3.0 (pinned, no AI/microphone features), fix blank pages (`setFontsSelected = 0`) | ✅ Done |
 | 1 | Clean-up | Remove upstream modules, unused fonts/assets/packages, junk files, "Al Heekmah" traces | ✅ Done |
-| 2 | Own visual assets | New app icon, splash, images, SVGs, Lottie, icons | ⏳ |
+| 2 | Own visual assets | Your logo everywhere, Lucide icons, own ornaments, library fonts for surah names & Basmala, no Lottie | ✅ Done |
 | 3 | New app shell | Bottom tabs (Read · Listen · Translation · Saved · More), new theme, resume last page | ⏳ |
 | 4 | Warsh + Hafs | Riwaya choice in onboarding/settings (Warsh recommended); Warsh reader from Android + Warsh Kabyle data; Hafs reader from quran_library + `_hafs` data | ⏳ |
 | 5 | Audio "learn mode" | Arabic → Kabyle verse by verse, repeat each verse ×N, all reciters, lock-screen controls | ⏳ |
@@ -37,6 +37,17 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 | 1.11 | macOS junk files | 48,765 `._*` / `.DS_Store` deleted (all verified as metadata); Kabyle data unchanged: 48,638 images, 6,236 voice files | ✅ |
 | 1.12 | Verify | `flutter analyze`: 0 errors · simulator: splash → home → Quran reader → audio OK | ✅ |
 
+## Step 2 — Own visual assets (detail)
+
+| # | Task | Details | Status |
+|---|---|---|---|
+| 2a | Your logo everywhere | `AppLogo` widget (`assets/images/logo_mark.png`) on splash, about, settings, home cards, share images; share-app image = your logo; Android themed (monochrome) + notification icons from your logo; sharper web favicon | ✅ |
+| 2b | Surah names | 114 upstream SVGs deleted → `SurahNameText` using quran_library's `surah-name-v4` font (MIT) | ✅ |
+| 2c | UI icons | 23 icons rebuilt from Lucide (ISC) by `tool/build_icons.py`; license shown on the licenses page | ✅ |
+| 2d | Ornaments | Number frame, surah banners, bookmark ribbons, ayah marker, slider, decorations — own 8-pointed-star designs by `tool/build_ornaments.py`; Basmala from library font | ✅ |
+| 2e | Animations | 6 Lottie animations + `lottie` package removed → native loading/search/empty icons | ✅ |
+| 2f | Left for step 3 | `home/pages/audio/ayahs.png` (screen thumbnails), `theme0-3.svg`, `quran_au_ic.svg` — removed together with the old home/selector UI. **Must be gone before step 8.** | ⏳ |
+
 ## Kept as-is (not touched)
 
 | Item | Reason |
@@ -59,7 +70,7 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 | Saved verses | Flutter version |
 | Audio UI | Flutter version |
 | Theme | Both (Android modes + Flutter themes) |
-| Languages | ar, fr, en + Kabyle |
+| Languages | ar, fr, en + Kabyle (Latin script, normal language switch) |
 | Lock screen controls | Yes |
 | Onboarding | Yes · no force update · push notifications later |
 | Share verse | Yes, professional Quran style |
@@ -73,4 +84,3 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 | 1 | Warsh Kabyle voice is missing 214 ayahs (surahs 3, 6, 29, 42, 43, 63, 64, 105) — do you have them? |
 | 2 | Warsh audio (Kabyle voice, El Jazaery, Al-Dossari) is on Google Drive — move it to Firebase next to the Hafs data? |
 | 3 | Tafsir in Warsh mode: build a Warsh→Hafs ayah mapping, or show your Android Tafsir al-Muyassar? |
-| 4 | Kabyle interface text: written in Latin letters (e.g. "Taqbaylit"), Arabic letters, or Tifinagh (ⵜⴰⵇⴱⴰⵢⵍⵉⵜ)? |

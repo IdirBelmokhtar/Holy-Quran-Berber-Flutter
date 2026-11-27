@@ -59,8 +59,8 @@ class OnlinePlayButton extends StatelessWidget {
                 final playerState = snapshot.data;
                 final processingState = playerState?.processingState;
                 if (processingState == ProcessingState.buffering) {
-                  return customLottie(
-                    LottieConstants.assetsLottiePlayButton,
+                  return statusVisual(
+                    StatusVisualType.loading,
                     width: 20.0,
                     height: 20.0,
                   );

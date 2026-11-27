@@ -2,7 +2,6 @@ import 'package:expansion_tile_card/expansion_tile_card.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
-import 'package:lottie/lottie.dart';
 
 import '/core/utils/constants/extensions/extensions.dart';
 import '/core/utils/constants/extensions/svg_extensions.dart';
@@ -200,42 +199,6 @@ class NotificationsScreen extends StatelessWidget {
                                             ),
                                           ),
                                           const Gap(32),
-                                          noti.isLottie &&
-                                                  noti.lottie.isNotEmpty
-                                              ? Container(
-                                                  padding:
-                                                      const EdgeInsets.symmetric(
-                                                        horizontal: 16.0,
-                                                        vertical: 8.0,
-                                                      ),
-                                                  decoration: BoxDecoration(
-                                                    color: Theme.of(context)
-                                                        .canvasColor
-                                                        .withValues(alpha: .15),
-                                                    borderRadius:
-                                                        const BorderRadius.all(
-                                                          Radius.circular(8),
-                                                        ),
-                                                    border: Border.all(
-                                                      width: 1,
-                                                      color: Theme.of(
-                                                        context,
-                                                      ).colorScheme.surface,
-                                                    ),
-                                                  ),
-                                                  child: Lottie.network(
-                                                    noti.lottie,
-                                                    width: Get.width * .5,
-                                                    errorBuilder:
-                                                        (
-                                                          context,
-                                                          error,
-                                                          stackTrace,
-                                                        ) =>
-                                                            const CircularProgressIndicator.adaptive(),
-                                                  ),
-                                                )
-                                              : const SizedBox.shrink(),
                                           const Gap(32),
                                           noti.isImage && noti.image.isNotEmpty
                                               ? Container(

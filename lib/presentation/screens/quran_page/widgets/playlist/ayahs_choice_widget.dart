@@ -14,8 +14,8 @@ class AyahsChoiceWidget extends StatelessWidget {
           child: Obx(() {
             if (quranCtrl.currentPageAyahs.isEmpty) {
               return Center(
-                child: customLottie(
-                  LottieConstants.assetsLottieSearch,
+                child: statusVisual(
+                  StatusVisualType.search,
                   width: 100.0,
                   height: 40.0,
                 ),
@@ -77,8 +77,8 @@ class AyahsChoiceWidget extends StatelessWidget {
           child: Obx(() {
             if (quranCtrl.currentPageAyahs.isEmpty) {
               return Center(
-                child: customLottie(
-                  LottieConstants.assetsLottieSearch,
+                child: statusVisual(
+                  StatusVisualType.search,
                   width: 100.0,
                   height: 40.0,
                 ),

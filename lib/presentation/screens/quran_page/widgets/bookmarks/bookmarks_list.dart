@@ -29,7 +29,7 @@ class BookmarksList extends StatelessWidget {
                         fontWeight: FontWeight.w700,
                         fontSize: 18),
                   ),
-                  customLottie(LottieConstants.assetsLottieSearch,
+                  statusVisual(StatusVisualType.search,
                       height: 150.0, width: 150.0),
                 ],
               ))

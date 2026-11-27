@@ -65,7 +65,7 @@ class LastListen extends StatelessWidget {
                       width: MediaQuery.sizeOf(context).width,
                       padding: const EdgeInsets.symmetric(
                         horizontal: 6.0,
-                        vertical: 4.0,
+                        vertical: 2.0,
                       ),
                       decoration: BoxDecoration(
                         color: Theme.of(context).colorScheme.primary,
@@ -78,18 +78,24 @@ class LastListen extends StatelessWidget {
                           number:
                               surahAudioCtrl.state.selectedSurahIndex.value + 1,
                           width: 110,
+                          height: 16,
                           color: Theme.of(context).colorScheme.secondary,
                         ),
                       ),
                     ),
                     if (context.mounted)
-                      GetX<AudioCtrl>(
-                        builder: (surahAudioController) => Text(
-                          '${surahAudioCtrl.formatDuration(Duration(seconds: surahAudioCtrl.state.lastPosition.value))}',
-                          style: TextStyle(
-                            fontFamily: 'kufi',
-                            fontSize: 16,
-                            color: Theme.of(context).hintColor,
+                      Flexible(
+                        child: FittedBox(
+                          fit: BoxFit.scaleDown,
+                          child: GetX<AudioCtrl>(
+                            builder: (surahAudioController) => Text(
+                              '${surahAudioCtrl.formatDuration(Duration(seconds: surahAudioCtrl.state.lastPosition.value))}',
+                              style: TextStyle(
+                                fontFamily: 'kufi',
+                                fontSize: 16,
+                                color: Theme.of(context).hintColor,
+                              ),
+                            ),
                           ),
                         ),
                       ),

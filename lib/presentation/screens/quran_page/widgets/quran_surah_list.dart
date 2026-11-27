@@ -134,7 +134,7 @@ class QuranSurahList extends StatelessWidget {
                                             number: index + 1,
                                             color: Theme.of(context).hintColor,
                                             width: 90,
-                                            height: 40,
+                                            height: 30,
                                           ),
                                         ),
                                         Padding(

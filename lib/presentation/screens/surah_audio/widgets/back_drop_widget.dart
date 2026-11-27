@@ -17,8 +17,8 @@ class BackDropWidget extends StatelessWidget {
                   alignment: Alignment.center,
                   child: Padding(
                     padding: const EdgeInsets.only(top: 104.0),
-                    child: customLottieWithColor(
-                      LottieConstants.assetsLottieQuranAuIc,
+                    child: statusVisual(
+                      StatusVisualType.audio,
                       height: 120,
                       isRepeat: false,
                     ),
@@ -79,8 +79,8 @@ class BackDropWidget extends StatelessWidget {
                   alignment: Alignment.center,
                   child: Padding(
                     padding: const EdgeInsets.only(top: 104.0),
-                    child: customLottie(
-                      LottieConstants.assetsLottieQuranAuIc,
+                    child: statusVisual(
+                      StatusVisualType.audio,
                       height: 120,
                       isRepeat: false,
                     ),

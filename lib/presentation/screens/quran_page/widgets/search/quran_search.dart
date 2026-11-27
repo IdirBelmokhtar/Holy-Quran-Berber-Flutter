@@ -128,8 +128,8 @@ class QuranSearch extends StatelessWidget {
           ),
         );
       } else {
-        return customLottie(
-          LottieConstants.assetsLottieNotFound,
+        return statusVisual(
+          StatusVisualType.notFound,
           height: 200.0,
           width: 200.0,
         );
@@ -143,8 +143,8 @@ class QuranSearch extends StatelessWidget {
       child: Obx(() {
         if (searchCtrl.state.ayahList.isEmpty ||
             searchCtrl.state.searchTextEditing.text.isEmpty) {
-          return customLottie(
-            LottieConstants.assetsLottieSearch,
+          return statusVisual(
+            StatusVisualType.search,
             width: 200.0,
             height: 200.0,
           );
@@ -261,8 +261,8 @@ class QuranSearch extends StatelessWidget {
             },
           );
         } else {
-          return customLottie(
-            LottieConstants.assetsLottieNotFound,
+          return statusVisual(
+            StatusVisualType.notFound,
             height: 200.0,
             width: 200.0,
           );

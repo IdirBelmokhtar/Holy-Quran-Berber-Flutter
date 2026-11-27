@@ -6,8 +6,7 @@ import 'package:get/get.dart';
 import '/core/utils/constants/extensions/alignment_rotated_extension.dart';
 import '/core/utils/constants/extensions/convert_number_extension.dart';
 import '/core/utils/constants/extensions/extensions.dart';
-import '/core/utils/constants/lottie.dart';
-import '/core/utils/constants/lottie_constants.dart';
+import '/core/utils/constants/status_visual.dart';
 import '../../../controllers/general/general_controller.dart';
 import '../../quran_page/quran.dart';
 
@@ -157,15 +156,15 @@ class LastRead extends StatelessWidget {
                                         alignmentLayout(
                                           RotatedBox(
                                             quarterTurns: 15,
-                                            child: customLottie(
-                                              LottieConstants.assetsLottieArrow,
+                                            child: statusVisual(
+                                              StatusVisualType.arrow,
                                               height: 50.0,
                                             ),
                                           ),
                                           RotatedBox(
                                             quarterTurns: 25,
-                                            child: customLottie(
-                                              LottieConstants.assetsLottieArrow,
+                                            child: statusVisual(
+                                              StatusVisualType.arrow,
                                               height: 50.0,
                                             ),
                                           ),

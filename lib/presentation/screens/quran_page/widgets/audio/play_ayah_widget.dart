@@ -18,8 +18,8 @@ class PlayAyah extends StatelessWidget {
               processingState == ProcessingState.buffering ||
               (audioCtrl.state.isDownloading.value &&
                   audioCtrl.state.progress.value == 0)) {
-            return customLottie(
-              LottieConstants.assetsLottiePlayButton,
+            return statusVisual(
+              StatusVisualType.loading,
               width: 20.0,
               height: 20.0,
             );

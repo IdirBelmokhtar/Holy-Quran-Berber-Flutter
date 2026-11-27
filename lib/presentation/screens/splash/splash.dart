@@ -6,10 +6,9 @@ import 'package:get_storage/get_storage.dart';
 
 import '/core/utils/constants/extensions/extensions.dart';
 import '/presentation/controllers/general/extensions/general_getters.dart';
-import '../../../../core/utils/constants/lottie.dart';
+import '../../../../core/utils/constants/status_visual.dart';
 import '../../../../core/utils/constants/shared_preferences_constants.dart';
 import '../../../core/utils/constants/lists.dart';
-import '../../../core/utils/constants/lottie_constants.dart';
 import '../../../core/widgets/app_logo.dart';
 import '../../../core/widgets/container_with_border.dart';
 import '../../controllers/general/general_controller.dart';

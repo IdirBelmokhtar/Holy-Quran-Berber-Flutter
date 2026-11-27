@@ -101,7 +101,7 @@ class SurahAudioList extends StatelessWidget {
                                   child: SurahNameText(
                                     number: index + 1,
                                     width: 100,
-                                    height: 40,
+                                    height: 30,
                                     color: context
                                         .theme
                                         .colorScheme

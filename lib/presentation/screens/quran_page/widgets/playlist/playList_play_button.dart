@@ -73,8 +73,8 @@ class PlayListPlayButton extends StatelessWidget {
                   final playing = playerState?.playing;
                   if (processingState == ProcessingState.loading ||
                       processingState == ProcessingState.buffering) {
-                    return customLottie(
-                      LottieConstants.assetsLottiePlayButton,
+                    return statusVisual(
+                      StatusVisualType.loading,
                       width: 20.0,
                       height: 20.0,
                     );

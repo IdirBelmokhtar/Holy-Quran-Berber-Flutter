@@ -47,6 +47,18 @@ class TextBuild extends StatelessWidget {
                   ),
                 ),
               ),
+          bannerStyle: BannerStyle(
+            isImage: false,
+            bannerSvgPath: quranCtrl.surahBannerPath,
+            bannerSvgWidth: context.customOrientation(
+              MediaQuery.sizeOf(context).width * .82,
+              MediaQuery.sizeOf(context).width * .4,
+            ),
+            bannerSvgHeight: 40,
+            // White keeps the banner's own colors under the library's
+            // modulate color filter.
+            svgBannerColor: Colors.white,
+          ),
           surahInfoStyle: SurahInfoStyle(
             ayahCount: 'aya_count'.tr,
             backgroundColor: Get.theme.colorScheme.primaryContainer,
