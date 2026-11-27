@@ -29,7 +29,10 @@ class LocalizationController extends GetxController implements GetxService {
     final savedLanguageCode = box.read(AppConstants.LANGUAGE_CODE);
     final savedCountryCode = box.read(AppConstants.COUNTRY_CODE);
 
-    if (savedLanguageCode != null) {
+    final bool isSupported = AppConstants.languages.any(
+      (lang) => lang.languageCode == savedLanguageCode,
+    );
+    if (savedLanguageCode != null && isSupported) {
       // إذا كانت هناك لغة محفوظة، يتم استخدامها
       _locale = Locale(savedLanguageCode, savedCountryCode);
     } else {

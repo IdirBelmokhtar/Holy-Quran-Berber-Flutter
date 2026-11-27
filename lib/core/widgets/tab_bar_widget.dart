@@ -20,7 +20,6 @@ class TabBarWidget extends StatelessWidget {
   final Widget? centerChild;
   final bool? isQuranSetting;
   final bool isNotification;
-  final bool? isCalendarSetting;
   final void Function()? settingOnTap;
   const TabBarWidget({
     super.key,
@@ -30,7 +29,6 @@ class TabBarWidget extends StatelessWidget {
     this.isQuranSetting,
     required this.isNotification,
     this.settingOnTap,
-    this.isCalendarSetting = false,
   });
 
   @override
@@ -104,10 +102,7 @@ class TabBarWidget extends StatelessWidget {
                   settingOnTap ??
                       () {
                         customBottomSheet(
-                          SettingsList(
-                            isQuranSetting: isQuranSetting,
-                            isCalendarSetting: isCalendarSetting,
-                          ),
+                          SettingsList(isQuranSetting: isQuranSetting),
                         );
                         generalCtrl.state.showSelectScreenPage.value = false;
                       },

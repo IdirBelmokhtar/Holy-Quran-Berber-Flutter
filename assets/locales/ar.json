@@ -94,11 +94,6 @@
     "type": "text",
     "placeholders": {}
   },
-  "stop_title": "وقف القرآن الكريم بالأمازيغية",
-  "@stop_title": {
-    "type": "text",
-    "placeholders": {}
-  },
   "about_app": "تطبيق \"القرآن الكريم بالأمازيغية\" هو تطبيق متكامل يقدم مجموعة واسعة من المزايا لتعزيز تجربة قراءة وتعلم القرآن الكريم، ومن هذه المميزات:",
   "@about_app": {
     "type": "text",
@@ -386,11 +381,6 @@
   },
   "reader20": "ياسر الدوسري - مُجود",
   "@reader20": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "alheekmahlib": "القرآن الكريم بالأمازيغية",
-  "@alheekmahlib": {
     "type": "text",
     "placeholders": {}
   },

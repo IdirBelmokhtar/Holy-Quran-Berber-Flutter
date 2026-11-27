@@ -1,14 +1,13 @@
 import 'package:drift/drift.dart';
 import 'package:get_storage/get_storage.dart';
 
-import '../../presentation/screens/adhkar/models/dheker_model.dart';
 import '../../presentation/screens/quran_page/data/model/bookmark.dart';
 import '../../presentation/screens/quran_page/data/model/bookmark_ayahs.dart';
 import 'connection/connection.dart';
 
 part 'bookmark_database.g.dart';
 
-@DriftDatabase(tables: [Bookmarks, BookmarksAyahs, Adhkar])
+@DriftDatabase(tables: [Bookmarks, BookmarksAyahs])
 class BookmarkDatabase extends _$BookmarkDatabase {
   BookmarkDatabase._internal() : super(openConnection('notesBookmarks.db'));
 
@@ -17,7 +16,7 @@ class BookmarkDatabase extends _$BookmarkDatabase {
   factory BookmarkDatabase() => _instance;
 
   @override
-  int get schemaVersion => 9;
+  int get schemaVersion => 10;
 
   Future<bool> _shouldRunUpgrade() async {
     bool hasUpgraded = GetStorage().read('db_upgrade_9') ?? false;
@@ -36,7 +35,6 @@ class BookmarkDatabase extends _$BookmarkDatabase {
         final shouldRun = await _shouldRunUpgrade();
         if (shouldRun) {
           await m.renameTable(bookmarks, 'bookmarkTable');
-          await m.renameTable(adhkar, 'azkarTable');
           await m.renameTable(bookmarksAyahs, 'bookmarkTextTable');
 
           await m.renameColumn(bookmarks, 'sorahName', bookmarks.sorahName);
@@ -75,6 +73,11 @@ class BookmarkDatabase extends _$BookmarkDatabase {
           );
         }
       }
+      if (from < 10) {
+        // The adhkar feature was removed: drop its table (old and new names).
+        await customStatement('DROP TABLE IF EXISTS adhkar');
+        await customStatement('DROP TABLE IF EXISTS azkarTable');
+      }
     },
   );
 
@@ -106,15 +109,4 @@ class BookmarkDatabase extends _$BookmarkDatabase {
 
   Future<List<BookmarksAyah>> getAllBookmarkAyahs() =>
       select(bookmarksAyahs).get();
-
-  /// -------[Adhkar]--------
-  Future<int> addAdhkar(AdhkarCompanion dhekr) => into(adhkar).insert(dhekr);
-
-  Future<int> deleteAdhkar(int id) =>
-      (delete(adhkar)..where((tbl) => tbl.id.equals(id))).go();
-
-  Future<int> updateAdhkar(AdhkarCompanion dhekr, int id) =>
-      (update(adhkar)..where((tbl) => tbl.id.equals(id))).write(dhekr);
-
-  Future<List<AdhkarData>> getAllAdhkar() => select(adhkar).get();
 }

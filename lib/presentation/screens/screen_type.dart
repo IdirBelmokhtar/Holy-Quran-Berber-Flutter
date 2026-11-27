@@ -5,16 +5,13 @@ import 'package:flutter/material.dart';
 import 'package:responsive_builder/responsive_builder.dart';
 
 import '../controllers/general/general_controller.dart';
-import 'calendar/events.dart';
 
 class ScreenTypeL extends StatelessWidget {
   ScreenTypeL({super.key});
   final generalCtrl = GeneralController.instance;
-  final eventsCtrl = EventController.instance;
 
   @override
   Widget build(BuildContext context) {
-    eventsCtrl.ramadhanOrEidGreeting();
     if (!kIsWeb &&
         (Platform.isIOS || Platform.isAndroid || Platform.isFuchsia)) {
       // UiHelper.showRateDialog(context);

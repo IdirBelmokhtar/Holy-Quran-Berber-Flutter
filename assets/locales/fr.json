@@ -1,5 +1,5 @@
 {
-  "appName": "Le Saint Coran - Bibliothèque Al Heekmah",
+  "appName": "Saint Coran Amazigh",
   "@appName": {
     "description": "appName",
     "type": "text",
@@ -92,11 +92,6 @@
   },
   "about_us": "À propos de l'application",
   "@about_us": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "stop_title": "Le Noble Coran - Bibliothèque Al-Heekmah",
-  "@stop_title": {
     "type": "text",
     "placeholders": {}
   },
@@ -387,11 +382,6 @@
   },
   "reader20": "Yasser Al-Dosari - Mujawwad",
   "@reader20": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "alheekmahlib": "Saint Coran Amazigh",
-  "@alheekmahlib": {
     "type": "text",
     "placeholders": {}
   },

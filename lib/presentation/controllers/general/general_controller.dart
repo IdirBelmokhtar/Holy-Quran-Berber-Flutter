@@ -5,8 +5,6 @@ import 'package:get/get.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 
 import '/presentation/screens/home/home_screen.dart';
-import '../../screens/adhkar/screens/adhkar_view.dart';
-import '../../screens/books/screens/books_screen.dart';
 import '../../screens/quran_page/quran.dart';
 import '../../screens/surah_audio/surah_audio.dart';
 import 'general_state.dart';
@@ -72,12 +70,8 @@ class GeneralController extends GetxController {
         return const HomeScreen();
       case 1:
         return QuranHome();
-      case 3:
-        return const AdhkarView();
-      case 4:
+      case 2:
         return const AudioScreen();
-      case 5:
-        return BooksScreen();
       default:
         return const HomeScreen();
     }

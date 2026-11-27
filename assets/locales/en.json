@@ -1,5 +1,5 @@
 {
-  "appName": "Al Quran Al Kareem - Al Heekmah Library",
+  "appName": "Holy Quran Berber",
   "@appName": {
     "description": "appName",
     "type": "text",
@@ -92,11 +92,6 @@
   },
   "about_us": "About App",
   "@about_us": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "stop_title": "The noble Qur’an - Al-Heekmah Library",
-  "@stop_title": {
     "type": "text",
     "placeholders": {}
   },
@@ -387,11 +382,6 @@
   },
   "reader20": "Yasser Al-Dosari - Mujawwad",
   "@reader20": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "alheekmahlib": "Holy Quran Berber",
-  "@alheekmahlib": {
     "type": "text",
     "placeholders": {}
   },

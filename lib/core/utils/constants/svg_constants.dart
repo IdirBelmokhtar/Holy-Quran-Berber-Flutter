@@ -10,30 +10,6 @@ class SvgPath {
   /// assets/svg/splash_icon.svg
   static const String svgAppLogo = "assets/svg/splash_icon.svg";
 
-  /// Assets for svgAlwaqf
-  /// assets/svg/alwaqf.svg
-  static const String svgAlwaqf = "assets/svg/alwaqf.svg";
-
-  /// Assets for svgAlwaqf01
-  /// assets/svg/alwaqf/01.svg
-  static const String svgAlwaqf01 = "assets/svg/alwaqf/01.svg";
-
-  /// Assets for svgAlwaqf02
-  /// assets/svg/alwaqf/02.svg
-  static const String svgAlwaqf02 = "assets/svg/alwaqf/02.svg";
-
-  /// Assets for svgAlwaqf03
-  /// assets/svg/alwaqf/03.svg
-  static const String svgAlwaqf03 = "assets/svg/alwaqf/03.svg";
-
-  /// Assets for svgAlwaqf04
-  /// assets/svg/alwaqf/04.svg
-  static const String svgAlwaqf04 = "assets/svg/alwaqf/04.svg";
-
-  /// Assets for svgAlwaqf05
-  /// assets/svg/alwaqf/05.svg
-  static const String svgAlwaqf05 = "assets/svg/alwaqf/05.svg";
-
   /// Assets for svgArrowDown
   /// assets/svg/arrow_down.svg
   static const String svgArrowDown = "assets/svg/arrow_down.svg";
@@ -41,14 +17,6 @@ class SvgPath {
   /// Assets for svgAyahBookmarked
   /// assets/svg/ayah_bookmarked.svg
   static const String svgAyahBookmarked = "assets/svg/ayah_bookmarked.svg";
-
-  /// Assets for svgAzkar
-  /// assets/svg/azkar.svg
-  static const String svgAzkar = "assets/svg/azkar.svg";
-
-  /// Assets for svgAzkarB
-  /// assets/svg/azkar_b.svg
-  static const String svgAzkarB = "assets/svg/azkar_b.svg";
 
   /// Assets for svgBackward
   /// assets/svg/backward.svg
@@ -74,10 +42,6 @@ class SvgPath {
   /// assets/svg/bookmark3.svg
   static const String svgBookmark3 = "assets/svg/bookmark3.svg";
 
-  /// Assets for svgBookmarkIc
-  /// assets/svg/bookmark_ic.svg
-  static const String svgBookmarkIc = "assets/svg/bookmark_ic.svg";
-
   /// Assets for svgBookmarkIcon
   /// assets/svg/bookmark_icon.svg
   static const String svgBookmarkIcon = "assets/svg/bookmark_icon.svg";
@@ -93,10 +57,6 @@ class SvgPath {
   /// Assets for svgBookmarked
   /// assets/svg/bookmarked.svg
   static const String svgBookmarked = "assets/svg/bookmarked.svg";
-
-  /// Assets for svgBooks
-  /// assets/svg/books.svg
-  static const String svgBooks = "assets/svg/books.svg";
 
   /// Assets for svgButtonCurve
   /// assets/svg/button_curve.svg
@@ -118,81 +78,17 @@ class SvgPath {
   /// assets/svg/decorations.svg
   static const String svgDecorations = "assets/svg/decorations.svg";
 
-  /// Assets for svgEmail
-  /// assets/svg/email.svg
-  static const String svgEmail = "assets/svg/email.svg";
-
   /// Assets for svgFontSize
   /// assets/svg/font_size.svg
   static const String svgFontSize = "assets/svg/font_size.svg";
-
-  /// Assets for svgHijri1
-  /// assets/svg/hijri/1.svg
-  static const String svgHijri1 = "assets/svg/hijri/1.svg";
-
-  /// Assets for svgHijri10
-  /// assets/svg/hijri/10.svg
-  static const String svgHijri10 = "assets/svg/hijri/10.svg";
-
-  /// Assets for svgHijri11
-  /// assets/svg/hijri/11.svg
-  static const String svgHijri11 = "assets/svg/hijri/11.svg";
-
-  /// Assets for svgHijri12
-  /// assets/svg/hijri/12.svg
-  static const String svgHijri12 = "assets/svg/hijri/12.svg";
-
-  /// Assets for svgHijri2
-  /// assets/svg/hijri/2.svg
-  static const String svgHijri2 = "assets/svg/hijri/2.svg";
-
-  /// Assets for svgHijri3
-  /// assets/svg/hijri/3.svg
-  static const String svgHijri3 = "assets/svg/hijri/3.svg";
-
-  /// Assets for svgHijri4
-  /// assets/svg/hijri/4.svg
-  static const String svgHijri4 = "assets/svg/hijri/4.svg";
-
-  /// Assets for svgHijri5
-  /// assets/svg/hijri/5.svg
-  static const String svgHijri5 = "assets/svg/hijri/5.svg";
-
-  /// Assets for svgHijri6
-  /// assets/svg/hijri/6.svg
-  static const String svgHijri6 = "assets/svg/hijri/6.svg";
-
-  /// Assets for svgHijri7
-  /// assets/svg/hijri/7.svg
-  static const String svgHijri7 = "assets/svg/hijri/7.svg";
-
-  /// Assets for svgHijri8
-  /// assets/svg/hijri/8.svg
-  static const String svgHijri8 = "assets/svg/hijri/8.svg";
-
-  /// Assets for svgHijri9
-  /// assets/svg/hijri/9.svg
-  static const String svgHijri9 = "assets/svg/hijri/9.svg";
 
   /// Assets for svgHome
   /// assets/svg/home.svg
   static const String svgHome = "assets/svg/home.svg";
 
-  /// Assets for svgLeftBook
-  /// assets/svg/left_book.svg
-  static const String svgLeftBook = "assets/svg/left_book.svg";
-
   /// Assets for svgListIcon
   /// assets/svg/list_icon.svg
   static const String svgListIcon = "assets/svg/list_icon.svg";
-
-  /// Assets for svgMenuCurve
-  /// assets/svg/menu_curve.svg
-  static const String svgMenuCurve = "assets/svg/menu_curve.svg";
-
-  /// Assets for svgNightOfQadir
-  /// assets/svg/nightOfQadir.svg
-  static const String svgNightOfQadir = "assets/svg/nightOfQadir.svg";
 
   /// Assets for svgNotifications
   /// assets/svg/notifications.svg
@@ -214,14 +110,6 @@ class SvgPath {
   /// assets/svg/play-arrow.svg
   static const String svgPlayArrow = "assets/svg/play-arrow.svg";
 
-  /// Assets for svgPlayAyahNum
-  /// assets/svg/play_ayah_num.svg
-  static const String svgPlayAyahNum = "assets/svg/play_ayah_num.svg";
-
-  /// Assets for svgPlayPage
-  /// assets/svg/play_page.svg
-  static const String svgPlayPage = "assets/svg/play_page.svg";
-
   /// Assets for svgPlaylist
   /// assets/svg/playlist.svg
   static const String svgPlaylist = "assets/svg/playlist.svg";
@@ -230,29 +118,13 @@ class SvgPath {
   /// assets/svg/quran_au_ic.svg
   static const String svgQuranAuIc = "assets/svg/quran_au_ic.svg";
 
-  /// Assets for svgQuranIcS
-  /// assets/svg/quran_ic_s.svg
-  static const String svgQuranIcS = "assets/svg/quran_ic_s.svg";
-
   /// Assets for svgRewind
   /// assets/svg/rewind.svg
   static const String svgRewind = "assets/svg/rewind.svg";
 
-  /// Assets for svgRightBook
-  /// assets/svg/right_book.svg
-  static const String svgRightBook = "assets/svg/right_book.svg";
-
-  /// Assets for svgSajdaIcon
-  /// assets/svg/sajda_icon.svg
-  static const String svgSajdaIcon = "assets/svg/sajda_icon.svg";
-
   /// Assets for svgSearchIcon
   /// assets/svg/search_icon.svg
   static const String svgSearchIcon = "assets/svg/search_icon.svg";
-
-  /// Assets for svgShare
-  /// assets/svg/share.svg
-  static const String svgShare = "assets/svg/share.svg";
 
   /// Assets for svgShareIcon
   /// assets/svg/share_icon.svg
@@ -262,17 +134,9 @@ class SvgPath {
   /// assets/svg/slider_ic.svg
   static const String svgSliderIc = "assets/svg/slider_ic.svg";
 
-  /// Assets for svgSliderIc2
-  /// assets/svg/slider_ic2.svg
-  static const String svgSliderIc2 = "assets/svg/slider_ic2.svg";
-
   /// Assets for svgSoraNum
   /// assets/svg/sora_num.svg
   static const String svgSoraNum = "assets/svg/sora_num.svg";
-
-  /// Assets for svgSpaceLine
-  /// assets/svg/space_line.svg
-  static const String svgSpaceLine = "assets/svg/space_line.svg";
 
   /// Assets for svgSplashIcon
   /// assets/svg/splash_icon.svg
@@ -305,14 +169,6 @@ class SvgPath {
   /// Assets for svgSurahBanner4
   /// assets/svg/surah_banner4.svg
   static const String svgSurahBanner4 = "assets/svg/surah_banner4.svg";
-
-  /// Assets for svgSurahBannerAyah1
-  /// assets/svg/surah_banner_ayah1.svg
-  static const String svgSurahBannerAyah1 = "assets/svg/surah_banner_ayah1.svg";
-
-  /// Assets for svgSurahBannerAyah2
-  /// assets/svg/surah_banner_ayah2.svg
-  static const String svgSurahBannerAyah2 = "assets/svg/surah_banner_ayah2.svg";
 
   /// Assets for svgSurahName001
   /// assets/svg/surah_name/001.svg
@@ -770,14 +626,6 @@ class SvgPath {
   /// assets/svg/surah_name/0099.svg
   static const String svgSurahName0099 = "assets/svg/surah_name/0099.svg";
 
-  /// Assets for svgTafseer
-  /// assets/svg/tafseer.svg
-  static const String svgTafseer = "assets/svg/tafseer.svg";
-
-  /// Assets for svgTafseerBook
-  /// assets/svg/tafseer_book.svg
-  static const String svgTafseerBook = "assets/svg/tafseer_book.svg";
-
   /// Assets for svgTafseerWhite
   /// assets/svg/tafseer_white.svg
   static const String svgTafseerWhite = "assets/svg/tafseer_white.svg";
@@ -785,15 +633,6 @@ class SvgPath {
   /// Assets for svgTafsirIcon
   /// assets/svg/tafsir_icon.svg
   static const String svgTafsirIcon = "assets/svg/tafsir_icon.svg";
-
-  /// Assets for svgTashkil
-  /// assets/svg/tashkil.svg
-  static const String svgTashkil = "assets/svg/tashkil.svg";
-
-  /// Assets for svgTenDaysOfDhulHijjah
-  /// assets/svg/tenDaysOfDhul-Hijjah.svg
-  static const String svgTenDaysOfDhulHijjah =
-      "assets/svg/tenDaysOfDhul-Hijjah.svg";
 
   /// Assets for svgTheme0
   /// assets/svg/theme0.svg
@@ -810,8 +649,4 @@ class SvgPath {
   /// Assets for svgTheme3
   /// assets/svg/theme3.svg
   static const String svgTheme3 = "assets/svg/theme3.svg";
-
-  /// Assets for svgBookBack
-  /// assets/svg/book_back.svg
-  static const String svgBookBack = "assets/svg/book_back.svg";
 }

@@ -2,9 +2,6 @@ import 'package:get/get.dart';
 
 import '/presentation/screens/home/home_screen.dart';
 import '../../../presentation/controllers/theme_controller.dart';
-import '../../../presentation/screens/adhkar/screens/adhkar_view.dart';
-import '../../../presentation/screens/alwaqf_screen/alwaqf_screen.dart';
-import '../../../presentation/screens/books/screens/books_screen.dart';
 import '../../../presentation/screens/quran_page/quran.dart';
 import '../../../presentation/screens/surah_audio/surah_audio.dart';
 import 'api_constants.dart';
@@ -64,32 +61,11 @@ final List screensList = [
     'width': 240.0,
   },
   {
-    'name': '',
-    'svgUrl': 'assets/svg/alwaqf.svg',
-    'imagePath': 'assets/images/audio.png',
-    'route': () => AlwaqfScreen(),
-    'width': 70.0,
-  },
-  {
-    'name': 'azkar',
-    'svgUrl': 'assets/svg/azkar.svg',
-    'imagePath': 'assets/images/athkar.png',
-    'route': () => const AdhkarView(),
-    'width': 70.0,
-  },
-  {
     'name': 'quranAudio',
     'svgUrl': 'assets/svg/quran_au_ic.svg',
     'imagePath': 'assets/images/audio.png',
     'route': () => const AudioScreen(),
     'width': 240.0,
-  },
-  {
-    'name': 'tafsirLibrary',
-    'svgUrl': 'assets/svg/tafseer_white.svg',
-    'imagePath': 'assets/images/tafsir_books.jpg',
-    'route': () => BooksScreen(),
-    'width': 326.0,
   },
 ];
 

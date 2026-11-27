@@ -9,13 +9,11 @@ import '/core/utils/constants/extensions/extensions.dart';
 import '/core/utils/constants/lottie.dart';
 import '/core/utils/constants/lottie_constants.dart';
 import '../../../controllers/general/general_controller.dart';
-import '../../calendar/events.dart';
 import '../../quran_page/quran.dart';
 
 class LastRead extends StatelessWidget {
   LastRead({super.key});
 
-  final countdownCtrl = EventController.instance;
   final generalCtrl = GeneralController.instance;
   final quranCtrl = QuranController.instance;
 

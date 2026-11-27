@@ -102,177 +102,159 @@ class SelectScreenBuild extends StatelessWidget {
                         child: Wrap(
                           children: List.generate(
                             screensList.length,
-                            (index) => index == 2
-                                ? const SizedBox.shrink()
-                                : Obx(() {
-                                    final isSelected =
-                                        index ==
-                                        generalCtrl
+                            (index) => Obx(() {
+                              final isSelected =
+                                  index ==
+                                  generalCtrl.state.screenSelectedValue.value;
+                              return AnimatedOpacity(
+                                opacity: isSelected ? 1 : .45,
+                                duration: const Duration(milliseconds: 300),
+                                child: GestureDetector(
+                                  onTap: () {
+                                    generalCtrl
                                             .state
                                             .screenSelectedValue
-                                            .value;
-                                    return AnimatedOpacity(
-                                      opacity: isSelected ? 1 : .45,
-                                      duration: const Duration(
-                                        milliseconds: 300,
-                                      ),
-                                      child: GestureDetector(
-                                        onTap: () {
-                                          generalCtrl
-                                                  .state
-                                                  .screenSelectedValue
-                                                  .value =
-                                              index;
-                                          GetStorage().write(
-                                            SCREEN_SELECTED_VALUE,
-                                            index,
-                                          );
-                                          GetStorage().write(
-                                            IS_SCREEN_SELECTED_VALUE,
-                                            true,
-                                          );
-                                        },
-                                        child: AnimatedScale(
-                                          scale: isSelected ? 1.0 : 0.95,
-                                          duration: const Duration(
-                                            milliseconds: 300,
+                                            .value =
+                                        index;
+                                    GetStorage().write(
+                                      SCREEN_SELECTED_VALUE,
+                                      index,
+                                    );
+                                    GetStorage().write(
+                                      IS_SCREEN_SELECTED_VALUE,
+                                      true,
+                                    );
+                                  },
+                                  child: AnimatedScale(
+                                    scale: isSelected ? 1.0 : 0.95,
+                                    duration: const Duration(milliseconds: 300),
+                                    child: Column(
+                                      children: [
+                                        Container(
+                                          padding: const EdgeInsets.symmetric(
+                                            horizontal: 8.0,
+                                            vertical: 4.0,
                                           ),
-                                          child: Column(
-                                            children: [
-                                              Container(
-                                                padding:
-                                                    const EdgeInsets.symmetric(
-                                                      horizontal: 8.0,
-                                                      vertical: 4.0,
-                                                    ),
-                                                decoration: BoxDecoration(
-                                                  color: Theme.of(context)
-                                                      .colorScheme
-                                                      .primary
-                                                      .withValues(alpha: .15),
-                                                  borderRadius:
-                                                      const BorderRadius.all(
-                                                        Radius.circular(10),
-                                                      ),
+                                          decoration: BoxDecoration(
+                                            color: Theme.of(context)
+                                                .colorScheme
+                                                .primary
+                                                .withValues(alpha: .15),
+                                            borderRadius:
+                                                const BorderRadius.all(
+                                                  Radius.circular(10),
                                                 ),
-                                                child: Text(
-                                                  '${screensList[index]['name']}'
-                                                      .tr,
-                                                  style: TextStyle(
-                                                    color: Theme.of(
-                                                      context,
-                                                    ).hintColor,
-                                                    fontFamily: 'kufi',
-                                                    fontStyle: FontStyle.italic,
-                                                    fontSize: 14,
-                                                  ),
-                                                ),
-                                              ),
-                                              const Gap(4),
-                                              Container(
-                                                width: 120,
-                                                margin:
-                                                    const EdgeInsets.symmetric(
-                                                      horizontal: 16.0,
-                                                    ),
-                                                decoration: BoxDecoration(
-                                                  borderRadius:
-                                                      const BorderRadius.all(
-                                                        Radius.circular(12.0),
-                                                      ),
-                                                  border: Border.all(
-                                                    color: isSelected
-                                                        ? Theme.of(
-                                                            context,
-                                                          ).colorScheme.surface
-                                                        : Theme.of(context)
-                                                              .colorScheme
-                                                              .surface
-                                                              .withValues(
-                                                                alpha: 0.3,
-                                                              ),
-                                                    width: isSelected ? 2 : 1,
-                                                  ),
-                                                  color: Theme.of(
-                                                    context,
-                                                  ).colorScheme.primary,
-                                                  boxShadow: isSelected
-                                                      ? [
-                                                          BoxShadow(
-                                                            color:
-                                                                Theme.of(
-                                                                      context,
-                                                                    )
-                                                                    .colorScheme
-                                                                    .surface
-                                                                    .withValues(
-                                                                      alpha:
-                                                                          0.3,
-                                                                    ),
-                                                            blurRadius: 8,
-                                                            spreadRadius: 1,
-                                                          ),
-                                                        ]
-                                                      : null,
-                                                ),
-                                                child: ClipRRect(
-                                                  borderRadius:
-                                                      const BorderRadius.all(
-                                                        Radius.circular(11.0),
-                                                      ),
-                                                  child: Image.asset(
-                                                    screensList[index]['imagePath'],
-                                                  ),
-                                                ),
-                                              ),
-                                              const Gap(8),
-                                              Container(
-                                                height: 22,
-                                                width: 22,
-                                                decoration: BoxDecoration(
-                                                  borderRadius:
-                                                      const BorderRadius.all(
-                                                        Radius.circular(22.0),
-                                                      ),
-                                                  border: Border.all(
-                                                    color: Theme.of(
-                                                      context,
-                                                    ).colorScheme.surface,
-                                                    width: 2,
-                                                  ),
-                                                  gradient: isSelected
-                                                      ? LinearGradient(
-                                                          colors: [
-                                                            Theme.of(context)
-                                                                .colorScheme
-                                                                .surface,
-                                                            Theme.of(context)
-                                                                .colorScheme
-                                                                .primary,
-                                                          ],
-                                                        )
-                                                      : null,
-                                                  color: isSelected
-                                                      ? null
-                                                      : Theme.of(
-                                                          context,
-                                                        ).colorScheme.primary,
-                                                ),
-                                                child: isSelected
-                                                    ? const Icon(
-                                                        Icons.done,
-                                                        size: 14,
-                                                        color: Colors.white,
-                                                      )
-                                                    : null,
-                                              ),
-                                              const Gap(16),
-                                            ],
+                                          ),
+                                          child: Text(
+                                            '${screensList[index]['name']}'.tr,
+                                            style: TextStyle(
+                                              color: Theme.of(
+                                                context,
+                                              ).hintColor,
+                                              fontFamily: 'kufi',
+                                              fontStyle: FontStyle.italic,
+                                              fontSize: 14,
+                                            ),
                                           ),
                                         ),
-                                      ),
-                                    );
-                                  }),
+                                        const Gap(4),
+                                        Container(
+                                          width: 120,
+                                          margin: const EdgeInsets.symmetric(
+                                            horizontal: 16.0,
+                                          ),
+                                          decoration: BoxDecoration(
+                                            borderRadius:
+                                                const BorderRadius.all(
+                                                  Radius.circular(12.0),
+                                                ),
+                                            border: Border.all(
+                                              color: isSelected
+                                                  ? Theme.of(
+                                                      context,
+                                                    ).colorScheme.surface
+                                                  : Theme.of(context)
+                                                        .colorScheme
+                                                        .surface
+                                                        .withValues(alpha: 0.3),
+                                              width: isSelected ? 2 : 1,
+                                            ),
+                                            color: Theme.of(
+                                              context,
+                                            ).colorScheme.primary,
+                                            boxShadow: isSelected
+                                                ? [
+                                                    BoxShadow(
+                                                      color: Theme.of(context)
+                                                          .colorScheme
+                                                          .surface
+                                                          .withValues(
+                                                            alpha: 0.3,
+                                                          ),
+                                                      blurRadius: 8,
+                                                      spreadRadius: 1,
+                                                    ),
+                                                  ]
+                                                : null,
+                                          ),
+                                          child: ClipRRect(
+                                            borderRadius:
+                                                const BorderRadius.all(
+                                                  Radius.circular(11.0),
+                                                ),
+                                            child: Image.asset(
+                                              screensList[index]['imagePath'],
+                                            ),
+                                          ),
+                                        ),
+                                        const Gap(8),
+                                        Container(
+                                          height: 22,
+                                          width: 22,
+                                          decoration: BoxDecoration(
+                                            borderRadius:
+                                                const BorderRadius.all(
+                                                  Radius.circular(22.0),
+                                                ),
+                                            border: Border.all(
+                                              color: Theme.of(
+                                                context,
+                                              ).colorScheme.surface,
+                                              width: 2,
+                                            ),
+                                            gradient: isSelected
+                                                ? LinearGradient(
+                                                    colors: [
+                                                      Theme.of(
+                                                        context,
+                                                      ).colorScheme.surface,
+                                                      Theme.of(
+                                                        context,
+                                                      ).colorScheme.primary,
+                                                    ],
+                                                  )
+                                                : null,
+                                            color: isSelected
+                                                ? null
+                                                : Theme.of(
+                                                    context,
+                                                  ).colorScheme.primary,
+                                          ),
+                                          child: isSelected
+                                              ? const Icon(
+                                                  Icons.done,
+                                                  size: 14,
+                                                  color: Colors.white,
+                                                )
+                                              : null,
+                                        ),
+                                        const Gap(16),
+                                      ],
+                                    ),
+                                  ),
+                                ),
+                              );
+                            }),
                           ),
                         ),
                       ),

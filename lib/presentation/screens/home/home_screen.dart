@@ -1,4 +1,3 @@
-import 'package:quran_berber/presentation/screens/home/widgets/hijri_widget.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:gap/gap.dart';
@@ -8,7 +7,6 @@ import '/core/utils/constants/extensions/extensions.dart';
 import '../../../core/widgets/tab_bar_widget.dart';
 import '../../controllers/theme_controller.dart';
 import 'widgets/ayah_tafsir_widget.dart';
-import 'widgets/daily_zeker.dart';
 import 'widgets/last_read.dart';
 import 'widgets/screens_list.dart';
 
@@ -50,14 +48,10 @@ class HomeScreen extends StatelessWidget {
                           padding: EdgeInsets.zero,
                           children: [
                             const Gap(16),
-                            Center(child: HijriWidget()),
-                            const Gap(16),
                             const ScreensList(),
                             const Gap(8),
                             LastRead(),
                             AyahTafsirWidget(),
-                            const Gap(16),
-                            DailyZeker(),
                             const Gap(16),
                           ],
                         ),
@@ -69,20 +63,12 @@ class HomeScreen extends StatelessWidget {
                               children: [
                                 Expanded(
                                   flex: 4,
-                                  child: Column(
-                                    children: [
-                                      HijriWidget(),
-                                      const Gap(8),
-                                      LastRead(),
-                                    ],
-                                  ),
+                                  child: Column(children: [LastRead()]),
                                 ),
                                 const Expanded(flex: 4, child: ScreensList()),
                               ],
                             ),
                             AyahTafsirWidget(),
-                            const Gap(16),
-                            DailyZeker(),
                             const Gap(16),
                           ],
                         ),

@@ -13,13 +13,9 @@ import '/presentation/controllers/daily_ayah_controller.dart';
 import '/presentation/controllers/general/general_controller.dart';
 import '/presentation/controllers/settings_controller.dart';
 import '/presentation/controllers/theme_controller.dart';
-import '/presentation/screens/adhkar/controller/adhkar_controller.dart';
-import '/presentation/screens/books/controller/books_controller.dart';
-import '/presentation/screens/ourApp/controller/ourApps_controller.dart';
 import '/presentation/screens/quran_page/quran.dart';
 import '/presentation/screens/quran_page/widgets/search/controller/quran_search_controller.dart';
 import '/presentation/screens/splash/splash.dart';
-import '/presentation/screens/whats_new/whats_new.dart';
 import '../utils/helpers/ui_helper.dart';
 import '../widgets/local_notification/controller/local_notifications_controller.dart';
 
@@ -78,10 +74,6 @@ class ServicesLocator {
       () => Get.put<SettingsController>(SettingsController(), permanent: true),
     );
 
-    sl.registerSingleton<AzkarController>(
-      Get.put<AzkarController>(AzkarController(), permanent: true),
-    );
-
     sl.registerLazySingleton<ShareController>(
       () => Get.put<ShareController>(ShareController(), permanent: true),
     );
@@ -97,10 +89,6 @@ class ServicesLocator {
       ),
     );
 
-    sl.registerLazySingleton<OurAppsController>(
-      () => Get.put<OurAppsController>(OurAppsController(), permanent: true),
-    );
-
     sl.registerLazySingleton<KhatmahController>(
       () => Get.put<KhatmahController>(KhatmahController(), permanent: true),
     );
@@ -108,14 +96,6 @@ class ServicesLocator {
     sl.registerLazySingleton<DailyAyahController>(
       () =>
           Get.put<DailyAyahController>(DailyAyahController(), permanent: true),
-    );
-
-    sl.registerLazySingleton<BooksController>(
-      () => Get.put<BooksController>(BooksController(), permanent: true),
-    );
-
-    sl.registerLazySingleton<WhatsNewController>(
-      () => Get.put<WhatsNewController>(WhatsNewController(), permanent: true),
     );
 
     sl.registerLazySingleton<LocalNotificationsController>(

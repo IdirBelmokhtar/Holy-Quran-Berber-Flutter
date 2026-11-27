@@ -7,7 +7,6 @@ import 'package:get_storage/get_storage.dart';
 import 'package:quran_library/quran_library.dart';
 
 import '../../core/utils/constants/shared_preferences_constants.dart';
-import '../screens/calendar/events.dart';
 import '../screens/quran_page/quran.dart';
 
 class DailyAyahController extends GetxController {
@@ -27,10 +26,15 @@ class DailyAyahController extends GetxController {
     super.onInit();
   }
 
+  /// Day key used to keep the same ayah for the whole day.
+  String get _todayKey {
+    final now = DateTime.now();
+    return '${now.year}-${now.month.toString().padLeft(2, '0')}-${now.day.toString().padLeft(2, '0')}';
+  }
+
   bool get _hasAyahSettedForThisDay {
     final settedDate = box.read(SETTED_DATE_FOR_AYAH);
-    return (settedDate != null &&
-        settedDate == EventController.instance.hijriNow.fullDate());
+    return (settedDate != null && settedDate == _todayKey);
   }
 
   String get tafsirRadioValue => box.read(TAFSIR_OF_THE_DAY_RADIO_VALUE) ?? '0';
@@ -83,10 +87,7 @@ class DailyAyahController extends GetxController {
           surahNum: 0,
         ),
       );
-      log(
-        "date: ${EventController.instance.hijriNow.fullDate()}",
-        name: 'CAHECH AYAH',
-      );
+      log("date: $_todayKey", name: 'CAHECH AYAH');
       return cachedAyah;
     }
     final random = math.Random().nextInt(quranCtrl.state.allAyahs.length);
@@ -135,10 +136,7 @@ class DailyAyahController extends GetxController {
       ..write(AYAH_OF_THE_DAY_AND_AYAH_NUMBER, '${ayah!.ayahUQNumber}')
       ..write(TAFSIR_OF_THE_DAY_AND_TAFSIR_NUMBER, '${selectedTafsir!.id}')
       ..write(TAFSIR_OF_THE_DAY_RADIO_VALUE, '${radioValue.value}')
-      ..write(
-        SETTED_DATE_FOR_AYAH,
-        EventController.instance.hijriNow.fullDate(),
-      );
+      ..write(SETTED_DATE_FOR_AYAH, _todayKey);
     return ayah;
   }
 }

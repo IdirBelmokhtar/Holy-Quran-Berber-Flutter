@@ -7,8 +7,6 @@ import '/core/widgets/select_screen_build.dart';
 import '/presentation/controllers/theme_controller.dart';
 import '../../presentation/controllers/general/general_controller.dart';
 import '../../presentation/screens/about_app/about_app.dart';
-import '../../presentation/screens/calendar/widgets/calender_settings.dart';
-import '../../presentation/screens/ourApp/screen/ourApps_screen.dart';
 import '../../presentation/screens/quran_page/quran.dart';
 import '../utils/constants/extensions/extensions.dart';
 import '../utils/constants/svg_constants.dart';
@@ -19,9 +17,7 @@ import 'theme_change.dart';
 
 class SettingsList extends StatelessWidget {
   final bool? isQuranSetting;
-  final bool? isCalendarSetting;
-  SettingsList({Key? key, this.isQuranSetting, this.isCalendarSetting = false})
-    : super(key: key);
+  SettingsList({Key? key, this.isQuranSetting}) : super(key: key);
   final generalCtrl = GeneralController.instance;
   final quranCtrl = QuranController.instance;
 
@@ -108,12 +104,6 @@ class SettingsList extends StatelessWidget {
                                 isQuranSetting!
                                     ? MushafSettings()
                                     : const SizedBox.shrink(),
-                                isCalendarSetting!
-                                    ? const Gap(24)
-                                    : const SizedBox.shrink(),
-                                isCalendarSetting!
-                                    ? const CalenderSettings()
-                                    : const SizedBox.shrink(),
                                 const Gap(24),
                                 const ThemeChange(),
                                 const Gap(24),
@@ -143,22 +133,6 @@ class SettingsList extends StatelessWidget {
       ),
       child: Column(
         children: [
-          _buildSettingsItem(
-            context,
-            icon: customSvgWithColor(
-              SvgPath.svgAppLogo,
-              width: 50.0,
-              color: Get.theme.colorScheme.primary,
-            ),
-            title: 'ourApps'.tr,
-            onTap: () {
-              Get.to(() => const OurApps());
-            },
-          ),
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 16.0),
-            child: context.hDivider(width: double.infinity),
-          ),
           _buildSettingsItem(
             context,
             icon: customSvgWithCustomColor(SvgPath.svgSplashIcon, height: 30),

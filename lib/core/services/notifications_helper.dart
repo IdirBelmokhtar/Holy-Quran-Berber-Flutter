@@ -2,9 +2,7 @@ import 'dart:developer' show log;
 
 import 'package:awesome_notifications/awesome_notifications.dart';
 import 'package:flutter/material.dart' show Colors;
-import 'package:get/get.dart';
 
-import '../../presentation/screens/adhkar/controller/adhkar_controller.dart';
 import '../widgets/local_notification/controller/local_notifications_controller.dart';
 
 class NotifyHelper {
@@ -17,8 +15,8 @@ class NotifyHelper {
     DateTime? time,
     Map<String, String?>? payload,
   }) async {
-    String localTimeZone =
-        await AwesomeNotifications().getLocalTimeZoneIdentifier();
+    String localTimeZone = await AwesomeNotifications()
+        .getLocalTimeZoneIdentifier();
 
     log('reminderId: $reminderId');
     AwesomeNotifications().createNotification(
@@ -162,10 +160,5 @@ class NotifyHelper {
       'Received Action: ${receivedAction.body} Received Action ID: ${receivedAction.id}',
       name: 'NotifyHelper',
     );
-    if ('reminders'.tr == receivedAction.title!) {
-      AzkarController.instance.onAdhkarNotificationsReceived(
-        receivedAction.body!,
-      );
-    }
   }
 }

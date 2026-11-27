@@ -23,59 +23,5 @@ class AppConstants {
       languageCode: 'fr',
       appLang: 'Langue de l\'application',
     ),
-    LanguageModel(
-      languageName: 'Español',
-      countryCode: '',
-      languageCode: 'es',
-      appLang: 'Idioma de la aplicación',
-    ),
-    LanguageModel(
-      languageName: 'Türkçe',
-      countryCode: '',
-      languageCode: 'tr',
-      appLang: 'Uygulama Dili',
-    ),
-    LanguageModel(
-      languageName: 'বাংলা',
-      countryCode: '',
-      languageCode: 'bn',
-      appLang: 'অ্যাপের ভাষা',
-    ),
-    LanguageModel(
-      languageName: 'اردو',
-      countryCode: '',
-      languageCode: 'ur',
-      appLang: 'ایپ کی زبان',
-    ),
-    LanguageModel(
-      languageName: 'Soomaali',
-      countryCode: '',
-      languageCode: 'so',
-      appLang: 'Luqadda Appka',
-    ),
-    LanguageModel(
-      languageName: 'Indonesian',
-      countryCode: '',
-      languageCode: 'id',
-      appLang: 'Bahasa Aplikasi',
-    ),
-    LanguageModel(
-      languageName: 'Filipino',
-      countryCode: '',
-      languageCode: 'ph',
-      appLang: 'Wika ng Aplikasyon',
-    ),
-    LanguageModel(
-      languageName: 'كرمنجي',
-      countryCode: '',
-      languageCode: 'ku',
-      appLang: 'زمانی ئەپ',
-    ),
-    LanguageModel(
-      languageName: 'русский',
-      countryCode: '',
-      languageCode: 'ru',
-      appLang: 'Язык приложения',
-    ),
   ];
 }

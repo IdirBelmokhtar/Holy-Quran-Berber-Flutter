@@ -106,14 +106,6 @@ class SplashScreen extends StatelessWidget {
                   color: context.theme.colorScheme.primary,
                 ),
               ),
-              // Greeting
-              Align(
-                alignment: Alignment.topRight,
-                child: Padding(
-                  padding: const EdgeInsets.only(top: 56.0),
-                  child: s.ramadhanOrEidGreeting(),
-                ),
-              ),
               // Main expanding container
               Obx(
                 () => AnimatedContainer(

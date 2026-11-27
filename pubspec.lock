@@ -433,14 +433,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.35.1"
-  easy_image_viewer:
-    dependency: "direct main"
-    description:
-      name: easy_image_viewer
-      sha256: fb6cb123c3605552cc91150dcdb50ca977001dcddfb71d20caa0c5edc9a80947
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.5.1"
   either_dart:
     dependency: "direct main"
     description:
@@ -534,14 +526,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.4.5"
-  flutter_html:
-    dependency: transitive
-    description:
-      name: flutter_html
-      sha256: "38a2fd702ffdf3243fb7441ab58aa1bc7e6922d95a50db76534de8260638558d"
-      url: "https://pub.dev"
-    source: hosted
-    version: "3.0.0"
   flutter_launcher_icons:
     dependency: "direct main"
     description:
@@ -603,14 +587,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.0.1"
-  flutter_rounded_progress_bar:
-    dependency: "direct main"
-    description:
-      name: flutter_rounded_progress_bar
-      sha256: c35e3eb01467052c4ad441c227cb91d5a8f748fef5926ee572c548fec91e0aec
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.3.2"
   flutter_scale_kit:
     dependency: transitive
     description:
@@ -635,14 +611,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.2"
-  flutter_sliding_box:
-    dependency: "direct main"
-    description:
-      name: flutter_sliding_box
-      sha256: "93d3e42c5128813c53b890a84c1f221ac44c90a38394f00b2acff408df30d7cb"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.1.5"
   flutter_staggered_animations:
     dependency: "direct main"
     description:
@@ -733,30 +701,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.3.2"
-  group_button:
-    dependency: "direct main"
-    description:
-      name: group_button
-      sha256: "0610fcf28ed122bfb4b410fce161a390f7f2531d55d1d65c5375982001415940"
-      url: "https://pub.dev"
-    source: hosted
-    version: "5.3.4"
-  hijri_date:
-    dependency: "direct main"
-    description:
-      name: hijri_date
-      sha256: "2c68fa35a01f0763db501fab2ae659dd5c8156f56492ccf3970eb92c6300aaef"
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.1.0"
-  home_widget:
-    dependency: "direct main"
-    description:
-      name: home_widget
-      sha256: b8d377e6a5aacc65193170addf252cce7868fa621b740cdd7b517a233871c185
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.9.4"
   hooks:
     dependency: transitive
     description:
@@ -766,7 +710,7 @@ packages:
     source: hosted
     version: "2.0.2"
   html:
-    dependency: "direct main"
+    dependency: transitive
     description:
       name: html
       sha256: "6d1264f2dffa1b1101c25a91dff0dc2daee4c18e87cd8538729773c073dbf602"
@@ -805,14 +749,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.10.1"
-  info_popup:
-    dependency: "direct main"
-    description:
-      name: info_popup
-      sha256: "900821c1269b1b1b80baef73d75e87e550c432d98a80031f4438d0b24e20ae18"
-      url: "https://pub.dev"
-    source: hosted
-    version: "4.3.2"
   intl:
     dependency: "direct main"
     description:
@@ -925,14 +861,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "3.0.2"
-  list_counter:
-    dependency: transitive
-    description:
-      name: list_counter
-      sha256: c447ae3dfcd1c55f0152867090e67e219d42fe6d4f2807db4bbe8b8d69912237
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.0.2"
   logger:
     dependency: transitive
     description:
@@ -1229,14 +1157,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.4.2"
-  read_more_less:
-    dependency: "direct main"
-    description:
-      name: read_more_less
-      sha256: b30dbb0b7ead66ae4413d26c609cb5cfa4c1ef9e55ca0c2fbfa4889f3598353b
-      url: "https://pub.dev"
-    source: hosted
-    version: "1.0.1"
   recase:
     dependency: transitive
     description:
@@ -1394,14 +1314,6 @@ packages:
     description: flutter
     source: sdk
     version: "0.0.0"
-  smooth_page_indicator:
-    dependency: "direct main"
-    description:
-      name: smooth_page_indicator
-      sha256: "4b497e9898d095de40d246db943371183fa7482492a88391cfa8415ef94d57ba"
-      url: "https://pub.dev"
-    source: hosted
-    version: "2.0.1"
   source_gen:
     dependency: transitive
     description:
@@ -1474,14 +1386,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.45.0"
-  square_percent_indicater:
-    dependency: "direct main"
-    description:
-      name: square_percent_indicater
-      sha256: "203bf46f100d21ea04b36ccf3f6438424e95b6ee5f65461c81b6061fbcb41968"
-      url: "https://pub.dev"
-    source: hosted
-    version: "0.1.0"
   stack_trace:
     dependency: transitive
     description:

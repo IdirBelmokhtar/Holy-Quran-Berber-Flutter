@@ -39,35 +39,24 @@ class SplashScreenController extends GetxController {
     QuranController.instance.loadSwitchValue();
     QuranController.instance.getLastPage();
     GeneralController.instance.updateGreeting();
+    final int savedScreen = state.box.read(SCREEN_SELECTED_VALUE) ?? 0;
     GeneralController.instance.state.screenSelectedValue.value =
-        state.box.read(SCREEN_SELECTED_VALUE) ?? 0;
+        savedScreen < screensList.length ? savedScreen : 0;
   }
 
   Future startTime() async {
     await Future.delayed(const Duration(seconds: 1));
     state.animate.value = true;
     await Future.delayed(const Duration(seconds: 3));
-    WhatsNewController.instance.navigationPage();
-  }
-
-  Widget ramadhanOrEidGreeting() {
-    if (state.today.hMonth == 9) {
-      return ramadanOrEid('ramadan_white', height: 100.0);
-    } else if (state.generalCtrl.eidDays) {
-      return ramadanOrEid('eid_white', height: 100.0);
-    } else {
-      return const SizedBox.shrink();
-    }
+    WidgetsBinding.instance.addPostFrameCallback(
+      (_) => Get.offAll(() => ScreenTypeL()),
+    );
   }
 
   Widget get customWidget {
     switch (state.customWidget.value) {
       case 0:
         return const LogoAndTitle();
-      case 1:
-        return WhatsNewScreen(
-          newFeatures: WhatsNewController.instance.state.newFeatures,
-        );
       default:
         return const LogoAndTitle();
     }
