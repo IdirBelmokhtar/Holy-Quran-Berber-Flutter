@@ -60,7 +60,7 @@ class PlayWidget extends StatelessWidget {
                         surahCtrl.state.currentAudioListSurahNum.value
                             .toString(),
                         Get.theme.colorScheme.primary,
-                        height: 90,
+                        height: 80,
                         width: 150,
                       ),
                     ),
