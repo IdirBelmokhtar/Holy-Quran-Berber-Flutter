@@ -50,6 +50,7 @@ class QuranHome extends StatelessWidget {
                       ? Stack(
                           children: [
                             TabBarWidget(
+                              showMenu: true,
                               isCenterChild: true,
                               isQuranSetting: true,
                               isNotification: false,

@@ -589,12 +589,6 @@
     "type": "text",
     "placeholders": {}
   },
-  "tabMore": "More",
-  "@tabMore": {
-    "description": "tabMore",
-    "type": "text",
-    "placeholders": {}
-  },
   "shareApp": "Share the app",
   "@shareApp": {
     "description": "shareApp",
@@ -616,6 +610,12 @@
   "followDeviceHint": "Use Night automatically when the device is in dark mode",
   "@followDeviceHint": {
     "description": "followDeviceHint",
+    "type": "text",
+    "placeholders": {}
+  },
+  "menu": "Menu",
+  "@menu": {
+    "description": "menu",
     "type": "text",
     "placeholders": {}
   }

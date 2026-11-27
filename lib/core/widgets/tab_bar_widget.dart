@@ -1,6 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
+import 'package:quran_berber/presentation/screens/main_shell/main_shell.dart';
 import 'package:get/get.dart';
 
 import '/core/utils/constants/extensions/bottom_sheet_extension.dart';
@@ -16,6 +17,9 @@ class TabBarWidget extends StatelessWidget {
   final bool? isQuranSetting;
   final bool isNotification;
   final void Function()? settingOnTap;
+
+  /// Show the ☰ button that opens the app's side menu.
+  final bool showMenu;
   const TabBarWidget({
     super.key,
     required this.isCenterChild,
@@ -23,6 +27,7 @@ class TabBarWidget extends StatelessWidget {
     this.isQuranSetting,
     required this.isNotification,
     this.settingOnTap,
+    this.showMenu = false,
   });
 
   @override
@@ -59,19 +64,22 @@ class TabBarWidget extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.spaceBetween,
               children: [
                 // Left button
-                _buildPillButton(
-                  context,
-                  isNotification
-                      ? () => customBottomSheet(NotificationsScreen())
-                      : null,
-                  isNotification
-                      ? const NotificationIconWidget(
-                          isCurve: false,
-                          iconHeight: 22,
-                          padding: 0.0,
-                        )
-                      : const SizedBox(width: 40),
-                ),
+                if (showMenu)
+                  const MenuButton()
+                else
+                  _buildPillButton(
+                    context,
+                    isNotification
+                        ? () => customBottomSheet(NotificationsScreen())
+                        : null,
+                    isNotification
+                        ? const NotificationIconWidget(
+                            isCurve: false,
+                            iconHeight: 22,
+                            padding: 0.0,
+                          )
+                        : const SizedBox(width: 40),
+                  ),
                 // Center child
                 Expanded(
                   child: isCenterChild ? centerChild! : const SizedBox.shrink(),

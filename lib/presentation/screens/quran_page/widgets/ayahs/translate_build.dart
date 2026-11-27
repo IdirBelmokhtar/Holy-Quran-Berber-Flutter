@@ -31,6 +31,9 @@ class TranslateBuild extends StatelessWidget {
                 builder: (tafsirCtrl) {
                   return QuranLibrary().changeTafsirPopupMenu(
                     TafsirStyle(
+                      // Required by the library's "change tafsir" dialog.
+                      dialogBackgroundColor:
+                          Get.theme.colorScheme.primaryContainer,
                       backgroundColor: Get.theme.colorScheme.primary,
                       textColor: Get.theme.colorScheme.inversePrimary,
                       backgroundTitleColor:

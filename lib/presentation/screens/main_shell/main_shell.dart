@@ -1,43 +1,38 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_app_info/flutter_app_info.dart';
 import 'package:get/get.dart';
 import 'package:quran_library/quran_library.dart';
 
-import '../../controllers/general/general_controller.dart';
+import '../../../core/widgets/app_logo.dart';
+import '../about_app/about_app.dart';
 import '../more/more_screen.dart';
 import '../quran_page/quran.dart';
 import '../surah_audio/surah_audio.dart';
 
-/// The app's main destinations, in display order.
+/// The app's main destinations, in menu order.
 ///
 /// Data-driven so new destinations (e.g. Translation) can be added later.
-enum ShellTab { read, listen, saved, more }
+enum ShellTab { read, listen, saved, settings }
 
 extension ShellTabInfo on ShellTab {
   String get labelKey => switch (this) {
     ShellTab.read => 'tabRead',
     ShellTab.listen => 'tabListen',
     ShellTab.saved => 'tabSaved',
-    ShellTab.more => 'tabMore',
+    ShellTab.settings => 'setting',
   };
 
   IconData get icon => switch (this) {
-    ShellTab.read => Icons.menu_book_outlined,
-    ShellTab.listen => Icons.headphones_outlined,
-    ShellTab.saved => Icons.bookmarks_outlined,
-    ShellTab.more => Icons.grid_view_outlined,
-  };
-
-  IconData get selectedIcon => switch (this) {
     ShellTab.read => Icons.menu_book_rounded,
     ShellTab.listen => Icons.headphones_rounded,
     ShellTab.saved => Icons.bookmarks_rounded,
-    ShellTab.more => Icons.grid_view_rounded,
+    ShellTab.settings => Icons.tune_rounded,
   };
 }
 
-/// Owns the selected tab and is the single entry point for navigating
-/// between destinations (never push a second reader/audio screen).
+/// Owns the current destination and is the single entry point for
+/// navigating between them (never push a second reader/audio screen).
 class MainShellController extends GetxController {
   static MainShellController get instance =>
       GetInstance().putOrFind(() => MainShellController());
@@ -45,18 +40,27 @@ class MainShellController extends GetxController {
   final List<ShellTab> tabs = ShellTab.values;
   final Rx<ShellTab> current = ShellTab.read.obs;
 
-  /// Tabs are built on first visit, then kept alive.
+  /// Destinations are built on first visit, then kept alive.
   final RxSet<ShellTab> visited = <ShellTab>{ShellTab.read}.obs;
 
+  final GlobalKey<ScaffoldState> scaffoldKey = GlobalKey<ScaffoldState>();
+
   bool get isOnRead => current.value == ShellTab.read;
+
+  void openMenu() => scaffoldKey.currentState?.openDrawer();
+
+  void closeMenu() {
+    if (scaffoldKey.currentState?.isDrawerOpen ?? false) {
+      scaffoldKey.currentState?.closeDrawer();
+    }
+  }
 
   void select(ShellTab tab) {
     visited.add(tab);
     current.value = tab;
   }
 
-  /// Shows the Quran reader, optionally at [page] (same numbering as
-  /// [QuranController.changeSurahListOnTap]).
+  /// Shows the Quran reader, optionally at [page] (1-based Mushaf page).
   void openRead({int? page}) {
     select(ShellTab.read);
     if (page != null) _jumpWhenReady(page);
@@ -78,7 +82,7 @@ class MainShellController extends GetxController {
     });
   }
 
-  /// Android back: from another tab go to Read; from Read leave the app.
+  /// Android back: from another destination go to Read; from Read leave.
   void handleBack() {
     if (!isOnRead) {
       select(ShellTab.read);
@@ -88,11 +92,11 @@ class MainShellController extends GetxController {
   }
 }
 
+/// Root screen: the current destination full screen, plus a side menu.
 class MainShell extends StatelessWidget {
   MainShell({super.key});
 
   final shell = MainShellController.instance;
-  final general = GeneralController.instance;
 
   Widget _page(ShellTab tab) {
     switch (tab) {
@@ -102,7 +106,7 @@ class MainShell extends StatelessWidget {
         return const AudioScreen();
       case ShellTab.saved:
         return const KhatmahBookmarksScreen(asTab: true);
-      case ShellTab.more:
+      case ShellTab.settings:
         return const MoreScreen();
     }
   }
@@ -114,117 +118,199 @@ class MainShell extends StatelessWidget {
       onPopInvokedWithResult: (didPop, _) {
         if (!didPop) shell.handleBack();
       },
-      child: Obx(() {
-        final theme = Theme.of(context);
-        final wide = MediaQuery.sizeOf(context).width >= 600;
-        // Immersive reading: hide navigation while the reader hides controls.
-        final showNav = !(shell.isOnRead && !general.state.isShowControl.value);
-        final selectedIndex = shell.tabs.indexOf(shell.current.value);
+      child: Scaffold(
+        key: shell.scaffoldKey,
+        // Opened only from the ☰ button, so page swipes never open it.
+        drawerEnableOpenDragGesture: false,
+        drawer: const AppMenuDrawer(),
+        body: Obx(
+          () => IndexedStack(
+            index: shell.tabs.indexOf(shell.current.value),
+            children: [
+              for (final tab in shell.tabs)
+                shell.visited.contains(tab)
+                    ? _page(tab)
+                    : const SizedBox.shrink(),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
 
-        final body = IndexedStack(
-          index: selectedIndex,
-          children: [
-            for (final tab in shell.tabs)
-              shell.visited.contains(tab)
-                  ? _page(tab)
-                  : const SizedBox.shrink(),
-          ],
-        );
+/// The ☰ button shown in each destination's top bar.
+class MenuButton extends StatelessWidget {
+  const MenuButton({super.key, this.color, this.background});
 
-        final navColors = (
-          background: theme.colorScheme.primary,
-          indicator: theme.colorScheme.surface.withValues(alpha: .35),
-          selected: theme.colorScheme.secondary,
-          unselected: theme.colorScheme.secondary.withValues(alpha: .65),
-        );
+  final Color? color;
+  final Color? background;
 
-        if (wide) {
-          return Scaffold(
-            backgroundColor: navColors.background,
-            body: SafeArea(
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Semantics(
+      button: true,
+      label: 'menu'.tr,
+      child: GestureDetector(
+        onTap: MainShellController.instance.openMenu,
+        child: Container(
+          height: 40,
+          width: 40,
+          alignment: Alignment.center,
+          decoration: BoxDecoration(
+            color: background ?? scheme.surface.withValues(alpha: 0.2),
+            borderRadius: const BorderRadius.all(Radius.circular(14)),
+          ),
+          child: Icon(
+            Icons.menu_rounded,
+            size: 24,
+            color: color ?? scheme.secondary,
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class AppMenuDrawer extends StatelessWidget {
+  const AppMenuDrawer({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final shell = MainShellController.instance;
+    final scheme = Theme.of(context).colorScheme;
+    final ink = Theme.of(context).hintColor;
+    String version = '';
+    try {
+      version = AppInfo.of(context).package.version.toString();
+    } catch (_) {}
+
+    Widget item({
+      required IconData icon,
+      required String label,
+      required bool selected,
+      required VoidCallback onTap,
+    }) {
+      return Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 2),
+        child: Material(
+          color: selected
+              ? scheme.surface.withValues(alpha: .22)
+              : Colors.transparent,
+          borderRadius: const BorderRadius.all(Radius.circular(14)),
+          child: InkWell(
+            borderRadius: const BorderRadius.all(Radius.circular(14)),
+            onTap: onTap,
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
               child: Row(
                 children: [
-                  if (showNav)
-                    NavigationRail(
-                      backgroundColor: navColors.background,
-                      indicatorColor: navColors.indicator,
-                      selectedIndex: selectedIndex,
-                      labelType: NavigationRailLabelType.all,
-                      selectedIconTheme: IconThemeData(
-                        color: navColors.selected,
-                      ),
-                      unselectedIconTheme: IconThemeData(
-                        color: navColors.unselected,
-                      ),
-                      selectedLabelTextStyle: TextStyle(
+                  Icon(icon, color: ink, size: 24),
+                  const SizedBox(width: 16),
+                  Expanded(
+                    child: Text(
+                      label,
+                      style: TextStyle(
                         fontFamily: 'kufi',
-                        fontSize: 12,
-                        color: navColors.selected,
+                        fontSize: 16,
+                        fontWeight: selected
+                            ? FontWeight.bold
+                            : FontWeight.normal,
+                        color: ink,
                       ),
-                      unselectedLabelTextStyle: TextStyle(
-                        fontFamily: 'kufi',
-                        fontSize: 12,
-                        color: navColors.unselected,
-                      ),
-                      onDestinationSelected: (i) => shell.select(shell.tabs[i]),
-                      destinations: [
-                        for (final tab in shell.tabs)
-                          NavigationRailDestination(
-                            icon: Icon(tab.icon),
-                            selectedIcon: Icon(tab.selectedIcon),
-                            label: Text(tab.labelKey.tr),
-                          ),
-                      ],
                     ),
-                  Expanded(child: body),
+                  ),
                 ],
               ),
             ),
-          );
-        }
+          ),
+        ),
+      );
+    }
 
-        return Scaffold(
-          backgroundColor: navColors.background,
-          body: body,
-          bottomNavigationBar: showNav
-              ? NavigationBarTheme(
-                  data: NavigationBarThemeData(
-                    backgroundColor: navColors.background,
-                    indicatorColor: navColors.indicator,
-                    height: 64,
-                    labelTextStyle: WidgetStateProperty.resolveWith(
-                      (states) => TextStyle(
+    return Drawer(
+      backgroundColor: scheme.primaryContainer,
+      child: SafeArea(
+        child: Column(
+          children: [
+            // Header
+            Container(
+              width: double.infinity,
+              margin: const EdgeInsets.all(12),
+              padding: const EdgeInsets.symmetric(vertical: 20),
+              decoration: BoxDecoration(
+                color: scheme.primary,
+                borderRadius: const BorderRadius.all(Radius.circular(20)),
+              ),
+              child: Column(
+                children: [
+                  const AppLogo(size: 64),
+                  const SizedBox(height: 10),
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 12),
+                    child: Text(
+                      'appName'.tr,
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
                         fontFamily: 'kufi',
-                        fontSize: 12,
-                        color: states.contains(WidgetState.selected)
-                            ? navColors.selected
-                            : navColors.unselected,
-                      ),
-                    ),
-                    iconTheme: WidgetStateProperty.resolveWith(
-                      (states) => IconThemeData(
-                        color: states.contains(WidgetState.selected)
-                            ? navColors.selected
-                            : navColors.unselected,
+                        fontSize: 16,
+                        fontWeight: FontWeight.bold,
+                        color: scheme.secondary,
                       ),
                     ),
                   ),
-                  child: NavigationBar(
-                    selectedIndex: selectedIndex,
-                    onDestinationSelected: (i) => shell.select(shell.tabs[i]),
-                    destinations: [
-                      for (final tab in shell.tabs)
-                        NavigationDestination(
-                          icon: Icon(tab.icon),
-                          selectedIcon: Icon(tab.selectedIcon),
-                          label: tab.labelKey.tr,
-                        ),
-                    ],
+                ],
+              ),
+            ),
+            Expanded(
+              child: Obx(
+                () => ListView(
+                  padding: EdgeInsets.zero,
+                  children: [
+                    for (final tab in shell.tabs)
+                      item(
+                        icon: tab.icon,
+                        label: tab.labelKey.tr,
+                        selected: shell.current.value == tab,
+                        onTap: () {
+                          shell.closeMenu();
+                          shell.select(tab);
+                        },
+                      ),
+                    Divider(
+                      indent: 24,
+                      endIndent: 24,
+                      color: scheme.surface.withValues(alpha: .4),
+                    ),
+                    item(
+                      icon: Icons.info_outline_rounded,
+                      label: 'aboutApp'.tr,
+                      selected: false,
+                      onTap: () {
+                        shell.closeMenu();
+                        Get.to(() => const AboutApp());
+                      },
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            if (version.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 12),
+                child: Text(
+                  version,
+                  style: TextStyle(
+                    fontFamily: 'kufi',
+                    fontSize: 12,
+                    color: ink.withValues(alpha: .6),
                   ),
-                )
-              : null,
-        );
-      }),
+                ),
+              ),
+          ],
+        ),
+      ),
     );
   }
 }

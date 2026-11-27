@@ -589,12 +589,6 @@
     "type": "text",
     "placeholders": {}
   },
-  "tabMore": "Plus",
-  "@tabMore": {
-    "description": "tabMore",
-    "type": "text",
-    "placeholders": {}
-  },
   "shareApp": "Partager l'application",
   "@shareApp": {
     "description": "shareApp",
@@ -616,6 +610,12 @@
   "followDeviceHint": "Passer en Nuit automatiquement quand l'appareil est en mode sombre",
   "@followDeviceHint": {
     "description": "followDeviceHint",
+    "type": "text",
+    "placeholders": {}
+  },
+  "menu": "Menu",
+  "@menu": {
+    "description": "menu",
     "type": "text",
     "placeholders": {}
   }

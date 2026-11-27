@@ -96,8 +96,8 @@ Not listed (kept as proper names): reciter names (`reader1`–`reader20`) and ta
 | `tabRead` | Read | Ɣer | |
 | `tabListen` | Listen | Sel | |
 | `tabSaved` | Saved | Yettwaskelsen | |
-| `tabMore` | More | Ugar | |
 | `shareApp` | Share the app | Bḍu asnas | |
 | `licenses` | Licenses | Turagin | |
 | `followDevice` | Follow the device | Ḍfer ibenk | |
 | `followDeviceHint` | Use Night automatically when the device is in dark mode | Seqdec Iḍ s wudem awurman mi ara yili yibenk deg uskar aberkan | |
+| `menu` | Menu | Umuɣ | |

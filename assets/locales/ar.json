@@ -586,12 +586,6 @@
     "type": "text",
     "placeholders": {}
   },
-  "tabMore": "المزيد",
-  "@tabMore": {
-    "description": "tabMore",
-    "type": "text",
-    "placeholders": {}
-  },
   "shareApp": "مشاركة التطبيق",
   "@shareApp": {
     "description": "shareApp",
@@ -613,6 +607,12 @@
   "followDeviceHint": "يُفعَّل الوضع الليلي تلقائيًا عندما يكون الجهاز في الوضع الداكن",
   "@followDeviceHint": {
     "description": "followDeviceHint",
+    "type": "text",
+    "placeholders": {}
+  },
+  "menu": "القائمة",
+  "@menu": {
+    "description": "menu",
     "type": "text",
     "placeholders": {}
   }

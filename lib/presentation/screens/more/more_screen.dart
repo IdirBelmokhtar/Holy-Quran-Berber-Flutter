@@ -8,8 +8,9 @@ import '../../../core/widgets/app_logo.dart';
 import '../../../core/widgets/language_list.dart';
 import '../../../core/widgets/theme_change.dart';
 import '../about_app/about_app.dart';
+import '../main_shell/main_shell.dart';
 
-/// "More" tab: app-wide settings and information.
+/// Settings: app-wide preferences and information.
 class MoreScreen extends StatelessWidget {
   const MoreScreen({super.key});
 
@@ -23,6 +24,25 @@ class MoreScreen extends StatelessWidget {
         child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 16, 16, 32),
           children: [
+            Row(
+              children: [
+                MenuButton(
+                  color: Theme.of(context).colorScheme.secondary,
+                  background: scheme.primary,
+                ),
+                const Gap(12),
+                Text(
+                  'setting'.tr,
+                  style: TextStyle(
+                    fontFamily: 'kufi',
+                    fontSize: 20,
+                    fontWeight: FontWeight.bold,
+                    color: Theme.of(context).hintColor,
+                  ),
+                ),
+              ],
+            ),
+            const Gap(16),
             const _Header(),
             const Gap(24),
             const LanguageList(),
@@ -161,7 +181,11 @@ class _Item extends StatelessWidget {
             Expanded(
               child: Text(
                 title,
-                style: TextStyle(fontFamily: 'kufi', fontSize: 16, color: color),
+                style: TextStyle(
+                  fontFamily: 'kufi',
+                  fontSize: 16,
+                  color: color,
+                ),
               ),
             ),
             Icon(

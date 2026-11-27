@@ -12,7 +12,7 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 | 0 | quran_library upgrade | 2.3.5 → 4.3.0 (pinned, no AI/microphone features), fix blank pages (`setFontsSelected = 0`) | ✅ Done |
 | 1 | Clean-up | Remove upstream modules, unused fonts/assets/packages, junk files, "Al Heekmah" traces | ✅ Done |
 | 2 | Own visual assets | Your logo everywhere, Lucide icons, own ornaments, library fonts for surah names & Basmala, no Lottie | ✅ Done |
-| 3 | New app shell | Tabs Read · Listen · Saved · More (Translation added in step 4), opens on last page, theme names + follow device, Kabyle interface | 🔄 Verifying |
+| 3 | New app shell | Opens full screen on the Mushaf (last page); ☰ side menu: Read · Listen · Saved · Settings · About (Translation added in step 4); theme names + follow device; Kabyle interface | ✅ Done |
 | 4 | Warsh + Hafs | Riwaya choice in onboarding/settings (Warsh recommended); Warsh reader from Android + Warsh Kabyle data; Hafs reader from quran_library + `_hafs` data | ⏳ |
 | 5 | Audio "learn mode" | Arabic → Kabyle verse by verse, repeat each verse ×N, all reciters, lock-screen controls | ⏳ |
 | 6 | Features | Android-style index (surah/juz/hizb eighths), Flutter saved verses, search per riwaya, library tafsir, share-verse image (Quran style), onboarding | ⏳ |
@@ -52,9 +52,9 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 
 | # | Task | Details | Status |
 |---|---|---|---|
-| 3a | Tabbed shell | `MainShell`: Read · Listen · Saved · More; bottom bar on phones, side rail on tablets (≥600 px); hidden while reading in immersive mode; Android back → Read → exit; app opens on Read at the last page | ✅ |
+| 3a | App shell + side menu | `MainShell`: the current screen full screen, ☰ button in each top bar opens a side menu (Read · Listen · Saved · Settings · About). No bottom tab bar (your choice). Android back → Read → exit; app opens on Read at the last page | ✅ |
 | 3a | One navigation path | Every page jump (index, juz, search, bookmarks, khatmah) goes through the shell — never a second reader. **Fixed:** jumps landed one page too far | ✅ |
-| 3b | Remove old home | Home screen, start-screen selector, daily-ayah card and the old screen thumbnails deleted; More tab = language, theme, about, share, licenses | ✅ |
+| 3b | Remove old home | Home screen, start-screen selector, daily-ayah card and the old screen thumbnails deleted; Settings screen = language, theme, about, share, licenses | ✅ |
 | 3c | Theme | Names Emerald / Amber / Sand / Night; previews drawn in code (no upstream thumbnails); **Follow the device** switch (Night when the phone is dark) | ✅ |
 | 3d | Kabyle interface | `kab.json` (Latin script) as 4th language; 154 unused upstream strings removed from all languages; About text rewritten for this app. Review: [KABYLE_TRANSLATION_REVIEW.md](KABYLE_TRANSLATION_REVIEW.md) | ✅ (draft, needs your review) |
 | — | Translation tab | Added in step 4 (depends on Warsh/Hafs choice) | ⏳ |

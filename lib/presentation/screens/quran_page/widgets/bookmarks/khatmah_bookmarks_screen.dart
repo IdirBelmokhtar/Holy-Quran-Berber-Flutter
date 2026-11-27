@@ -29,12 +29,10 @@ class KhatmahBookmarksScreen extends StatelessWidget {
               Row(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  if (!asTab) ...[
-                    context.customWhiteClose(),
-                    const Gap(8),
-                    context.vDivider(height: 20),
-                    const Gap(8),
-                  ],
+                  if (asTab) const MenuButton() else context.customWhiteClose(),
+                  const Gap(8),
+                  context.vDivider(height: 20),
+                  const Gap(8),
                   Flexible(
                     child: Container(
                       height: 40,

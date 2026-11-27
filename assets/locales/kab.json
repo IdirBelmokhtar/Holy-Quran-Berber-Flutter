@@ -589,12 +589,6 @@
     "type": "text",
     "placeholders": {}
   },
-  "tabMore": "Ugar",
-  "@tabMore": {
-    "description": "tabMore",
-    "type": "text",
-    "placeholders": {}
-  },
   "shareApp": "Bḍu asnas",
   "@shareApp": {
     "description": "shareApp",
@@ -616,6 +610,12 @@
   "followDeviceHint": "Seqdec Iḍ s wudem awurman mi ara yili yibenk deg uskar aberkan",
   "@followDeviceHint": {
     "description": "followDeviceHint",
+    "type": "text",
+    "placeholders": {}
+  },
+  "menu": "Umuɣ",
+  "@menu": {
+    "description": "menu",
     "type": "text",
     "placeholders": {}
   }
