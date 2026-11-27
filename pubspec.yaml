@@ -125,6 +125,7 @@ flutter:
     - assets/images/
     - assets/lottie/
     - assets/locales/
+    - assets/licenses/
     - assets/app_icon.png
     - assets/app_icon_mac.png
 

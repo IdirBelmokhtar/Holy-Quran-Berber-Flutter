@@ -3,6 +3,7 @@ import 'dart:io' show Platform;
 import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_app_info/flutter_app_info.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
 import 'package:get_storage/get_storage.dart';
@@ -23,6 +24,7 @@ Future<void> main() async {
   Map<String, Map<String, String>> languages = await dep.init();
   await initializeApp();
   driftRuntimeOptions.dontWarnAboutMultipleDatabases = true;
+  _registerAssetLicenses();
   runApp(
     AppInfo(
       data: await AppInfoData.get(),
@@ -41,8 +43,6 @@ Future<void> initializeApp() async {
   await ServicesLocator().init();
   tz.initializeTimeZones();
 
-  // تهيئة Home Widgets - Initialize Home Widgets
-
   if (!kIsWeb && (Platform.isIOS || Platform.isAndroid)) {
     await BGServices().registerTask();
   }
@@ -53,4 +53,12 @@ Future<void> initializeApp() async {
   // } catch (e) {
   //   print('Failed to enable wakelock: $e');
   // }
+}
+
+/// Licenses of bundled third-party assets (shown on the licenses page).
+void _registerAssetLicenses() {
+  LicenseRegistry.addLicense(() async* {
+    final lucide = await rootBundle.loadString('assets/licenses/lucide.txt');
+    yield LicenseEntryWithLineBreaks(['Lucide icons'], lucide);
+  });
 }
