@@ -63,7 +63,7 @@ final List screensList = [
   },
   {
     'name': 'quranAudio',
-    'svgUrl': 'assets/svg/quran_au_ic.svg',
+    'svgUrl': 'assets/svg/listen_quran.svg',
     'imagePath': 'assets/images/audio.png',
     'route': () => const AudioScreen(),
     'width': 240.0,

@@ -17,10 +17,12 @@ class BackDropWidget extends StatelessWidget {
                   alignment: Alignment.center,
                   child: Padding(
                     padding: const EdgeInsets.only(top: 104.0),
-                    child: statusVisual(
-                      StatusVisualType.audio,
-                      height: 120,
-                      isRepeat: false,
+                    child: customSvgWithColor(
+                      SvgPath.svgListenQuran,
+                      height: 100,
+                      color: Theme.of(
+                        context,
+                      ).colorScheme.primary.withValues(alpha: .75),
                     ),
                   ),
                 ),
@@ -79,10 +81,12 @@ class BackDropWidget extends StatelessWidget {
                   alignment: Alignment.center,
                   child: Padding(
                     padding: const EdgeInsets.only(top: 104.0),
-                    child: statusVisual(
-                      StatusVisualType.audio,
-                      height: 120,
-                      isRepeat: false,
+                    child: customSvgWithColor(
+                      SvgPath.svgListenQuran,
+                      height: 100,
+                      color: Theme.of(
+                        context,
+                      ).colorScheme.primary.withValues(alpha: .75),
                     ),
                   ),
                 ),

@@ -1,5 +1,8 @@
 // ignore_for_file: prefer_single_quotes
 class SvgPath {
+  /// Listen-to-Quran icon (headphones around an open Quran).
+  static const String svgListenQuran = "assets/svg/listen_quran.svg";
+
   SvgPath._();
 
   /// Assets for svgAlert
@@ -105,9 +108,6 @@ class SvgPath {
   /// assets/svg/playlist.svg
   static const String svgPlaylist = "assets/svg/playlist.svg";
 
-  /// Assets for svgQuranAuIc
-  /// assets/svg/quran_au_ic.svg
-  static const String svgQuranAuIc = "assets/svg/quran_au_ic.svg";
 
   /// Assets for svgRewind
   /// assets/svg/rewind.svg

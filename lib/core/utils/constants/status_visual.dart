@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
 /// Small visual states used across the app (loading, empty search, ...).
-enum StatusVisualType { loading, search, notFound, arrow, audio }
+enum StatusVisualType { loading, search, notFound, arrow }
 
 /// Lightweight, native replacement for the former Lottie animations.
 Widget statusVisual(
@@ -36,8 +36,6 @@ Widget statusVisual(
         size: size * .6,
         color: tint,
       );
-    case StatusVisualType.audio:
-      return _softIcon(Icons.headphones_rounded, size, tint);
   }
 }
 
