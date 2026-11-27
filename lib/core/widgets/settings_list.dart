@@ -1,17 +1,12 @@
-import 'package:quran_berber/core/widgets/app_logo.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
 
-import '/core/widgets/select_screen_build.dart';
 import '/presentation/controllers/theme_controller.dart';
 import '../../presentation/controllers/general/general_controller.dart';
-import '../../presentation/screens/about_app/about_app.dart';
 import '../../presentation/screens/quran_page/quran.dart';
 import '../utils/constants/extensions/extensions.dart';
-import 'language_list.dart';
 import 'mushaf_settings.dart';
-import 'select_screen.dart';
 import 'theme_change.dart';
 
 class SettingsList extends StatelessWidget {
@@ -46,13 +41,8 @@ class SettingsList extends StatelessWidget {
           child: SafeArea(
             child: Padding(
               padding: const EdgeInsets.all(12.0),
-              child: Obx(
-                () => generalCtrl.state.showSelectScreenPage.value
-                    ? const SelectScreenBuild(
-                        isButtonBack: true,
-                        isButton: false,
-                      )
-                    : Column(
+              child: Builder(
+                builder: (_) => Column(
                         children: [
                           // Drag handle
                           Container(
@@ -95,8 +85,6 @@ class SettingsList extends StatelessWidget {
                           Flexible(
                             child: ListView(
                               children: [
-                                const Gap(16),
-                                const LanguageList(),
                                 isQuranSetting!
                                     ? const Gap(24)
                                     : const SizedBox.shrink(),
@@ -106,9 +94,6 @@ class SettingsList extends StatelessWidget {
                                 const Gap(24),
                                 const ThemeChange(),
                                 const Gap(24),
-                                const SelectScreen(),
-                                const Gap(24),
-                                _buildSettingsGroup(context),
                               ],
                             ),
                           ),
@@ -119,68 +104,6 @@ class SettingsList extends StatelessWidget {
           ),
         );
       },
-    );
-  }
-
-  Widget _buildSettingsGroup(BuildContext context) {
-    return Container(
-      margin: const EdgeInsets.symmetric(horizontal: 16.0),
-      padding: const EdgeInsets.all(8.0),
-      decoration: BoxDecoration(
-        color: Theme.of(context).colorScheme.surface.withValues(alpha: 0.08),
-        borderRadius: const BorderRadius.all(Radius.circular(16)),
-      ),
-      child: Column(
-        children: [
-          _buildSettingsItem(
-            context,
-            icon: AppLogo(
-              size: 30,
-              color: Theme.of(context).colorScheme.primary,
-            ),
-            title: 'aboutApp'.tr,
-            onTap: () {
-              Get.to(() => const AboutApp());
-            },
-          ),
-        ],
-      ),
-    );
-  }
-
-  Widget _buildSettingsItem(
-    BuildContext context, {
-    required Widget icon,
-    required String title,
-    required VoidCallback onTap,
-  }) {
-    return InkWell(
-      onTap: onTap,
-      borderRadius: const BorderRadius.all(Radius.circular(12)),
-      child: Container(
-        padding: const EdgeInsets.symmetric(horizontal: 16.0, vertical: 12.0),
-        child: Row(
-          children: [
-            SizedBox(width: 40, child: icon),
-            const Gap(12),
-            Expanded(
-              child: Text(
-                title,
-                style: TextStyle(
-                  fontFamily: 'kufi',
-                  fontSize: 16,
-                  color: Theme.of(context).hintColor,
-                ),
-              ),
-            ),
-            Icon(
-              Icons.arrow_forward_ios_rounded,
-              color: Theme.of(context).hintColor.withValues(alpha: 0.5),
-              size: 16,
-            ),
-          ],
-        ),
-      ),
     );
   }
 }

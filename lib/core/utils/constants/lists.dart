@@ -1,10 +1,6 @@
 import 'package:get/get.dart';
-import 'package:quran_berber/core/widgets/app_logo.dart';
 
-import '/presentation/screens/home/home_screen.dart';
 import '../../../presentation/controllers/theme_controller.dart';
-import '../../../presentation/screens/quran_page/quran.dart';
-import '../../../presentation/screens/surah_audio/surah_audio.dart';
 import 'api_constants.dart';
 
 List<String> translateName = <String>[
@@ -46,51 +42,24 @@ const List<String> semanticsTranslateName = <String>[
   'filipino',
 ];
 
-final List screensList = [
-  {
-    'name': 'home',
-    'svgUrl': AppLogo.path,
-    'imagePath': 'assets/images/home.png',
-    'route': () => const HomeScreen(),
-    'width': 240.0,
-  },
-  {
-    'name': 'quran',
-    'svgUrl': AppLogo.path,
-    'imagePath': 'assets/images/pages.png',
-    'route': () => QuranHome(),
-    'width': 240.0,
-  },
-  {
-    'name': 'quranAudio',
-    'svgUrl': 'assets/svg/listen_quran.svg',
-    'imagePath': 'assets/images/audio.png',
-    'route': () => const AudioScreen(),
-    'width': 240.0,
-  },
-];
-
 const List mushafSettingsList = [
-  {'name': 'pages', 'imageUrl': 'assets/images/pages.png'},
-  {'name': 'ayahs', 'imageUrl': 'assets/images/ayahs.png'},
+  {'name': 'pages'},
+  {'name': 'ayahs'},
 ];
 
 const List themeList = [
   {
     'name': AppTheme.blue,
     'title': 'blueMode',
-    'svgUrl': 'assets/svg/theme0.svg',
   },
   {
     'name': AppTheme.brown,
     'title': 'brownMode',
-    'svgUrl': 'assets/svg/theme1.svg',
   },
-  {'name': AppTheme.old, 'title': 'oldMode', 'svgUrl': 'assets/svg/theme3.svg'},
+  {'name': AppTheme.old, 'title': 'oldMode'},
   {
     'name': AppTheme.dark,
     'title': 'darkMode',
-    'svgUrl': 'assets/svg/theme2.svg',
   },
 ];
 

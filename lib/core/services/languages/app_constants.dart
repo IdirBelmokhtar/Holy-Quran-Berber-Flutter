@@ -23,5 +23,11 @@ class AppConstants {
       languageCode: 'fr',
       appLang: 'Langue de l\'application',
     ),
+    LanguageModel(
+      languageName: 'Taqbaylit',
+      countryCode: '',
+      languageCode: 'kab',
+      appLang: 'Tutlayt n usnas',
+    ),
   ];
 }

@@ -9,7 +9,6 @@ import 'package:get_it/get_it.dart';
 import 'package:timezone/data/latest.dart' as tz;
 import 'package:timezone/timezone.dart' as tz;
 
-import '/presentation/controllers/daily_ayah_controller.dart';
 import '/presentation/controllers/general/general_controller.dart';
 import '/presentation/controllers/settings_controller.dart';
 import '/presentation/controllers/theme_controller.dart';
@@ -91,11 +90,6 @@ class ServicesLocator {
 
     sl.registerLazySingleton<KhatmahController>(
       () => Get.put<KhatmahController>(KhatmahController(), permanent: true),
-    );
-
-    sl.registerLazySingleton<DailyAyahController>(
-      () =>
-          Get.put<DailyAyahController>(DailyAyahController(), permanent: true),
     );
 
     sl.registerLazySingleton<LocalNotificationsController>(

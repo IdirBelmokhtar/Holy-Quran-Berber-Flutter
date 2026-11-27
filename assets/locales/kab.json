@@ -1,0 +1,622 @@
+{
+  "appName": "Leqran ameqqran s tmaziɣt",
+  "@appName": {
+    "description": "appName",
+    "type": "text",
+    "placeholders": {}
+  },
+  "bookmarks": "Ticraḍ yettwaskelsen",
+  "@bookmarks": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "save": "Sekles",
+  "@save": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "aya_count": "Amḍan n tyatin",
+  "@aya_count": {
+    "description": "aya_count",
+    "type": "text",
+    "placeholders": {}
+  },
+  "quran_sorah": "Tisuratin",
+  "@quran_sorah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "about_app": "Leqran ameqqran s tmaziɣt yessqerreb-d Leqran i yimsiwlen s tmaziɣt (taqbaylit): ɣer lmuṣḥaf, tfehmeḍ yal taya s tsuqilt-is s teqbaylit, s tira akked s ṣṣut.",
+  "@about_app": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "about_app3": "۞ Tasuqilt s teqbaylit n yal taya, tettwaɣra s ṣṣut.\n۞ Taɣuri n lmuṣḥaf asebter s usebter neɣ taya s taya.\n۞ Asefled n Leqran akk s tuɣac n waṭas n yimeɣriyen, d usider n tsuratin i usefled war Internet.\n۞ Tafsir d tsuqilin i yal taya.\n۞ Anadi askudan deg tyatin n Leqran.\n۞ Asekles n yisebtar d tyatin, d useɣẓen n texetmet-ik.\n۞ Aṭas n yisental n tɣuri, gar-asen asentel n yiḍ.\n\nAd yerr Rebbi lfayda i yal win i t-iɣran, i s-isellen u i d-yemmektin.",
+  "@about_app3": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "email": "Nermes-aɣ",
+  "@email": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "delete": "Kkes",
+  "@delete": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "page": "Asebter",
+  "@page": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "search_word": "Nadi taya",
+  "@search_word": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "themeTitle": "Fren asentel",
+  "@themeTitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "part": "Aḥric",
+  "@part": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "langChange": "Beddel tutlayt",
+  "@langChange": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafIbnkatheerN": "Tafsir n Ibn Kathir",
+  "@tafIbnkatheerN": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafBaghawyN": "Tafsir n al-Baghawi",
+  "@tafBaghawyN": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafQurtubiN": "Tafsir n al-Qurtubi",
+  "@tafQurtubiN": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafSaadiN": "Tafsir n as-Saadi",
+  "@tafSaadiN": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafTabariN": "Tafsir n at-Tabari",
+  "@tafTabariN": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafIbnkatheerD": "Tafsir al-Quran al-Azim",
+  "@tafIbnkatheerD": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafBaghawyD": "Maalim at-Tanzil",
+  "@tafBaghawyD": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafQurtubiD": "Al-Jami li Ahkam al-Quran",
+  "@tafQurtubiD": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafSaadiD": "Taysir al-Karim ar-Rahman",
+  "@tafSaadiD": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafTabariD": "Jami al-Bayan an Tawil ay al-Quran",
+  "@tafTabariD": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "appLang": "Tutlayt n usnas",
+  "@appLang": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "setting": "Iɣewwaṛen",
+  "@setting": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader1": "Abdul Basit",
+  "@reader1": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader2": "Mohamed El-Minshawi",
+  "@reader2": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader3": "Mahmoud Al-Hussary",
+  "@reader3": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader4": "Ahmed Al-Ajamy",
+  "@reader4": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader5": "Maher Al-Muaiqly",
+  "@reader5": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader6": "Saud Al-Shuraim",
+  "@reader6": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader7": "Saad Al-Ghamdi",
+  "@reader7": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader8": "Mustafa Al-Azzawi",
+  "@reader8": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader9": "Nasser Al-Qatami",
+  "@reader9": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader10": "Qader Al-Kurdi",
+  "@reader10": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader11": "Sherzad Taher",
+  "@reader11": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader12": "Abdulrahman Al-Ousi",
+  "@reader12": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader13": "Wadi Al-Yemeni",
+  "@reader13": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader14": "Yasser Al-Dosari",
+  "@reader14": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader15": "Abdullah Al-Juhany",
+  "@reader15": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader16": "Fares Abbad",
+  "@reader16": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader17": "Mohammad Ayoub",
+  "@reader17": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader18": "Maher Al-Muaiqly - Mujawwad",
+  "@reader18": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader19": "Ahmad Al-Nufais - Mujawwad",
+  "@reader19": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reader20": "Yasser Al-Dosari - Mujawwad",
+  "@reader20": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "next": "Ɣer zdat",
+  "@next": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "next_ayah": "Taya i d-iteddun",
+  "@next_ayah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "prev_ayah": "Taya yezrin",
+  "@prev_ayah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafseer": "Tafsir",
+  "@tafseer": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "allJuz": "Ijuzen",
+  "@allJuz": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "addBookmark": "Tacreḍt tettwarna!",
+  "@addBookmark": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "deletedBookmark": "Tacreḍt tettwakkes!",
+  "@deletedBookmark": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "share": "Bḍu asnas",
+  "@share": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "facebook": "Ḍfer-aɣ ɣef Facebook",
+  "@facebook": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "lastRead": "Taɣuri taneggarut",
+  "@lastRead": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "copyAyah": "Taya tettwanɣel",
+  "@copyAyah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "copyTafseer": "Tafsir yettwanɣel",
+  "@copyTafseer": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "noInternet": "Ibenk ur yeqqin ara ɣer Internet!",
+  "@noInternet": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "aboutApp": "Ɣef usnas",
+  "@aboutApp": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "readMore": "Sken ugar",
+  "@readMore": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "readLess": "Sken drus",
+  "@readLess": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "ok": "Ih",
+  "@ok": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "cancel": "Sefsex",
+  "@cancel": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "searchToSurah": "Nadi tasurat",
+  "@searchToSurah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "lastListen": "Asefled aneggaru",
+  "@lastListen": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "hizb": "Ḥizb",
+  "@hizb": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareText": "D aḍris",
+  "@shareText": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareImage": "D tugna",
+  "@shareImage": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "translation": "Tasuqilt",
+  "@translation": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "copy": "Nɣel",
+  "@copy": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "repeatSurah": "Ales tasurat",
+  "@repeatSurah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "replaySurah": "Ales taɣuri n tsurat",
+  "@replaySurah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "skipToPrevious": "Ɣer win yezrin",
+  "@skipToPrevious": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "deletedPlayList": "Tabdart n usefled tettwakkes",
+  "@deletedPlayList": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "createPlayList": "Snulfu-d tabdart n usefled",
+  "@createPlayList": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "playList": "Tibdarin n usefled",
+  "@playList": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "from": "Seg",
+  "@from": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "to": "Ɣer",
+  "@to": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "quran": "Leqran ameqqran",
+  "@quran": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "quranAudio": "Asefled n Leqran",
+  "@quranAudio": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "lang": "Taqbaylit",
+  "@lang": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "juz": "Ajuz",
+  "@juz": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sajda": "Asujed",
+  "@sajda": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pages": "Isebtar",
+  "@pages": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "ayahs": "Tiyatin",
+  "@ayahs": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "choseQuran": "Fren tarrayt n tɣuri",
+  "@choseQuran": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "blueMode": "Azegzaw",
+  "@blueMode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "brownMode": "Aqehwi",
+  "@brownMode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "oldMode": "Ijdi",
+  "@oldMode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "darkMode": "Iḍ",
+  "@darkMode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "Day": "Ass",
+  "@Day": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "khatmah": "Taxetmet",
+  "@khatmah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "createKhatmah": "Snulfu-d taxetmet",
+  "@createKhatmah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "khatmahName": "Isem n texetmet",
+  "@khatmahName": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "addKhatmah": "Rnu taxetmet",
+  "@addKhatmah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "duration": "Tanzagt",
+  "@duration": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "divisionBySahabah": "Beṭṭu n Leṣḥaba",
+  "@divisionBySahabah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "choiceColor": "Fren ini",
+  "@choiceColor": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "downloading": "Asider...",
+  "@downloading": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "choiceBackgroundColor": "Fren ini n ugilal",
+  "@choiceBackgroundColor": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reset": "Ales awennez",
+  "@reset": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "surahNames": "Ismawen n tsurat",
+  "@surahNames": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "aboutSurah": "Ɣef tsurat",
+  "@aboutSurah": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "notification": "Ilɣa",
+  "@notification": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "noNotifications": "Ulac ilɣa",
+  "@noNotifications": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reminders": "Ismektiyen",
+  "@reminders": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "notifyQuranBody": "Tḥebseḍ deg usebter @currentPageNumber n Leqran, tebɣiḍ ad tkemmleḍ?",
+  "@notifyQuranBody": {
+    "type": "text",
+    "placeholders": {
+      "currentPageNumber": {}
+    }
+  },
+  "notifyAdhkarBody": "Ur tettu ara ad teɣreḍ @adhkarType",
+  "@notifyAdhkarBody": {
+    "type": "text",
+    "placeholders": {
+      "adhkarType": {}
+    }
+  },
+  "notifyBooksBody": "Ur tettu ara ad tkemmleḍ taɣuri n udlis @bookName",
+  "@notifyBooksBody": {
+    "type": "text",
+    "placeholders": {
+      "bookName": {}
+    }
+  },
+  "notifyListenBody": "Ur tettu ara ad tkemmleḍ asefled n tsuratin",
+  "@notifyListenBody": {
+    "type": "text",
+    "placeholders": {
+      "bookName": {}
+    }
+  },
+  "lastSearch": "Anadi aneggaru",
+  "@lastSearch": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "manager_ayah_downloads": "Sefrek isidar n tyatin",
+  "amazigh": "Tamaziɣt",
+  "tabRead": "Ɣer",
+  "@tabRead": {
+    "description": "tabRead",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tabListen": "Sel",
+  "@tabListen": {
+    "description": "tabListen",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tabSaved": "Yettwaskelsen",
+  "@tabSaved": {
+    "description": "tabSaved",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tabMore": "Ugar",
+  "@tabMore": {
+    "description": "tabMore",
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareApp": "Bḍu asnas",
+  "@shareApp": {
+    "description": "shareApp",
+    "type": "text",
+    "placeholders": {}
+  },
+  "licenses": "Turagin",
+  "@licenses": {
+    "description": "licenses",
+    "type": "text",
+    "placeholders": {}
+  },
+  "followDevice": "Ḍfer ibenk",
+  "@followDevice": {
+    "description": "followDevice",
+    "type": "text",
+    "placeholders": {}
+  },
+  "followDeviceHint": "Seqdec Iḍ s wudem awurman mi ara yili yibenk deg uskar aberkan",
+  "@followDeviceHint": {
+    "description": "followDeviceHint",
+    "type": "text",
+    "placeholders": {}
+  }
+}

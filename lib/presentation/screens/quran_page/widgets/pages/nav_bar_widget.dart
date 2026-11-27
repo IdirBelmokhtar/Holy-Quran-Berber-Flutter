@@ -56,7 +56,6 @@ class NavBarWidget extends StatelessWidget {
                   context,
                   () {
                     customBottomSheet(const KhatmahBookmarksScreen());
-                    generalCtrl.state.showSelectScreenPage.value = false;
                   },
                   customSvgWithColor(
                     SvgPath.svgBookmarkList,

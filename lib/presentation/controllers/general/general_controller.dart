@@ -1,12 +1,8 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:wakelock_plus/wakelock_plus.dart';
 
-import '/presentation/screens/home/home_screen.dart';
-import '../../screens/quran_page/quran.dart';
-import '../../screens/surah_audio/surah_audio.dart';
 import 'general_state.dart';
 
 class GeneralController extends GetxController {
@@ -61,19 +57,6 @@ class GeneralController extends GetxController {
       state.ayahListController.jumpTo(position);
     } else {
       print("Controller not attached to any scroll views.");
-    }
-  }
-
-  Widget screenSelect() {
-    switch (state.screenSelectedValue.value) {
-      case 0:
-        return const HomeScreen();
-      case 1:
-        return QuranHome();
-      case 2:
-        return const AudioScreen();
-      default:
-        return const HomeScreen();
     }
   }
 

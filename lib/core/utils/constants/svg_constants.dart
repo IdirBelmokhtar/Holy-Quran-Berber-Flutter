@@ -271,19 +271,7 @@ class SvgPath {
   /// assets/svg/tafsir_icon.svg
   static const String svgTafsirIcon = "assets/svg/tafsir_icon.svg";
 
-  /// Assets for svgTheme0
-  /// assets/svg/theme0.svg
-  static const String svgTheme0 = "assets/svg/theme0.svg";
 
-  /// Assets for svgTheme1
-  /// assets/svg/theme1.svg
-  static const String svgTheme1 = "assets/svg/theme1.svg";
 
-  /// Assets for svgTheme2
-  /// assets/svg/theme2.svg
-  static const String svgTheme2 = "assets/svg/theme2.svg";
 
-  /// Assets for svgTheme3
-  /// assets/svg/theme3.svg
-  static const String svgTheme3 = "assets/svg/theme3.svg";
 }

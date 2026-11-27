@@ -1,5 +1,6 @@
 import 'package:flex_color_picker/flex_color_picker.dart';
 import 'package:flutter/material.dart';
+import 'package:quran_berber/core/widgets/mini_screen_preview.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
 import 'package:get_storage/get_storage.dart';
@@ -72,9 +73,20 @@ class MushafSettings extends StatelessWidget {
                                   ),
                                   color: Theme.of(context).colorScheme.primary,
                                 ),
-                                child: Image.asset(
-                                  mushafSettingsList[index]['imageUrl'],
+                                child: MiniScreenPreview(
+                                  bar: Theme.of(context).colorScheme.primary,
+                                  background: Theme.of(
+                                    context,
+                                  ).colorScheme.primaryContainer,
+                                  ink: Theme.of(
+                                    context,
+                                  ).colorScheme.inversePrimary,
+                                  accent: Theme.of(context).colorScheme.surface,
+                                  layout: index == 0
+                                      ? PreviewLayout.page
+                                      : PreviewLayout.ayahs,
                                   width: 50,
+                                  height: 86,
                                 ),
                               ),
                               const Gap(6),

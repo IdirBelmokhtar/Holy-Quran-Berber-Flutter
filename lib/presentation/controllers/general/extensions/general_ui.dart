@@ -6,10 +6,6 @@ import '../general_controller.dart';
 extension GeneralUi on GeneralController {
   /// -------- [GeneralUi] ----------
 
-  void selectScreenToggleView() {
-    state.showSelectScreenPage.value = !state.showSelectScreenPage.value;
-  }
-
   double screenWidth(double smallWidth, double largeWidth) {
     final size = Get.width;
     if (size <= 600) {

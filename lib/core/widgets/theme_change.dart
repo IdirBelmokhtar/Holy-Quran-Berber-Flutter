@@ -1,10 +1,10 @@
-import 'package:quran_berber/core/utils/constants/extensions/svg_extensions.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
 
 import '../../presentation/controllers/theme_controller.dart';
 import '../utils/constants/lists.dart';
+import 'mini_screen_preview.dart';
 
 class ThemeChange extends StatelessWidget {
   const ThemeChange({super.key});
@@ -43,7 +43,7 @@ class ThemeChange extends StatelessWidget {
                 themeList.length,
                 (index) => Obx(() {
                   final isSelected =
-                      themeList[index]['name'] == themeCtrl.currentTheme;
+                      themeList[index]['name'] == themeCtrl.selectedTheme;
                   return AnimatedScale(
                     scale: isSelected ? 1.0 : 0.95,
                     duration: const Duration(milliseconds: 300),
@@ -112,9 +112,21 @@ class ThemeChange extends StatelessWidget {
                                     borderRadius: const BorderRadius.all(
                                       Radius.circular(10),
                                     ),
-                                    child: customSvg(
-                                      themeList[index]['svgUrl'],
-                                      height: 75,
+                                    child: Builder(
+                                      builder: (_) {
+                                        final t = ThemeController.themeDataOf(
+                                          themeList[index]['name'],
+                                        );
+                                        return MiniScreenPreview(
+                                          bar: t.colorScheme.primary,
+                                          background:
+                                              t.colorScheme.primaryContainer,
+                                          ink: t.colorScheme.inversePrimary,
+                                          accent: t.colorScheme.surface,
+                                          height: 75,
+                                          width: 50,
+                                        );
+                                      },
                                     ),
                                   ),
                                   const Gap(6),
@@ -166,6 +178,34 @@ class ThemeChange extends StatelessWidget {
                     ),
                   );
                 }),
+              ),
+            ),
+          ),
+          const Gap(8),
+          Obx(
+            () => Material(
+              type: MaterialType.transparency,
+              child: SwitchListTile.adaptive(
+                contentPadding: const EdgeInsets.symmetric(horizontal: 8),
+                value: themeCtrl.followSystem.value,
+                onChanged: themeCtrl.setFollowSystem,
+                activeTrackColor: Theme.of(context).colorScheme.primary,
+                title: Text(
+                  'followDevice'.tr,
+                  style: TextStyle(
+                    fontFamily: 'kufi',
+                    fontSize: 15,
+                    color: Theme.of(context).hintColor,
+                  ),
+                ),
+                subtitle: Text(
+                  'followDeviceHint'.tr,
+                  style: TextStyle(
+                    fontFamily: 'kufi',
+                    fontSize: 12,
+                    color: Theme.of(context).hintColor.withValues(alpha: .7),
+                  ),
+                ),
               ),
             ),
           ),

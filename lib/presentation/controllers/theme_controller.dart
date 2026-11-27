@@ -7,38 +7,48 @@ import '../../core/utils/helpers/app_themes.dart';
 
 enum AppTheme { blue, brown, old, dark }
 
-class ThemeController extends GetxController {
+/// Holds the user's chosen theme and, optionally, follows the device:
+/// when [followSystem] is on and the device is in dark mode, the dark theme
+/// is shown; otherwise the chosen theme.
+class ThemeController extends GetxController with WidgetsBindingObserver {
   static ThemeController get instance =>
       GetInstance().putOrFind(() => ThemeController());
   AppTheme? initialTheme;
   ThemeData? initialThemeData;
-  Rx<AppTheme> _currentTheme = AppTheme.blue.obs;
+
+  /// The theme currently displayed (after applying [followSystem]).
+  final Rx<AppTheme> _currentTheme = AppTheme.blue.obs;
+
+  /// The theme picked by the user.
+  final Rx<AppTheme> _selectedTheme = AppTheme.blue.obs;
+
+  /// Switch to the dark theme automatically when the device is dark.
+  final RxBool followSystem = false.obs;
+
   final box = GetStorage();
 
   @override
   void onInit() async {
-    var theme = await loadThemePreference();
-    setTheme(theme);
+    WidgetsBinding.instance.addObserver(this);
+    followSystem.value = box.read(FOLLOW_SYSTEM_THEME) ?? false;
+    _selectedTheme.value = await loadThemePreference();
+    _apply();
     super.onInit();
   }
 
+  @override
+  void onClose() {
+    WidgetsBinding.instance.removeObserver(this);
+    super.onClose();
+  }
+
+  @override
+  void didChangePlatformBrightness() {
+    if (followSystem.value) _apply();
+  }
+
   void checkTheme() {
-    switch (initialTheme) {
-      case AppTheme.blue:
-        initialThemeData = blueTheme;
-        break;
-      case AppTheme.brown:
-        initialThemeData = brownTheme;
-        break;
-      case AppTheme.old:
-        initialThemeData = oldTheme;
-        break;
-      case AppTheme.dark:
-        initialThemeData = darkTheme;
-        break;
-      default:
-        initialThemeData = blueTheme;
-    }
+    initialThemeData = themeDataOf(_effective(initialTheme ?? AppTheme.blue));
   }
 
   Future<AppTheme> loadThemePreference() async {
@@ -49,33 +59,38 @@ class ThemeController extends GetxController {
     );
   }
 
+  /// Chooses [theme] and saves it.
   void setTheme(AppTheme theme) {
-    _currentTheme.value = theme;
-    ThemeData newThemeData;
-    switch (theme) {
-      case AppTheme.blue:
-        newThemeData = blueTheme;
-        break;
-      case AppTheme.brown:
-        newThemeData = brownTheme;
-        break;
-      case AppTheme.old:
-        newThemeData = oldTheme;
-        break;
-      case AppTheme.dark:
-        newThemeData = darkTheme;
-        break;
-    }
-
-    Get.changeTheme(newThemeData);
-    Get.forceAppUpdate();
-
-    // Save theme preference
+    _selectedTheme.value = theme;
     box.write(SET_THEME, theme.toString());
+    _apply();
   }
 
-  ThemeData get currentThemeData {
-    switch (_currentTheme.value) {
+  void setFollowSystem(bool value) {
+    followSystem.value = value;
+    box.write(FOLLOW_SYSTEM_THEME, value);
+    _apply();
+  }
+
+  AppTheme _effective(AppTheme selected) {
+    final deviceDark =
+        WidgetsBinding.instance.platformDispatcher.platformBrightness ==
+        Brightness.dark;
+    return followSystem.value && deviceDark ? AppTheme.dark : selected;
+  }
+
+  void _apply() {
+    _currentTheme.value = _effective(_selectedTheme.value);
+    Get.changeTheme(currentThemeData);
+    Get.forceAppUpdate();
+    update();
+  }
+
+  ThemeData get currentThemeData => themeDataOf(_currentTheme.value);
+
+  /// The [ThemeData] of [theme] (used for previews).
+  static ThemeData themeDataOf(AppTheme theme) {
+    switch (theme) {
       case AppTheme.blue:
         return blueTheme;
       case AppTheme.brown:
@@ -87,7 +102,11 @@ class ThemeController extends GetxController {
     }
   }
 
+  /// The theme shown on screen.
   AppTheme get currentTheme => _currentTheme.value;
+
+  /// The theme chosen by the user (may differ when following the device).
+  AppTheme get selectedTheme => _selectedTheme.value;
 
   bool get isBlueMode => _currentTheme.value == AppTheme.blue;
   bool get isBrownMode => _currentTheme.value == AppTheme.brown;

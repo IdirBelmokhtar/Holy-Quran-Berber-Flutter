@@ -6,7 +6,6 @@ import 'package:get/get.dart';
 import '/core/utils/constants/extensions/bottom_sheet_extension.dart';
 import '/core/utils/constants/extensions/svg_extensions.dart';
 import '/core/utils/constants/svg_constants.dart';
-import '../../presentation/controllers/general/general_controller.dart';
 import 'local_notification/notification_screen.dart';
 import 'local_notification/widgets/notification_icon_widget.dart';
 import 'settings_list.dart';
@@ -28,7 +27,6 @@ class TabBarWidget extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final generalCtrl = GeneralController.instance;
     return Container(
       child: ClipRRect(
         borderRadius: const BorderRadius.only(
@@ -86,7 +84,6 @@ class TabBarWidget extends StatelessWidget {
                         customBottomSheet(
                           SettingsList(isQuranSetting: isQuranSetting),
                         );
-                        generalCtrl.state.showSelectScreenPage.value = false;
                       },
                   customSvgWithColor(
                     SvgPath.svgOptions,

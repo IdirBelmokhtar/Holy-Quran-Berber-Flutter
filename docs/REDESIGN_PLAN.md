@@ -12,7 +12,7 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 | 0 | quran_library upgrade | 2.3.5 → 4.3.0 (pinned, no AI/microphone features), fix blank pages (`setFontsSelected = 0`) | ✅ Done |
 | 1 | Clean-up | Remove upstream modules, unused fonts/assets/packages, junk files, "Al Heekmah" traces | ✅ Done |
 | 2 | Own visual assets | Your logo everywhere, Lucide icons, own ornaments, library fonts for surah names & Basmala, no Lottie | ✅ Done |
-| 3 | New app shell | Bottom tabs (Read · Listen · Translation · Saved · More), new theme, resume last page | ⏳ |
+| 3 | New app shell | Tabs Read · Listen · Saved · More (Translation added in step 4), opens on last page, theme names + follow device, Kabyle interface | 🔄 Verifying |
 | 4 | Warsh + Hafs | Riwaya choice in onboarding/settings (Warsh recommended); Warsh reader from Android + Warsh Kabyle data; Hafs reader from quran_library + `_hafs` data | ⏳ |
 | 5 | Audio "learn mode" | Arabic → Kabyle verse by verse, repeat each verse ×N, all reciters, lock-screen controls | ⏳ |
 | 6 | Features | Android-style index (surah/juz/hizb eighths), Flutter saved verses, search per riwaya, library tafsir, share-verse image (Quran style), onboarding | ⏳ |
@@ -46,7 +46,18 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 | 2c | UI icons | 23 icons rebuilt from Lucide (ISC) by `tool/build_icons.py`; license shown on the licenses page | ✅ |
 | 2d | Ornaments | Number frame, surah banners, bookmark ribbons, ayah marker, slider, decorations — own 8-pointed-star designs by `tool/build_ornaments.py`; Basmala from library font | ✅ |
 | 2e | Animations | 6 Lottie animations + `lottie` package removed → native loading/search/empty icons | ✅ |
-| 2f | Left for step 3 | `home/pages/audio/ayahs.png` (screen thumbnails), `theme0-3.svg`, `quran_au_ic.svg` — removed together with the old home/selector UI. **Must be gone before step 8.** | ⏳ |
+| 2f | Leftovers | Screen thumbnails, theme thumbnails and the audio calligraphy icon — all removed in step 2/3 | ✅ |
+
+## Step 3 — New app shell (detail)
+
+| # | Task | Details | Status |
+|---|---|---|---|
+| 3a | Tabbed shell | `MainShell`: Read · Listen · Saved · More; bottom bar on phones, side rail on tablets (≥600 px); hidden while reading in immersive mode; Android back → Read → exit; app opens on Read at the last page | ✅ |
+| 3a | One navigation path | Every page jump (index, juz, search, bookmarks, khatmah) goes through the shell — never a second reader. **Fixed:** jumps landed one page too far | ✅ |
+| 3b | Remove old home | Home screen, start-screen selector, daily-ayah card and the old screen thumbnails deleted; More tab = language, theme, about, share, licenses | ✅ |
+| 3c | Theme | Names Emerald / Amber / Sand / Night; previews drawn in code (no upstream thumbnails); **Follow the device** switch (Night when the phone is dark) | ✅ |
+| 3d | Kabyle interface | `kab.json` (Latin script) as 4th language; 154 unused upstream strings removed from all languages; About text rewritten for this app. Review: [KABYLE_TRANSLATION_REVIEW.md](KABYLE_TRANSLATION_REVIEW.md) | ✅ (draft, needs your review) |
+| — | Translation tab | Added in step 4 (depends on Warsh/Hafs choice) | ⏳ |
 
 ## Kept as-is (not touched)
 

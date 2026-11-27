@@ -5,77 +5,13 @@
     "type": "text",
     "placeholders": {}
   },
-  "search_hint": "Rechercher les versets du Coran",
-  "@search_hint": {
-    "description": "search_hint",
-    "type": "text",
-    "placeholders": {}
-  },
-  "menu": "Menu",
-  "@menu": {
-    "description": "menu",
-    "type": "text",
-    "placeholders": {}
-  },
-  "notes": "Notes",
-  "@notes": {
-    "description": "notes",
-    "type": "text",
-    "placeholders": {}
-  },
-  "note_title": "Titre",
-  "@note_title": {
-    "description": "note_title",
-    "type": "text",
-    "placeholders": {}
-  },
-  "add_new_note": "Ajouter une nouvelle note",
-  "@add_new_note": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "note_details": "Détails de la note",
-  "@note_details": {
-    "type": "text",
-    "placeholders": {}
-  },
   "bookmarks": "Signets enregistrés",
   "@bookmarks": {
     "type": "text",
     "placeholders": {}
   },
-  "bookmark_title": "Nom du signet",
-  "@bookmark_title": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "add_new_bookmark": "Ajouter un nouveau signet",
-  "@add_new_bookmark": {
-    "type": "text",
-    "placeholders": {}
-  },
   "save": "Enregistrer",
   "@save": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "edit": "Modifier",
-  "@edit": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "azkar": "Invocations (Adhkar)",
-  "@azkar": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "qibla": "Direction de la Qibla",
-  "@qibla": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "salat": "Horaires de prière",
-  "@salat": {
     "type": "text",
     "placeholders": {}
   },
@@ -90,33 +26,18 @@
     "type": "text",
     "placeholders": {}
   },
-  "about_us": "À propos de l'application",
-  "@about_us": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "about_app": "L'application \"Le Saint Coran - Bibliothèque Hikma\" est une application intégrée qui offre un large éventail de fonctionnalités pour améliorer l'expérience de lecture et d'apprentissage du Saint Coran, comprenant :",
+  "about_app": "Le Saint Coran en amazigh rapproche le Noble Coran des locuteurs amazighs (kabyles) : lisez le Mushaf et comprenez chaque verset grâce à sa traduction kabyle, écrite et lue à voix haute.",
   "@about_app": {
     "type": "text",
     "placeholders": {}
   },
-  "about_app2": "Parmi les principales caractéristiques de l'application :",
-  "@about_app2": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "about_app3": "۞ Une interface nouvelle et facile à utiliser : L'application a été conçue avec une interface utilisateur moderne et intuitive qui facilite la navigation et l'accès aux différentes fonctionnalités.\n۞ Adoption de l'édition du Complexe du Roi Fahd : L'application utilise l'édition du Complexe du Roi Fahd pour l'impression du Saint Coran, reconnue pour sa fiabilité et sa perfection, garantissant l'exactitude et l'intégrité du texte.\n۞ Lecture interactive et intégrée : L'application offre la possibilité d'une lecture interactive avec le texte électronique du Coran, en plus d'écouter les récitations, et d'étudier et mémoriser le Saint Coran facilement.\n۞ Lecture flexible : Les utilisateurs peuvent lire le Coran comme s'ils lisaient une copie papier ou choisir le mode verset unique pour une plus grande concentration.\n۞ Fonction de recherche textuelle : L'application contient une fonction de recherche instantanée dans les versets du Coran, avec la possibilité d'aller directement à la page ou à la sourate souhaitée.\n۞ Ajout de signets : Cette fonctionnalité permet de sauvegarder des pages ou des versets pour s'y référer facilement à tout moment.\n۞ Écouter les versets : L'application offre la possibilité d'écouter chaque verset par un certain nombre de récitants célèbres.\n۞ Interprétation et traduction des versets : Les utilisateurs peuvent accéder à l'interprétation ou à la traduction de chaque verset, et basculer entre les interprétations selon leurs souhaits.\n۞ Navigation facile entre les sourates : L'application facilite une navigation fluide et rapide entre les sourates.\n۞ Signes d'arrêt de lecture : Cette fonctionnalité aide à comprendre les endroits appropriés pour faire une pause pendant la lecture.\n۞ La citadelle du musulman (Dhikr) : Il est possible de lire la citadelle du musulman complète et de naviguer entre les sections facilement, avec la possibilité d'ajouter des invocations aux favoris.\n۞ Changement des styles de couleurs : L'application prend en charge le changement des styles de couleurs, y compris le mode sombre, pour améliorer l'expérience de lecture.\n۞ Écoute et téléchargement : Il est possible d'écouter les sourates ou de les télécharger pour une écoute ultérieure sans avoir besoin d'internet.\n\nCes fonctionnalités font de l'application \"Le Saint Coran - Bibliothèque Hikma\" un outil complet pour tous ceux qui souhaitent lire, apprendre et méditer le Saint Coran de manière simple et efficace.",
+  "about_app3": "۞ Traduction kabyle de chaque verset, avec la traduction lue à voix haute.\n۞ Lecture du Mushaf page par page ou verset par verset.\n۞ Écoute de tout le Coran avec de nombreux récitateurs célèbres, et téléchargement des sourates pour l'écoute hors ligne.\n۞ Tafsir et traductions pour chaque verset.\n۞ Recherche instantanée dans les versets du Coran.\n۞ Enregistrement des pages et des versets, et planification de votre khatma.\n۞ Plusieurs thèmes de lecture, dont un thème de nuit.\n\nQu'Allah le rende profitable à chacun de ceux qui lisent, écoutent et méditent.",
   "@about_app3": {
     "type": "text",
     "placeholders": {}
   },
   "email": "Nous contacter",
   "@email": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "select_player": "Récitateur sélectionné",
-  "@select_player": {
     "type": "text",
     "placeholders": {}
   },
@@ -135,78 +56,8 @@
     "type": "text",
     "placeholders": {}
   },
-  "search_description": "Vous pouvez rechercher tous les versets du Noble Coran, il suffit de taper un mot du verset.",
-  "@search_description": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "fontSize": "Changer la taille de la police",
-  "@fontSize": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "waqfName": "Signes d'arrêt (Waqf)",
-  "@waqfName": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "onboardTitle1": "Interface simple",
-  "@onboardTitle1": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "onboardDesc1": "- Facilité de recherche de versets.\n- Changer la langue.\n- Écouter la page.\n- Changer le récitant.",
-  "@onboardDesc1": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "onboardTitle2": "Afficher l'interprétation (Tafsir)",
-  "@onboardTitle2": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "onboardDesc2": "L'interprétation de chaque verset peut être lue en faisant glisser la liste vers le haut.",
-  "@onboardDesc2": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "onboardTitle3": "Options de clic",
-  "@onboardTitle3": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "onboardDesc3": "1- En double-cliquant, la page s'agrandit.\n2- Avec un clic long, la possibilité d'enregistrer la page apparaît.\n3- En cliquant une fois, les menus s'affichent.",
-  "@onboardDesc3": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "green": "Mode Vert",
-  "@green": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "brown": "Mode Marron",
-  "@brown": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "dark": "Mode Sombre",
-  "@dark": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "azkarfav": "Invocations favorites",
-  "@azkarfav": {
-    "type": "text",
-    "placeholders": {}
-  },
   "themeTitle": "Choisir l'apparence",
   "@themeTitle": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "sorah": "Sourate",
-  "@sorah": {
     "type": "text",
     "placeholders": {}
   },
@@ -217,11 +68,6 @@
   },
   "langChange": "Changer la langue",
   "@langChange": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "tafChange": "Choisir un Tafsir",
-  "@tafChange": {
     "type": "text",
     "placeholders": {}
   },
@@ -385,18 +231,8 @@
     "type": "text",
     "placeholders": {}
   },
-  "backTo": "Retour à",
-  "@backTo": {
-    "type": "text",
-    "placeholders": {}
-  },
   "next": "Suivant",
   "@next": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "previous": "Précédent",
-  "@previous": {
     "type": "text",
     "placeholders": {}
   },
@@ -410,21 +246,6 @@
     "type": "text",
     "placeholders": {}
   },
-  "start": "Commencer",
-  "@start": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "quranPages": "Le Coran (Pages)",
-  "@quranPages": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "quranText": "Le Coran (Versets)",
-  "@quranText": {
-    "type": "text",
-    "placeholders": {}
-  },
   "tafseer": "Le Tafsir",
   "@tafseer": {
     "type": "text",
@@ -432,11 +253,6 @@
   },
   "allJuz": "Parties",
   "@allJuz": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "copyAzkarText": "Les Invocations (Adhkar) ont été copiées !",
-  "@copyAzkarText": {
     "type": "text",
     "placeholders": {}
   },
@@ -450,21 +266,6 @@
     "type": "text",
     "placeholders": {}
   },
-  "deletedReminder": "Rappel supprimé !",
-  "@deletedReminder": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "fillAllFields": "Veuillez remplir tous les champs !",
-  "@fillAllFields": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "version": "Version",
-  "@version": {
-    "type": "text",
-    "placeholders": {}
-  },
   "share": "Partager l'application",
   "@share": {
     "type": "text",
@@ -472,21 +273,6 @@
   },
   "facebook": "Suivez-nous sur Facebook",
   "@facebook": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "addZekrBookmark": "L'invocation a été ajoutée aux favoris",
-  "@addZekrBookmark": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "deletedZekrBookmark": "L'invocation a été retirée des favoris !",
-  "@deletedZekrBookmark": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "pageNo": "Page n°",
-  "@pageNo": {
     "type": "text",
     "placeholders": {}
   },
@@ -505,43 +291,8 @@
     "type": "text",
     "placeholders": {}
   },
-  "online": "En ligne",
-  "@online": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "download": "Télécharger",
-  "@download": {
-    "type": "text",
-    "placeholders": {}
-  },
   "noInternet": "L'appareil n'est pas connecté à Internet !",
   "@noInternet": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "mobileDataAyat": "Remarque : Vous utilisez les données mobiles pour télécharger des versets !",
-  "@mobileDataAyat": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "mobileDataSurahs": "Remarque : Vous utilisez les données mobiles pour télécharger les sourates !",
-  "@mobileDataSurahs": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "mobileDataListen": "Remarque : Vous utilisez les données mobiles pour écouter les sourates !",
-  "@mobileDataListen": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "choiceAyah": "Veuillez d'abord choisir le verset !",
-  "@choiceAyah": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "stopSigns": "Signes d'arrêt",
-  "@stopSigns": {
     "type": "text",
     "placeholders": {}
   },
@@ -575,11 +326,6 @@
     "type": "text",
     "placeholders": {}
   },
-  "addReminder": "Ajouter un nouveau rappel",
-  "@addReminder": {
-    "type": "text",
-    "placeholders": {}
-  },
   "lastListen": "Dernière écoute",
   "@lastListen": {
     "type": "text",
@@ -600,33 +346,8 @@
     "type": "text",
     "placeholders": {}
   },
-  "shareImageWTrans": "Comme une image avec contenu supplémentaire",
-  "@shareImageWTrans": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "shareTrans": "Remarque : Le partage de l'interprétation en image ne supporte que l'interprétation d'As-Saadi, car elle n'est pas trop longue.",
-  "@shareTrans": {
-    "type": "text",
-    "placeholders": {}
-  },
   "translation": "Traduction",
   "@translation": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "search": "Recherche",
-  "@search": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "surahsList": "Liste des sourates",
-  "@surahsList": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "bookmarksList": "Liste des signets",
-  "@bookmarksList": {
     "type": "text",
     "placeholders": {}
   },
@@ -635,23 +356,8 @@
     "type": "text",
     "placeholders": {}
   },
-  "shareTafseer": "Partager",
-  "@shareTafseer": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "addToBookmark": "Ajouter aux favoris",
-  "@addToBookmark": {
-    "type": "text",
-    "placeholders": {}
-  },
   "repeatSurah": "Répéter la sourate",
   "@repeatSurah": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "pauseSurah": "Mettre en pause la sourate",
-  "@pauseSurah": {
     "type": "text",
     "placeholders": {}
   },
@@ -680,11 +386,6 @@
     "type": "text",
     "placeholders": {}
   },
-  "playListName": "Tapez le nom de la liste de lecture",
-  "@playListName": {
-    "type": "text",
-    "placeholders": {}
-  },
   "from": "De",
   "@from": {
     "type": "text",
@@ -702,21 +403,6 @@
   },
   "quranAudio": "Écoute du Coran",
   "@quranAudio": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "startScreen": "Écran d'accueil",
-  "@startScreen": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "selectScreen": "Choisir l'écran de démarrage",
-  "@selectScreen": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "dailyZeker": "Prière du jour",
-  "@dailyZeker": {
     "type": "text",
     "placeholders": {}
   },
@@ -745,263 +431,33 @@
     "type": "text",
     "placeholders": {}
   },
-  "eidGreetingContent": "Qu'Allah accepte de nous et de vous le jeûne, les prières et les bonnes œuvres.",
-  "@eidGreetingContent": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "eidGreetingContent2": "Chaque année, que vous soyez plus proche d'Allah.",
-  "@eidGreetingContent2": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "eidGreetingTitle": "Aïd Moubarak",
-  "@eidGreetingTitle": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "ramadhanMubarak": "Ramadan Moubarak",
-  "@ramadhanMubarak": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "home": "Accueil",
-  "@home": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "skip": "Passer",
-  "@skip": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "What's New": "Quoi de neuf",
-  "@What's New": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "What'sNewTitle": "Interface nouvelle et intuitive :",
-  "@What'sNewTitle": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "ourApps": "Nos applications",
-  "@ourApps": {
-    "type": "text",
-    "placeholders": {}
-  },
   "choseQuran": "Choisir le mode de lecture",
   "@choseQuran": {
     "type": "text",
     "placeholders": {}
   },
-  "blueMode": "Bleu",
+  "blueMode": "Émeraude",
   "@blueMode": {
     "type": "text",
     "placeholders": {}
   },
-  "brownMode": "Marron",
+  "brownMode": "Ambre",
   "@brownMode": {
     "type": "text",
     "placeholders": {}
   },
-  "oldMode": "Classique",
+  "oldMode": "Sable",
   "@oldMode": {
     "type": "text",
     "placeholders": {}
   },
-  "darkMode": "Sombre",
+  "darkMode": "Nuit",
   "@darkMode": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Sunday": "Dimanche",
-  "@Sunday": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Monday": "Lundi",
-  "@Monday": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Tuesday": "Mardi",
-  "@Tuesday": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Wednesday": "Mercredi",
-  "@Wednesday": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Thursday": "Jeudi",
-  "@Thursday": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Friday": "Vendredi",
-  "@Friday": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Saturday": "Samedi",
-  "@Saturday": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "RemainsUntilTheEndOf": "Restant avant la fin de",
-  "@RemainsUntilTheEndOf": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Muharram": "Muharram",
-  "@Muharram": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Safar": "Safar",
-  "@Safar": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Rabi' Al-Awwal": "Rabi' Al-Awwal",
-  "@Rabi' Al-Awwal": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Rabi' Al-Thani": "Rabi' Al-Thani",
-  "@Rabi' Al-Thani": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Jumada Al-Awwal": "Joumada Al-Oula",
-  "@Jumada Al-Awwal": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Jumada Al-Thani": "Joumada Al-Thaniya",
-  "@Jumada Al-Thani": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Rajab": "Rajab",
-  "@Rajab": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Sha'aban": "Chaâbane",
-  "@Sha'aban": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Ramadan": "Ramadan",
-  "@Ramadan": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Shawwal": "Chawwal",
-  "@Shawwal": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Dhu Al-Qi'dah": "Dhou al-Qi'da",
-  "@Dhu Al-Qi'dah": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Dhu Al-Hijjah": "Dhou al-Hijja",
-  "@Dhu Al-Hijjah": {
     "type": "text",
     "placeholders": {}
   },
   "Day": "Jour",
   "@Day": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Days": "Jours",
-  "@Days": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "hijriNote": "Remarque : Veuillez noter qu'il pourrait y avoir une légère différence dans les heures spécifiées car le calendrier hégirien est basé sur l'observation directe du croissant de lune. Nous faisons tout notre possible pour assurer l'exactitude des dates annoncées, sachant que le calendrier sera corrigé en cas de nouvelle observation de la lune.",
-  "@hijriNote": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "AH": "H",
-  "@AH": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Fajr": "Fajr",
-  "@Fajr": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Sunrise": "Lever du soleil",
-  "@Sunrise": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Dhuhr": "Dhouhr",
-  "@Dhuhr": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Asr": "Asr",
-  "@Asr": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Maghrib": "Maghreb",
-  "@Maghrib": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Isha": "Icha",
-  "@Isha": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Last Third": "Le dernier tiers de la nuit",
-  "@Last Third": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Middle of the Night": "Minuit",
-  "@Middle of the Night": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "tafsirLibrary": "Bibliothèque des Tafsirs",
-  "@tafsirLibrary": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "allBooks": "Tous les livres",
-  "@allBooks": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "myLibrary": "Ma bibliothèque",
-  "@myLibrary": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "bookmark": "Signets",
-  "@bookmark": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "chapterBook": "Chapitres du livre",
-  "@chapterBook": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "aboutBook": "À propos du livre",
-  "@aboutBook": {
     "type": "text",
     "placeholders": {}
   },
@@ -1040,68 +496,8 @@
     "type": "text",
     "placeholders": {}
   },
-  "searchInBooks": "Rechercher dans les livres",
-  "@searchInBooks": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "hasPassed": "Est passé",
-  "@hasPassed": {
-    "type": "text",
-    "placeholders": {}
-  },
   "downloading": "Téléchargement en cours...",
   "@downloading": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "startHijriYear": "Début de l'année hégirienne",
-  "@startHijriYear": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "reminderToFastTasoo'a": "Rappel pour le jeûne de Tassoua",
-  "@reminderToFastTasoo'a": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "reminderToFastAshura": "Rappel pour le jeûne d'Achoura",
-  "@reminderToFastAshura": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "ramadhan": "Mois de Ramadan",
-  "@ramadhan": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "nightOfQadir": "Rappel pour Laylat al-Qadr",
-  "@nightOfQadir": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "EidAl-Fitr": "Aïd al-Fitr",
-  "@EidAl-Fitr": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "sexShawwal": "Rappel pour le jeûne des six jours de Chawwal",
-  "@sexShawwal": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "arafahReminder": "Rappel pour le jeûne le jour de Arafat",
-  "@arafahReminder": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "tenDaysOfDhul-Hijjah": "Les dix premiers jours de Dhou al-Hijja",
-  "@tenDaysOfDhul-Hijjah": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "EidAl-Adha": "Aïd al-Adha",
-  "@EidAl-Adha": {
     "type": "text",
     "placeholders": {}
   },
@@ -1112,16 +508,6 @@
   },
   "reset": "Réinitialiser",
   "@reset": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Medinan": "Médinoise",
-  "@Medinan": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "Meccan": "Mecquoise",
-  "@Meccan": {
     "type": "text",
     "placeholders": {}
   },
@@ -1147,56 +533,6 @@
   },
   "reminders": "Rappels",
   "@reminders": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "customReminder": "Rappel personnalisé",
-  "@customReminder": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "addMore": "Ajouter plus",
-  "@addMore": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "What'sNewDetails10": "۞ Résolution du problème de téléchargement de sourates.\n۞ Améliorations générales des performances et de la stabilité de l'application.",
-  "@What'sNewDetails10": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "chooseDhekr": "Définir un moment de recueillement.",
-  "@chooseDhekr": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "selectTime": "Choisir le rappel (Dhikr).",
-  "@selectTime": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "downloadBookFirst": "Veuillez télécharger le livre d'abord.",
-  "@downloadBookFirst": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "lastDayOf": "Le dernier jour du mois de",
-  "@lastDayOf": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "booksDownloaded": "Le livre a été téléchargé.",
-  "@booksDownloaded": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "booksDeleted": "Le livre a été supprimé.",
-  "@booksDeleted": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "noBooksDownloaded": "Vous n'avez encore téléchargé aucun livre.",
-  "@noBooksDownloaded": {
     "type": "text",
     "placeholders": {}
   },
@@ -1233,60 +569,6 @@
     "type": "text",
     "placeholders": {}
   },
-  "ashura": "Achoura",
-  "@ashura": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "arafah": "Jour de Arafat",
-  "@arafah": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "editHijriDay": "Ajuster le jour hégirien",
-  "@editHijriDay": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "defaultFontText": "Police par défaut",
-  "@defaultFontText": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "downloadedFontsText": "Police du Coran",
-  "@downloadedFontsText": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "fonts": "Polices",
-  "@fonts": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "fontsNotes": "Pour une meilleure expérience et une apparence optimale du Coran, veuillez télécharger ses polices.",
-  "@fontsNotes": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "calenderSettings": "Paramètres du calendrier",
-  "@calenderSettings": {
-    "type": "text",
-    "placeholders": {}
-  },
-  "islamicCalendar": "Calendrier islamique",
-  "hijriCalendar": "Calendrier Hégirien",
-  "calendar": "Calendrier",
-  "events": "Événements",
-  "year": "Année",
-  "month": "Mois",
-  "hijri": "Hégirien",
-  "Sun": "Dim",
-  "Mon": "Lun",
-  "Tue": "Mar",
-  "Wed": "Mer",
-  "Thu": "Jeu",
-  "Fri": "Ven",
-  "Sat": "Sam",
   "manager_ayah_downloads": "Gérer les téléchargements de versets",
   "amazigh": "Tamazight",
   "tabRead": "Lire",
@@ -1322,6 +604,18 @@
   "licenses": "Licences",
   "@licenses": {
     "description": "licenses",
+    "type": "text",
+    "placeholders": {}
+  },
+  "followDevice": "Suivre l'appareil",
+  "@followDevice": {
+    "description": "followDevice",
+    "type": "text",
+    "placeholders": {}
+  },
+  "followDeviceHint": "Passer en Nuit automatiquement quand l'appareil est en mode sombre",
+  "@followDeviceHint": {
+    "description": "followDeviceHint",
     "type": "text",
     "placeholders": {}
   }
