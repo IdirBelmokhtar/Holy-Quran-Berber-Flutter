@@ -42,9 +42,9 @@ class SplashScreen extends StatelessWidget {
                   padding: const EdgeInsets.only(top: 48.0),
                   child: Opacity(
                     opacity: .25,
-                    child: customSvgWithColor(
-                      SvgPath.svgSplashIconHalfS,
-                      height: MediaQuery.sizeOf(context).width * .4,
+                    child: AppLogo(
+                      size: MediaQuery.sizeOf(context).width * .4,
+                      color: Theme.of(context).colorScheme.primary,
                     ),
                   ),
                 ),

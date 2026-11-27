@@ -1,15 +1,14 @@
+import 'package:quran_berber/core/widgets/app_logo.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
 
-import '/core/utils/constants/extensions/svg_extensions.dart';
 import '/core/widgets/select_screen_build.dart';
 import '/presentation/controllers/theme_controller.dart';
 import '../../presentation/controllers/general/general_controller.dart';
 import '../../presentation/screens/about_app/about_app.dart';
 import '../../presentation/screens/quran_page/quran.dart';
 import '../utils/constants/extensions/extensions.dart';
-import '../utils/constants/svg_constants.dart';
 import 'language_list.dart';
 import 'mushaf_settings.dart';
 import 'select_screen.dart';
@@ -135,7 +134,10 @@ class SettingsList extends StatelessWidget {
         children: [
           _buildSettingsItem(
             context,
-            icon: customSvgWithCustomColor(SvgPath.svgSplashIcon, height: 30),
+            icon: AppLogo(
+              size: 30,
+              color: Theme.of(context).colorScheme.primary,
+            ),
             title: 'aboutApp'.tr,
             onTap: () {
               Get.to(() => const AboutApp());

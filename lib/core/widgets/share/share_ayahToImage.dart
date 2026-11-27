@@ -1,5 +1,5 @@
+import 'package:quran_berber/core/widgets/app_logo.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/svg.dart';
 import 'package:gap/gap.dart';
 import 'package:screenshot/screenshot.dart';
 
@@ -66,10 +66,7 @@ class VerseImageCreator extends StatelessWidget {
                     child: Row(
                       crossAxisAlignment: CrossAxisAlignment.center,
                       children: [
-                        SvgPicture.asset(
-                          'assets/svg/splash_icon_w.svg',
-                          height: 40,
-                        ),
+                        const AppLogo(size: 40, color: Colors.white),
                         context.vDivider(),
                         const Text(
                           'القـرآن الكريــــم\nأمازيغية',

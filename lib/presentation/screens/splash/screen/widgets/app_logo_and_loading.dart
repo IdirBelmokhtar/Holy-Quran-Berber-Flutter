@@ -10,12 +10,9 @@ class AppLogoAndLoading extends StatelessWidget {
       child: Stack(
         alignment: Alignment.center,
         children: [
-          SvgPicture.asset(
-            'assets/svg/splash_icon.svg',
-            colorFilter: ColorFilter.mode(
-                Theme.of(context).colorScheme.primaryContainer,
-                BlendMode.srcIn),
-            width: 90,
+          AppLogo(
+            size: 90,
+            color: Theme.of(context).colorScheme.primaryContainer,
           ),
           Transform.translate(
             offset: const Offset(0, 30),

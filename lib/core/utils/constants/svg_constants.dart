@@ -6,9 +6,6 @@ class SvgPath {
   /// assets/svg/alert.svg
   static const String svgAlert = "assets/svg/alert.svg";
 
-  /// Assets for svgAppLogo
-  /// assets/svg/splash_icon.svg
-  static const String svgAppLogo = "assets/svg/splash_icon.svg";
 
   /// Assets for svgArrowDown
   /// assets/svg/arrow_down.svg
@@ -138,21 +135,9 @@ class SvgPath {
   /// assets/svg/sora_num.svg
   static const String svgSoraNum = "assets/svg/sora_num.svg";
 
-  /// Assets for svgSplashIcon
-  /// assets/svg/splash_icon.svg
-  static const String svgSplashIcon = "assets/svg/splash_icon.svg";
 
-  /// Assets for svgSplashIconHalfS
-  /// assets/svg/splash_icon_half_s.svg
-  static const String svgSplashIconHalfS = "assets/svg/splash_icon_half_s.svg";
 
-  /// Assets for svgSplashIconS
-  /// assets/svg/splash_icon_s.svg
-  static const String svgSplashIconS = "assets/svg/splash_icon_s.svg";
 
-  /// Assets for svgSplashIconW
-  /// assets/svg/splash_icon_w.svg
-  static const String svgSplashIconW = "assets/svg/splash_icon_w.svg";
 
   /// Assets for svgSurahBanner1
   /// assets/svg/surah_banner1.svg

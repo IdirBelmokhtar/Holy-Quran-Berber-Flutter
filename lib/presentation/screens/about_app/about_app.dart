@@ -1,12 +1,11 @@
+import 'package:quran_berber/core/widgets/app_logo.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
 
 import '/core/utils/constants/extensions/alignment_rotated_extension.dart';
-import '/core/utils/constants/extensions/svg_extensions.dart';
 import '../../../core/utils/constants/extensions/extensions.dart';
-import '../../../core/utils/constants/svg_constants.dart';
 import 'about_app_text.dart';
 import 'user_options.dart';
 
@@ -19,7 +18,7 @@ class AboutApp extends StatelessWidget {
       backgroundColor: Theme.of(context).colorScheme.primaryContainer,
       appBar: AppBar(
         centerTitle: true,
-        title: customSvgWithColor(SvgPath.svgSplashIcon, height: 50),
+        title: AppLogo(size: 50, color: Theme.of(context).colorScheme.primary),
         backgroundColor: Theme.of(context).colorScheme.primaryContainer,
         systemOverlayStyle: SystemUiOverlayStyle.dark,
         elevation: 0,
@@ -44,7 +43,10 @@ class AboutApp extends StatelessWidget {
             ListView(
               children: [
                 const Gap(32),
-                customSvgWithColor(SvgPath.svgSplashIconS, height: 200),
+                AppLogo(
+                  size: 200,
+                  color: Theme.of(context).colorScheme.primary,
+                ),
                 const Gap(32),
                 const AboutAppText(),
                 const Gap(16),
@@ -55,9 +57,9 @@ class AboutApp extends StatelessWidget {
               children: [
                 Expanded(
                   flex: 4,
-                  child: customSvgWithColor(
-                    SvgPath.svgSplashIconS,
-                    height: 200,
+                  child: AppLogo(
+                    size: 200,
+                    color: Theme.of(context).colorScheme.primary,
                   ),
                 ),
                 const Gap(32),

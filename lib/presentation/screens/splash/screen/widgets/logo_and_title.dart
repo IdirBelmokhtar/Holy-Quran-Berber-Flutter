@@ -9,11 +9,7 @@ class LogoAndTitle extends StatelessWidget {
     return Column(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
-        customSvgWithCustomColor(
-          SvgPath.svgSplashIcon,
-          height: 100,
-          width: 100,
-        ),
+        const AppLogo(size: 100),
         const Gap(16),
         ContainerWithBorder(
           color: Theme.of(context).colorScheme.primary,

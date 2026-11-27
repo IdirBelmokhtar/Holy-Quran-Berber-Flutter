@@ -12,12 +12,12 @@ extension ShareAppExtension on void {
   Future<void> shareApp() async {
     final box = Get.context!.findRenderObject() as RenderBox?;
     final ByteData bytes = await rootBundle.load(
-      'assets/images/quran_banner.png',
+      'assets/images/app_share.png',
     );
     final Uint8List list = bytes.buffer.asUint8List();
 
     final tempDir = await getTemporaryDirectory();
-    final file = await File('${tempDir.path}/quran_banner.png').create();
+    final file = await File('${tempDir.path}/app_share.png').create();
     file.writeAsBytesSync(list);
     final params = ShareParams(
       text:

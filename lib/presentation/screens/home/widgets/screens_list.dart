@@ -1,3 +1,4 @@
+import 'package:quran_berber/core/widgets/app_logo.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:get/get.dart';
@@ -38,51 +39,48 @@ class ScreensList extends StatelessWidget {
                         index: index,
                         onClick: () => Get.to(screensList[index]['route']),
                         height: 70,
-                        width: index == 5
-                            ? screensList[index]['width'] - 5
-                            : screensList[index]['width'] + 5,
+                        width: screensList[index]['width'] + 5,
                         child: Row(
                           mainAxisSize: MainAxisSize.min,
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
                           children: [
-                            SvgPicture.asset(
-                              screensList[index]['svgUrl'],
-                              height: index == 5 ? 35 : 60,
-                            ),
-                            index == 2 || index == 3
-                                ? const SizedBox.shrink()
-                                : Container(
-                                    width: index == 5 ? 185 : 145,
-                                    margin: const EdgeInsets.symmetric(
-                                      horizontal: 8.0,
-                                    ),
-                                    padding: const EdgeInsets.symmetric(
-                                      horizontal: 8.0,
-                                      vertical: 8.0,
-                                    ),
-                                    decoration: BoxDecoration(
-                                      borderRadius: const BorderRadius.all(
-                                        Radius.circular(12),
-                                      ),
-                                      color: Theme.of(context)
-                                          .colorScheme
-                                          .surface
-                                          .withValues(alpha: 0.15),
-                                    ),
-                                    child: FittedBox(
-                                      fit: BoxFit.scaleDown,
-                                      child: Text(
-                                        '${screensList[index]['name']}'.tr,
-                                        style: TextStyle(
-                                          fontSize: 17,
-                                          fontFamily: 'kufi',
-                                          color: Theme.of(
-                                            context,
-                                          ).colorScheme.secondary,
-                                        ),
-                                      ),
-                                    ),
+                            screensList[index]['svgUrl'] == AppLogo.path
+                                ? const AppLogo(size: 60)
+                                : SvgPicture.asset(
+                                    screensList[index]['svgUrl'],
+                                    height: 60,
                                   ),
+                            Container(
+                              width: 145,
+                              margin: const EdgeInsets.symmetric(
+                                horizontal: 8.0,
+                              ),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 8.0,
+                                vertical: 8.0,
+                              ),
+                              decoration: BoxDecoration(
+                                borderRadius: const BorderRadius.all(
+                                  Radius.circular(12),
+                                ),
+                                color: Theme.of(
+                                  context,
+                                ).colorScheme.surface.withValues(alpha: 0.15),
+                              ),
+                              child: FittedBox(
+                                fit: BoxFit.scaleDown,
+                                child: Text(
+                                  '${screensList[index]['name']}'.tr,
+                                  style: TextStyle(
+                                    fontSize: 17,
+                                    fontFamily: 'kufi',
+                                    color: Theme.of(
+                                      context,
+                                    ).colorScheme.secondary,
+                                  ),
+                                ),
+                              ),
+                            ),
                           ],
                         ),
                       ),

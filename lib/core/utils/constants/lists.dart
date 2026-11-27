@@ -1,4 +1,5 @@
 import 'package:get/get.dart';
+import 'package:quran_berber/core/widgets/app_logo.dart';
 
 import '/presentation/screens/home/home_screen.dart';
 import '../../../presentation/controllers/theme_controller.dart';
@@ -48,14 +49,14 @@ const List<String> semanticsTranslateName = <String>[
 final List screensList = [
   {
     'name': 'home',
-    'svgUrl': 'assets/svg/splash_icon_w.svg',
+    'svgUrl': AppLogo.path,
     'imagePath': 'assets/images/home.png',
     'route': () => const HomeScreen(),
     'width': 240.0,
   },
   {
     'name': 'quran',
-    'svgUrl': 'assets/svg/splash_icon_w.svg',
+    'svgUrl': AppLogo.path,
     'imagePath': 'assets/images/pages.png',
     'route': () => QuranHome(),
     'width': 240.0,
