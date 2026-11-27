@@ -7,11 +7,11 @@ extension CustomSurahNameWithBannerExtension on Widget {
     double? height,
     double? width,
   }) {
-    return SvgPicture.asset(
-      'assets/svg/surah_name/00$num.svg',
+    return SurahNameText(
+      number: int.tryParse(num) ?? 1,
+      color: color,
       height: height ?? 30,
       width: width,
-      colorFilter: ColorFilter.mode(color, BlendMode.srcIn),
     );
   }
 

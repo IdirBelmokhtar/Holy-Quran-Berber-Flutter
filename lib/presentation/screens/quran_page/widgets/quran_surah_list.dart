@@ -130,13 +130,11 @@ class QuranSurahList extends StatelessWidget {
                                           MainAxisAlignment.center,
                                       children: [
                                         RepaintBoundary(
-                                          child: SvgPicture.asset(
-                                            'assets/svg/surah_name/00${index + 1}.svg',
-                                            colorFilter: ColorFilter.mode(
-                                              Theme.of(context).hintColor,
-                                              BlendMode.srcIn,
-                                            ),
+                                          child: SurahNameText(
+                                            number: index + 1,
+                                            color: Theme.of(context).hintColor,
                                             width: 90,
+                                            height: 40,
                                           ),
                                         ),
                                         Padding(

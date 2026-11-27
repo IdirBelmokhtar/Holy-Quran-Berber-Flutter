@@ -26,9 +26,11 @@ class PlayBanner extends StatelessWidget {
             children: <Widget>[
               Obx(
                 () => RepaintBoundary(
-                  child: customSvgWithColor(
-                    'assets/svg/surah_name/00${AudioCtrl.instance.state.currentAudioListSurahNum}.svg',
+                  child: SurahNameText(
+                    number:
+                        AudioCtrl.instance.state.currentAudioListSurahNum.value,
                     width: 100,
+                    height: 40,
                     color: context.theme.colorScheme.inversePrimary,
                   ),
                 ),

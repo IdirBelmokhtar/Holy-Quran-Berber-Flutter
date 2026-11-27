@@ -98,9 +98,10 @@ class SurahAudioList extends StatelessWidget {
                               mainAxisAlignment: MainAxisAlignment.center,
                               children: [
                                 RepaintBoundary(
-                                  child: customSvgWithColor(
-                                    'assets/svg/surah_name/00${index + 1}.svg',
+                                  child: SurahNameText(
+                                    number: index + 1,
                                     width: 100,
+                                    height: 40,
                                     color: context
                                         .theme
                                         .colorScheme

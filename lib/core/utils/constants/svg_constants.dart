@@ -155,461 +155,119 @@ class SvgPath {
   /// assets/svg/surah_banner4.svg
   static const String svgSurahBanner4 = "assets/svg/surah_banner4.svg";
 
-  /// Assets for svgSurahName001
-  /// assets/svg/surah_name/001.svg
-  static const String svgSurahName001 = "assets/svg/surah_name/001.svg";
-
-  /// Assets for svgSurahName0010
-  /// assets/svg/surah_name/0010.svg
-  static const String svgSurahName0010 = "assets/svg/surah_name/0010.svg";
-
-  /// Assets for svgSurahName00100
-  /// assets/svg/surah_name/00100.svg
-  static const String svgSurahName00100 = "assets/svg/surah_name/00100.svg";
-
-  /// Assets for svgSurahName00101
-  /// assets/svg/surah_name/00101.svg
-  static const String svgSurahName00101 = "assets/svg/surah_name/00101.svg";
-
-  /// Assets for svgSurahName00102
-  /// assets/svg/surah_name/00102.svg
-  static const String svgSurahName00102 = "assets/svg/surah_name/00102.svg";
-
-  /// Assets for svgSurahName00103
-  /// assets/svg/surah_name/00103.svg
-  static const String svgSurahName00103 = "assets/svg/surah_name/00103.svg";
-
-  /// Assets for svgSurahName00104
-  /// assets/svg/surah_name/00104.svg
-  static const String svgSurahName00104 = "assets/svg/surah_name/00104.svg";
-
-  /// Assets for svgSurahName00105
-  /// assets/svg/surah_name/00105.svg
-  static const String svgSurahName00105 = "assets/svg/surah_name/00105.svg";
-
-  /// Assets for svgSurahName00106
-  /// assets/svg/surah_name/00106.svg
-  static const String svgSurahName00106 = "assets/svg/surah_name/00106.svg";
-
-  /// Assets for svgSurahName00107
-  /// assets/svg/surah_name/00107.svg
-  static const String svgSurahName00107 = "assets/svg/surah_name/00107.svg";
-
-  /// Assets for svgSurahName00108
-  /// assets/svg/surah_name/00108.svg
-  static const String svgSurahName00108 = "assets/svg/surah_name/00108.svg";
-
-  /// Assets for svgSurahName00109
-  /// assets/svg/surah_name/00109.svg
-  static const String svgSurahName00109 = "assets/svg/surah_name/00109.svg";
-
-  /// Assets for svgSurahName0011
-  /// assets/svg/surah_name/0011.svg
-  static const String svgSurahName0011 = "assets/svg/surah_name/0011.svg";
-
-  /// Assets for svgSurahName00110
-  /// assets/svg/surah_name/00110.svg
-  static const String svgSurahName00110 = "assets/svg/surah_name/00110.svg";
-
-  /// Assets for svgSurahName00111
-  /// assets/svg/surah_name/00111.svg
-  static const String svgSurahName00111 = "assets/svg/surah_name/00111.svg";
-
-  /// Assets for svgSurahName00112
-  /// assets/svg/surah_name/00112.svg
-  static const String svgSurahName00112 = "assets/svg/surah_name/00112.svg";
-
-  /// Assets for svgSurahName00113
-  /// assets/svg/surah_name/00113.svg
-  static const String svgSurahName00113 = "assets/svg/surah_name/00113.svg";
-
-  /// Assets for svgSurahName00114
-  /// assets/svg/surah_name/00114.svg
-  static const String svgSurahName00114 = "assets/svg/surah_name/00114.svg";
-
-  /// Assets for svgSurahName0012
-  /// assets/svg/surah_name/0012.svg
-  static const String svgSurahName0012 = "assets/svg/surah_name/0012.svg";
-
-  /// Assets for svgSurahName0013
-  /// assets/svg/surah_name/0013.svg
-  static const String svgSurahName0013 = "assets/svg/surah_name/0013.svg";
-
-  /// Assets for svgSurahName0014
-  /// assets/svg/surah_name/0014.svg
-  static const String svgSurahName0014 = "assets/svg/surah_name/0014.svg";
-
-  /// Assets for svgSurahName0015
-  /// assets/svg/surah_name/0015.svg
-  static const String svgSurahName0015 = "assets/svg/surah_name/0015.svg";
-
-  /// Assets for svgSurahName0016
-  /// assets/svg/surah_name/0016.svg
-  static const String svgSurahName0016 = "assets/svg/surah_name/0016.svg";
-
-  /// Assets for svgSurahName0017
-  /// assets/svg/surah_name/0017.svg
-  static const String svgSurahName0017 = "assets/svg/surah_name/0017.svg";
-
-  /// Assets for svgSurahName0018
-  /// assets/svg/surah_name/0018.svg
-  static const String svgSurahName0018 = "assets/svg/surah_name/0018.svg";
-
-  /// Assets for svgSurahName0019
-  /// assets/svg/surah_name/0019.svg
-  static const String svgSurahName0019 = "assets/svg/surah_name/0019.svg";
-
-  /// Assets for svgSurahName002
-  /// assets/svg/surah_name/002.svg
-  static const String svgSurahName002 = "assets/svg/surah_name/002.svg";
-
-  /// Assets for svgSurahName0020
-  /// assets/svg/surah_name/0020.svg
-  static const String svgSurahName0020 = "assets/svg/surah_name/0020.svg";
-
-  /// Assets for svgSurahName0021
-  /// assets/svg/surah_name/0021.svg
-  static const String svgSurahName0021 = "assets/svg/surah_name/0021.svg";
-
-  /// Assets for svgSurahName0022
-  /// assets/svg/surah_name/0022.svg
-  static const String svgSurahName0022 = "assets/svg/surah_name/0022.svg";
-
-  /// Assets for svgSurahName0023
-  /// assets/svg/surah_name/0023.svg
-  static const String svgSurahName0023 = "assets/svg/surah_name/0023.svg";
-
-  /// Assets for svgSurahName0024
-  /// assets/svg/surah_name/0024.svg
-  static const String svgSurahName0024 = "assets/svg/surah_name/0024.svg";
-
-  /// Assets for svgSurahName0025
-  /// assets/svg/surah_name/0025.svg
-  static const String svgSurahName0025 = "assets/svg/surah_name/0025.svg";
-
-  /// Assets for svgSurahName0026
-  /// assets/svg/surah_name/0026.svg
-  static const String svgSurahName0026 = "assets/svg/surah_name/0026.svg";
-
-  /// Assets for svgSurahName0027
-  /// assets/svg/surah_name/0027.svg
-  static const String svgSurahName0027 = "assets/svg/surah_name/0027.svg";
-
-  /// Assets for svgSurahName0028
-  /// assets/svg/surah_name/0028.svg
-  static const String svgSurahName0028 = "assets/svg/surah_name/0028.svg";
-
-  /// Assets for svgSurahName0029
-  /// assets/svg/surah_name/0029.svg
-  static const String svgSurahName0029 = "assets/svg/surah_name/0029.svg";
-
-  /// Assets for svgSurahName003
-  /// assets/svg/surah_name/003.svg
-  static const String svgSurahName003 = "assets/svg/surah_name/003.svg";
-
-  /// Assets for svgSurahName0030
-  /// assets/svg/surah_name/0030.svg
-  static const String svgSurahName0030 = "assets/svg/surah_name/0030.svg";
-
-  /// Assets for svgSurahName0031
-  /// assets/svg/surah_name/0031.svg
-  static const String svgSurahName0031 = "assets/svg/surah_name/0031.svg";
-
-  /// Assets for svgSurahName0032
-  /// assets/svg/surah_name/0032.svg
-  static const String svgSurahName0032 = "assets/svg/surah_name/0032.svg";
-
-  /// Assets for svgSurahName0033
-  /// assets/svg/surah_name/0033.svg
-  static const String svgSurahName0033 = "assets/svg/surah_name/0033.svg";
-
-  /// Assets for svgSurahName0034
-  /// assets/svg/surah_name/0034.svg
-  static const String svgSurahName0034 = "assets/svg/surah_name/0034.svg";
-
-  /// Assets for svgSurahName0035
-  /// assets/svg/surah_name/0035.svg
-  static const String svgSurahName0035 = "assets/svg/surah_name/0035.svg";
-
-  /// Assets for svgSurahName0036
-  /// assets/svg/surah_name/0036.svg
-  static const String svgSurahName0036 = "assets/svg/surah_name/0036.svg";
-
-  /// Assets for svgSurahName0037
-  /// assets/svg/surah_name/0037.svg
-  static const String svgSurahName0037 = "assets/svg/surah_name/0037.svg";
-
-  /// Assets for svgSurahName0038
-  /// assets/svg/surah_name/0038.svg
-  static const String svgSurahName0038 = "assets/svg/surah_name/0038.svg";
-
-  /// Assets for svgSurahName0039
-  /// assets/svg/surah_name/0039.svg
-  static const String svgSurahName0039 = "assets/svg/surah_name/0039.svg";
-
-  /// Assets for svgSurahName004
-  /// assets/svg/surah_name/004.svg
-  static const String svgSurahName004 = "assets/svg/surah_name/004.svg";
-
-  /// Assets for svgSurahName0040
-  /// assets/svg/surah_name/0040.svg
-  static const String svgSurahName0040 = "assets/svg/surah_name/0040.svg";
-
-  /// Assets for svgSurahName0041
-  /// assets/svg/surah_name/0041.svg
-  static const String svgSurahName0041 = "assets/svg/surah_name/0041.svg";
-
-  /// Assets for svgSurahName0042
-  /// assets/svg/surah_name/0042.svg
-  static const String svgSurahName0042 = "assets/svg/surah_name/0042.svg";
-
-  /// Assets for svgSurahName0043
-  /// assets/svg/surah_name/0043.svg
-  static const String svgSurahName0043 = "assets/svg/surah_name/0043.svg";
-
-  /// Assets for svgSurahName0044
-  /// assets/svg/surah_name/0044.svg
-  static const String svgSurahName0044 = "assets/svg/surah_name/0044.svg";
-
-  /// Assets for svgSurahName0045
-  /// assets/svg/surah_name/0045.svg
-  static const String svgSurahName0045 = "assets/svg/surah_name/0045.svg";
-
-  /// Assets for svgSurahName0046
-  /// assets/svg/surah_name/0046.svg
-  static const String svgSurahName0046 = "assets/svg/surah_name/0046.svg";
-
-  /// Assets for svgSurahName0047
-  /// assets/svg/surah_name/0047.svg
-  static const String svgSurahName0047 = "assets/svg/surah_name/0047.svg";
-
-  /// Assets for svgSurahName0048
-  /// assets/svg/surah_name/0048.svg
-  static const String svgSurahName0048 = "assets/svg/surah_name/0048.svg";
-
-  /// Assets for svgSurahName0049
-  /// assets/svg/surah_name/0049.svg
-  static const String svgSurahName0049 = "assets/svg/surah_name/0049.svg";
-
-  /// Assets for svgSurahName005
-  /// assets/svg/surah_name/005.svg
-  static const String svgSurahName005 = "assets/svg/surah_name/005.svg";
-
-  /// Assets for svgSurahName0050
-  /// assets/svg/surah_name/0050.svg
-  static const String svgSurahName0050 = "assets/svg/surah_name/0050.svg";
-
-  /// Assets for svgSurahName0051
-  /// assets/svg/surah_name/0051.svg
-  static const String svgSurahName0051 = "assets/svg/surah_name/0051.svg";
-
-  /// Assets for svgSurahName0052
-  /// assets/svg/surah_name/0052.svg
-  static const String svgSurahName0052 = "assets/svg/surah_name/0052.svg";
-
-  /// Assets for svgSurahName0053
-  /// assets/svg/surah_name/0053.svg
-  static const String svgSurahName0053 = "assets/svg/surah_name/0053.svg";
-
-  /// Assets for svgSurahName0054
-  /// assets/svg/surah_name/0054.svg
-  static const String svgSurahName0054 = "assets/svg/surah_name/0054.svg";
-
-  /// Assets for svgSurahName0055
-  /// assets/svg/surah_name/0055.svg
-  static const String svgSurahName0055 = "assets/svg/surah_name/0055.svg";
-
-  /// Assets for svgSurahName0056
-  /// assets/svg/surah_name/0056.svg
-  static const String svgSurahName0056 = "assets/svg/surah_name/0056.svg";
-
-  /// Assets for svgSurahName0057
-  /// assets/svg/surah_name/0057.svg
-  static const String svgSurahName0057 = "assets/svg/surah_name/0057.svg";
-
-  /// Assets for svgSurahName0058
-  /// assets/svg/surah_name/0058.svg
-  static const String svgSurahName0058 = "assets/svg/surah_name/0058.svg";
-
-  /// Assets for svgSurahName0059
-  /// assets/svg/surah_name/0059.svg
-  static const String svgSurahName0059 = "assets/svg/surah_name/0059.svg";
-
-  /// Assets for svgSurahName006
-  /// assets/svg/surah_name/006.svg
-  static const String svgSurahName006 = "assets/svg/surah_name/006.svg";
-
-  /// Assets for svgSurahName0060
-  /// assets/svg/surah_name/0060.svg
-  static const String svgSurahName0060 = "assets/svg/surah_name/0060.svg";
-
-  /// Assets for svgSurahName0061
-  /// assets/svg/surah_name/0061.svg
-  static const String svgSurahName0061 = "assets/svg/surah_name/0061.svg";
-
-  /// Assets for svgSurahName0062
-  /// assets/svg/surah_name/0062.svg
-  static const String svgSurahName0062 = "assets/svg/surah_name/0062.svg";
-
-  /// Assets for svgSurahName0063
-  /// assets/svg/surah_name/0063.svg
-  static const String svgSurahName0063 = "assets/svg/surah_name/0063.svg";
-
-  /// Assets for svgSurahName0064
-  /// assets/svg/surah_name/0064.svg
-  static const String svgSurahName0064 = "assets/svg/surah_name/0064.svg";
-
-  /// Assets for svgSurahName0065
-  /// assets/svg/surah_name/0065.svg
-  static const String svgSurahName0065 = "assets/svg/surah_name/0065.svg";
-
-  /// Assets for svgSurahName0066
-  /// assets/svg/surah_name/0066.svg
-  static const String svgSurahName0066 = "assets/svg/surah_name/0066.svg";
-
-  /// Assets for svgSurahName0067
-  /// assets/svg/surah_name/0067.svg
-  static const String svgSurahName0067 = "assets/svg/surah_name/0067.svg";
-
-  /// Assets for svgSurahName0068
-  /// assets/svg/surah_name/0068.svg
-  static const String svgSurahName0068 = "assets/svg/surah_name/0068.svg";
-
-  /// Assets for svgSurahName0069
-  /// assets/svg/surah_name/0069.svg
-  static const String svgSurahName0069 = "assets/svg/surah_name/0069.svg";
-
-  /// Assets for svgSurahName007
-  /// assets/svg/surah_name/007.svg
-  static const String svgSurahName007 = "assets/svg/surah_name/007.svg";
-
-  /// Assets for svgSurahName0070
-  /// assets/svg/surah_name/0070.svg
-  static const String svgSurahName0070 = "assets/svg/surah_name/0070.svg";
-
-  /// Assets for svgSurahName0071
-  /// assets/svg/surah_name/0071.svg
-  static const String svgSurahName0071 = "assets/svg/surah_name/0071.svg";
-
-  /// Assets for svgSurahName0072
-  /// assets/svg/surah_name/0072.svg
-  static const String svgSurahName0072 = "assets/svg/surah_name/0072.svg";
-
-  /// Assets for svgSurahName0073
-  /// assets/svg/surah_name/0073.svg
-  static const String svgSurahName0073 = "assets/svg/surah_name/0073.svg";
-
-  /// Assets for svgSurahName0074
-  /// assets/svg/surah_name/0074.svg
-  static const String svgSurahName0074 = "assets/svg/surah_name/0074.svg";
-
-  /// Assets for svgSurahName0075
-  /// assets/svg/surah_name/0075.svg
-  static const String svgSurahName0075 = "assets/svg/surah_name/0075.svg";
-
-  /// Assets for svgSurahName0076
-  /// assets/svg/surah_name/0076.svg
-  static const String svgSurahName0076 = "assets/svg/surah_name/0076.svg";
-
-  /// Assets for svgSurahName0077
-  /// assets/svg/surah_name/0077.svg
-  static const String svgSurahName0077 = "assets/svg/surah_name/0077.svg";
-
-  /// Assets for svgSurahName0078
-  /// assets/svg/surah_name/0078.svg
-  static const String svgSurahName0078 = "assets/svg/surah_name/0078.svg";
-
-  /// Assets for svgSurahName0079
-  /// assets/svg/surah_name/0079.svg
-  static const String svgSurahName0079 = "assets/svg/surah_name/0079.svg";
-
-  /// Assets for svgSurahName008
-  /// assets/svg/surah_name/008.svg
-  static const String svgSurahName008 = "assets/svg/surah_name/008.svg";
-
-  /// Assets for svgSurahName0080
-  /// assets/svg/surah_name/0080.svg
-  static const String svgSurahName0080 = "assets/svg/surah_name/0080.svg";
-
-  /// Assets for svgSurahName0081
-  /// assets/svg/surah_name/0081.svg
-  static const String svgSurahName0081 = "assets/svg/surah_name/0081.svg";
-
-  /// Assets for svgSurahName0082
-  /// assets/svg/surah_name/0082.svg
-  static const String svgSurahName0082 = "assets/svg/surah_name/0082.svg";
-
-  /// Assets for svgSurahName0083
-  /// assets/svg/surah_name/0083.svg
-  static const String svgSurahName0083 = "assets/svg/surah_name/0083.svg";
-
-  /// Assets for svgSurahName0084
-  /// assets/svg/surah_name/0084.svg
-  static const String svgSurahName0084 = "assets/svg/surah_name/0084.svg";
-
-  /// Assets for svgSurahName0085
-  /// assets/svg/surah_name/0085.svg
-  static const String svgSurahName0085 = "assets/svg/surah_name/0085.svg";
-
-  /// Assets for svgSurahName0086
-  /// assets/svg/surah_name/0086.svg
-  static const String svgSurahName0086 = "assets/svg/surah_name/0086.svg";
-
-  /// Assets for svgSurahName0087
-  /// assets/svg/surah_name/0087.svg
-  static const String svgSurahName0087 = "assets/svg/surah_name/0087.svg";
-
-  /// Assets for svgSurahName0088
-  /// assets/svg/surah_name/0088.svg
-  static const String svgSurahName0088 = "assets/svg/surah_name/0088.svg";
-
-  /// Assets for svgSurahName0089
-  /// assets/svg/surah_name/0089.svg
-  static const String svgSurahName0089 = "assets/svg/surah_name/0089.svg";
-
-  /// Assets for svgSurahName009
-  /// assets/svg/surah_name/009.svg
-  static const String svgSurahName009 = "assets/svg/surah_name/009.svg";
-
-  /// Assets for svgSurahName0090
-  /// assets/svg/surah_name/0090.svg
-  static const String svgSurahName0090 = "assets/svg/surah_name/0090.svg";
-
-  /// Assets for svgSurahName0091
-  /// assets/svg/surah_name/0091.svg
-  static const String svgSurahName0091 = "assets/svg/surah_name/0091.svg";
-
-  /// Assets for svgSurahName0092
-  /// assets/svg/surah_name/0092.svg
-  static const String svgSurahName0092 = "assets/svg/surah_name/0092.svg";
-
-  /// Assets for svgSurahName0093
-  /// assets/svg/surah_name/0093.svg
-  static const String svgSurahName0093 = "assets/svg/surah_name/0093.svg";
-
-  /// Assets for svgSurahName0094
-  /// assets/svg/surah_name/0094.svg
-  static const String svgSurahName0094 = "assets/svg/surah_name/0094.svg";
-
-  /// Assets for svgSurahName0095
-  /// assets/svg/surah_name/0095.svg
-  static const String svgSurahName0095 = "assets/svg/surah_name/0095.svg";
-
-  /// Assets for svgSurahName0096
-  /// assets/svg/surah_name/0096.svg
-  static const String svgSurahName0096 = "assets/svg/surah_name/0096.svg";
-
-  /// Assets for svgSurahName0097
-  /// assets/svg/surah_name/0097.svg
-  static const String svgSurahName0097 = "assets/svg/surah_name/0097.svg";
-
-  /// Assets for svgSurahName0098
-  /// assets/svg/surah_name/0098.svg
-  static const String svgSurahName0098 = "assets/svg/surah_name/0098.svg";
-
-  /// Assets for svgSurahName0099
-  /// assets/svg/surah_name/0099.svg
-  static const String svgSurahName0099 = "assets/svg/surah_name/0099.svg";
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
   /// Assets for svgTafseerWhite
   /// assets/svg/tafseer_white.svg

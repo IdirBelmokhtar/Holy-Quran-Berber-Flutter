@@ -74,8 +74,9 @@ class LastListen extends StatelessWidget {
                         ),
                       ),
                       child: Obx(
-                        () => customSvgWithColor(
-                          'assets/svg/surah_name/00${surahAudioCtrl.state.selectedSurahIndex.value + 1}.svg',
+                        () => SurahNameText(
+                          number:
+                              surahAudioCtrl.state.selectedSurahIndex.value + 1,
                           width: 110,
                           color: Theme.of(context).colorScheme.secondary,
                         ),

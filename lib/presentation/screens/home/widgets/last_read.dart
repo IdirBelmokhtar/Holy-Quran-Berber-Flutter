@@ -1,5 +1,5 @@
+import 'package:quran_berber/core/widgets/surah_name_text.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/svg.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
 
@@ -100,13 +100,11 @@ class LastRead extends StatelessWidget {
                           children: [
                             Expanded(
                               flex: 4,
-                              child: SvgPicture.asset(
-                                'assets/svg/surah_name/00${quranCtrl.state.lastReadSurahNumber.value}.svg',
+                              child: SurahNameText(
+                                number:
+                                    quranCtrl.state.lastReadSurahNumber.value,
+                                color: Theme.of(context).cardColor,
                                 height: 55,
-                                colorFilter: ColorFilter.mode(
-                                  Theme.of(context).cardColor,
-                                  BlendMode.srcIn,
-                                ),
                               ),
                             ),
                             context.vDivider(height: 30),

@@ -2,6 +2,7 @@ import 'dart:developer';
 
 import 'package:anim_search_bar/anim_search_bar.dart';
 import 'package:arabic_numbers/arabic_numbers.dart';
+import 'package:quran_berber/core/widgets/surah_name_text.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:gap/gap.dart';
