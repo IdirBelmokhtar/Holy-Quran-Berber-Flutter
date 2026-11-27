@@ -119,30 +119,16 @@ extension CustomSurahNameWithBannerExtension on Widget {
                               1
                       ? const SizedBox.shrink()
                       : ayahs.first.ayahNumber == 1
-                      ? (QuranController.instance
-                                        .getSurahDataByAyah(ayahs.first)
-                                        .surahNumber ==
-                                    95 ||
-                                QuranController.instance
-                                        .getSurahDataByAyah(ayahs.first)
-                                        .surahNumber ==
-                                    97)
-                            ? customSvgWithColor(
-                                SvgPath.svgBesmAllah2,
-                                width: GeneralController.instance
-                                    .ifBigScreenSize(100.0.w, 150.0.w),
-                                color: Get.theme.cardColor.withValues(
-                                  alpha: .8,
-                                ),
-                              )
-                            : customSvgWithColor(
-                                SvgPath.svgBesmAllah,
-                                width: GeneralController.instance
-                                    .ifBigScreenSize(100.0.w, 150.0.w),
-                                color: Get.theme.cardColor.withValues(
-                                  alpha: .8,
-                                ),
-                              )
+                      ? BasmalaText(
+                          surahNumber: QuranController.instance
+                              .getSurahDataByAyah(ayahs.first)
+                              .surahNumber,
+                          width: GeneralController.instance.ifBigScreenSize(
+                            100.0.w,
+                            150.0.w,
+                          ),
+                          color: Get.theme.cardColor.withValues(alpha: .8),
+                        )
                       : const SizedBox.shrink(),
                   const Gap(6),
                 ],

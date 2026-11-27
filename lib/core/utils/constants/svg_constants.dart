@@ -19,13 +19,7 @@ class SvgPath {
   /// assets/svg/backward.svg
   static const String svgBackward = "assets/svg/backward.svg";
 
-  /// Assets for svgBesmAllah
-  /// assets/svg/besmAllah.svg
-  static const String svgBesmAllah = "assets/svg/besmAllah.svg";
 
-  /// Assets for svgBesmAllah2
-  /// assets/svg/besmAllah2.svg
-  static const String svgBesmAllah2 = "assets/svg/besmAllah2.svg";
 
   /// Assets for svgBookmark
   /// assets/svg/bookmark.svg

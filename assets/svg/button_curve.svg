@@ -1,5 +1,1 @@
-<svg width="75" height="49" viewBox="0 0 75 49" fill="none" xmlns="http://www.w3.org/2000/svg">
-    <path
-        d="M9 21C10 6.5 2.33333 1.16667 -1 0H75C66.2 2.79998 64.6667 15.1667 65 21V45C65 47.2092 63.2091 49 61 49H13C10.7909 49 9 47.2118 9 45.0026V21Z"
-        fill="#254D32" />
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 75 49"><path d="M0,0 H75 C58,0 58,47 37.5,47 C17,47 17,0 0,0 Z" fill="#254D32"/></svg>
