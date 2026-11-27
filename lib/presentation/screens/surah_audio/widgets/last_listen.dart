@@ -35,73 +35,62 @@ class LastListen extends StatelessWidget {
               width: 1,
             ),
           ),
-          margin: const EdgeInsets.symmetric(vertical: 8.0),
+          margin: const EdgeInsets.symmetric(vertical: 6.0),
+          padding: const EdgeInsets.symmetric(horizontal: 8.0),
           child: Row(
             children: <Widget>[
-              Expanded(
+              // "Last listened" label
+              Flexible(
                 flex: 3,
-                child: Padding(
-                  padding: const EdgeInsets.all(8.0),
-                  child: FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Text(
-                      'lastListen'.tr.replaceAll(' ', '\n'),
-                      style: TextStyle(
-                        fontFamily: 'kufi',
-                        fontSize: 18,
-                        color: Theme.of(context).colorScheme.primary,
-                      ),
-                      textAlign: TextAlign.center,
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: Text(
+                    'lastListen'.tr.replaceAll(' ', '\n'),
+                    style: TextStyle(
+                      fontFamily: 'kufi',
+                      fontSize: 13,
+                      height: 1.2,
+                      color: Theme.of(context).colorScheme.surface,
                     ),
+                    textAlign: TextAlign.center,
                   ),
                 ),
               ),
+              const SizedBox(width: 8),
+              // Surah name, as large as the bar allows
               Expanded(
-                flex: 7,
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.spaceAround,
-                  children: [
-                    Container(
-                      width: MediaQuery.sizeOf(context).width,
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: 6.0,
-                        vertical: 2.0,
-                      ),
-                      decoration: BoxDecoration(
-                        color: Theme.of(context).colorScheme.primary,
-                        borderRadius: const BorderRadius.all(
-                          Radius.circular(8),
+                flex: 6,
+                child: Obx(
+                  () => SurahNameText(
+                    number: surahAudioCtrl.state.selectedSurahIndex.value + 1,
+                    height: 34,
+                    color: Theme.of(context).colorScheme.surface,
+                  ),
+                ),
+              ),
+              const SizedBox(width: 8),
+              // Last position
+              if (context.mounted)
+                Flexible(
+                  flex: 3,
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: GetX<AudioCtrl>(
+                      builder: (surahAudioController) => Text(
+                        surahAudioCtrl.formatDuration(
+                          Duration(
+                            seconds: surahAudioCtrl.state.lastPosition.value,
+                          ),
                         ),
-                      ),
-                      child: Obx(
-                        () => SurahNameText(
-                          number:
-                              surahAudioCtrl.state.selectedSurahIndex.value + 1,
-                          width: 110,
-                          height: 16,
-                          color: Theme.of(context).colorScheme.secondary,
+                        style: TextStyle(
+                          fontFamily: 'kufi',
+                          fontSize: 15,
+                          color: Theme.of(context).colorScheme.surface,
                         ),
                       ),
                     ),
-                    if (context.mounted)
-                      Flexible(
-                        child: FittedBox(
-                          fit: BoxFit.scaleDown,
-                          child: GetX<AudioCtrl>(
-                            builder: (surahAudioController) => Text(
-                              '${surahAudioCtrl.formatDuration(Duration(seconds: surahAudioCtrl.state.lastPosition.value))}',
-                              style: TextStyle(
-                                fontFamily: 'kufi',
-                                fontSize: 16,
-                                color: Theme.of(context).hintColor,
-                              ),
-                            ),
-                          ),
-                        ),
-                      ),
-                  ],
+                  ),
                 ),
-              ),
             ],
           ),
         ),
