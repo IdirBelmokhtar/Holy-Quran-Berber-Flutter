@@ -284,6 +284,7 @@ class _WarshPageState extends State<WarshPage> {
                   Expanded(
                     child: _OpeningPageColumn(
                       enabled: fit.centered,
+                      scroll: fit.scroll,
                       child: Column(
                         mainAxisAlignment: MainAxisAlignment.center,
                         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -396,29 +397,27 @@ class _WarshPageState extends State<WarshPage> {
       return total;
     }
 
-    final maxSize = preferredSize * 1.25;
-    double lo = 12, hi = maxSize;
-    if (measure(hi, _minLineHeight) <= textArea) {
-      lo = hi;
-    } else {
-      for (int i = 0; i < 12; i++) {
-        final mid = (lo + hi) / 2;
-        if (measure(mid, _minLineHeight) <= textArea) {
-          lo = mid;
-        } else {
-          hi = mid;
-        }
+    // Largest size that still fits the page (tightest line height).
+    double lo = 12, hi = 60;
+    for (int i = 0; i < 12; i++) {
+      final mid = (lo + hi) / 2;
+      if (measure(mid, _minLineHeight) <= textArea) {
+        lo = mid;
+      } else {
+        hi = mid;
       }
     }
+    final fitMax = lo;
 
     _PageFit result;
-    final used = measure(lo, _minLineHeight);
-    if (lo >= maxSize - .01 && used < textArea * .75) {
-      // Short page (e.g. Al-Fatiha): larger text filling ~60% of the
-      // height, centred, like the opening pages of a printed Mushaf.
+    final isShort =
+        measure(preferredSize * 1.25, _minLineHeight) < textArea * .6;
+    if (isShort) {
+      // Short page (e.g. Al-Fatiha): larger text in short centred lines,
+      // like the opening pages of a printed Mushaf (follows the text size).
       const shortLineHeight = 2.3;
       final target = textArea * .6;
-      double sLo = preferredSize, sHi = preferredSize * 1.6;
+      double sLo = 12, sHi = 60;
       for (int i = 0; i < 12; i++) {
         final mid = (sLo + sHi) / 2;
         if (measure(mid, shortLineHeight, maxWidth: width * _openingWidth) <=
@@ -428,14 +427,24 @@ class _WarshPageState extends State<WarshPage> {
           sHi = mid;
         }
       }
-      result = _PageFit(sLo, shortLineHeight, centered: true);
-    } else {
-      // Spread the lines over the whole height.
+      final size = sLo < preferredSize * 1.4 ? sLo : preferredSize * 1.4;
+      result = _PageFit(size, shortLineHeight, centered: true);
+    } else if (preferredSize <= fitMax) {
+      // The chosen text size fits: spread the lines over the whole height.
+      final used = measure(preferredSize, _minLineHeight);
       final lineHeight = (_minLineHeight * textArea / used).clamp(
         _minLineHeight,
         _maxLineHeight,
       );
-      result = _PageFit(lo, lineHeight * .995, centered: false);
+      result = _PageFit(preferredSize, lineHeight * .995, centered: false);
+    } else {
+      // Larger than the page: keep the chosen size and let the page scroll.
+      result = _PageFit(
+        preferredSize,
+        _minLineHeight,
+        centered: false,
+        scroll: true,
+      );
     }
     _fitKey = key;
     _fit = result;
@@ -480,13 +489,19 @@ class _WarshPageState extends State<WarshPage> {
 /// Opening pages (like the Hafs reader and a printed Mushaf): content in a
 /// narrower centred column, so the lines are short and centred.
 class _OpeningPageColumn extends StatelessWidget {
-  const _OpeningPageColumn({required this.enabled, required this.child});
+  const _OpeningPageColumn({
+    required this.enabled,
+    required this.child,
+    this.scroll = false,
+  });
 
   final bool enabled;
+  final bool scroll;
   final Widget child;
 
   @override
   Widget build(BuildContext context) {
+    if (scroll) return SingleChildScrollView(child: child);
     if (!enabled) return child;
     return Center(
       child: FractionallySizedBox(
@@ -498,11 +513,19 @@ class _OpeningPageColumn extends StatelessWidget {
 }
 
 class _PageFit {
-  const _PageFit(this.fontSize, this.lineHeight, {required this.centered});
+  const _PageFit(
+    this.fontSize,
+    this.lineHeight, {
+    required this.centered,
+    this.scroll = false,
+  });
 
   final double fontSize;
   final double lineHeight;
   final bool centered;
+
+  /// Text larger than the page: the page scrolls.
+  final bool scroll;
 }
 
 class _SurahHeader extends StatelessWidget {
@@ -754,12 +777,14 @@ class _WarshSettingsSheet extends StatelessWidget {
                           ),
                         ),
                         child: Text(
-                          'بِسْمِ اِ۬للَّهِ',
+                          // Same verse in both fonts to compare them.
+                          ctrl.quran?.ayahOf(113, 1)?.text ??
+                              'قُلْ أَعُوذُ بِرَبِّ اِ۬لْفَلَقِ',
                           textAlign: TextAlign.center,
                           textDirection: TextDirection.rtl,
                           style: TextStyle(
                             fontFamily: f,
-                            fontSize: 24,
+                            fontSize: 22,
                             color: scheme.inversePrimary,
                           ),
                         ),
