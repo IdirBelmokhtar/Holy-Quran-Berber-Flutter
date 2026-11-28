@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Resources referenced only from Dart strings (awesome_notifications:
+     'resource://raw/notification', 'resource://drawable/ic_notification').
+     The release resource shrinker (enabled by default by the Flutter Gradle
+     plugin) cannot see those references and would strip them. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@raw/notification,@drawable/ic_notification" />

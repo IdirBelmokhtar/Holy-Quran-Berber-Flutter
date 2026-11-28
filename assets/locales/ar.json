@@ -911,5 +911,6 @@
     "placeholders": {}
   },
   "hideTranslation": "إخفاء الترجمة",
-  "showTranslation": "إظهار الترجمة"
+  "showTranslation": "إظهار الترجمة",
+  "emailCopied": "لا يوجد تطبيق بريد. تم نسخ العنوان: @email"
 }

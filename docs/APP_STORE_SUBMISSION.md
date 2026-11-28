@@ -211,7 +211,10 @@ The file exists but is not in the build until it is added to the target:
 4. Check: Runner target → *Build Phases* → *Copy Bundle Resources* lists `PrivacyInfo.xcprivacy`.
 5. After the next build, `Runner.app/PrivacyInfo.xcprivacy` must exist. After archiving, *Generate Privacy Report* should show the entries from 8.3.
 
-### 8.5 Recommended later (not applied: needs Dart/pubspec changes)
+### 8.5 Recommended changes: applied
+
+All rows below were applied (background fetch removed from Dart, `Info.plist`, `AndroidManifest.xml` and pubspec; unused packages removed; build tools moved to `dev_dependencies`; "Contact us" copies the address when no mail app exists). Background modes are now `audio` only.
+
 
 | Change | Why | Evidence |
 |---|---|---|

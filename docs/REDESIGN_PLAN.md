@@ -19,6 +19,7 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 | 7 | Devices & web | Wide screens (iPad landscape, desktop web): Mushaf + Kabyle translation of the open page side by side; Night status bar fixed; follow-device theme (step 3) | ✅ to test (battery-saver theme dropped: follow-device covers it) |
 | 7b | Book spread | Tablet/desktop landscape: two facing pages (odd page right) for Warsh and Hafs, one swipe = one spread; translation panel can be hidden (✕) and shown again (ⵣ tab on the edge), choice saved; with the panel open the reader shows one page | ✅ to test |
 | 8 | Store submission | Texts ready in [APP_STORE_SUBMISSION.md](APP_STORE_SUBMISSION.md) (descriptions en/fr/ar, keywords, App Review notes, screenshot list, checklist); screenshots after testing | 🔄 texts ready |
+| 8a | Store cleanup | Privacy manifest, permissions, ATS, background fetch removed (audio only), unused packages removed, Contact-us fallback ([section 8](APP_STORE_SUBMISSION.md)) | ✅ (add PrivacyInfo.xcprivacy to the Xcode target) |
 | Later | After approval | Push notifications (FCM) | ⏳ |
 
 ## Step 1 — Clean-up (detail)

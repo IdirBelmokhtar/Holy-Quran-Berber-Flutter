@@ -914,5 +914,6 @@
     "placeholders": {}
   },
   "hideTranslation": "Hide translation",
-  "showTranslation": "Show translation"
+  "showTranslation": "Show translation",
+  "emailCopied": "No mail app found. The address was copied: @email"
 }

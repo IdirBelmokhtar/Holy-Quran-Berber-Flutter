@@ -5,9 +5,11 @@
             <action android:name="android.intent.action.VIEW" />
             <data android:scheme="mailto" />
         </intent>
+        <!-- url_launcher: canLaunchUrl() on https links (Facebook, LinkedIn,
+             WhatsApp in About) returns false on Android 11+ without this. -->
         <intent>
             <action android:name="android.intent.action.VIEW" />
-            <data android:scheme="https" android:host="www.facebook.com" />
+            <data android:scheme="https" />
         </intent>
     </queries>
     <application android:label="القرآن الكريم بالأمازيغية" tools:replace="android:label"
@@ -39,31 +41,13 @@
              This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
         <meta-data android:name="flutterEmbedding" android:value="2" />
 
-        <receiver android:exported="false"
-            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationReceiver" />
-        <receiver android:exported="false"
-            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationBootReceiver">
-            <intent-filter>
-                <action android:name="android.intent.action.BOOT_COMPLETED" />
-                <action
-                    android:name="android.intent.action.com.quran.berber" />
-                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
-                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON" />
-            </intent-filter>
-        </receiver>
-
-        <!-- Background Fetch -->
-        <receiver
-            android:name="com.transistorsoft.flutter.backgroundfetch.HeadlessBroadcastReceiver"
-            android:exported="true">
-            <intent-filter>
-                <action
-                    android:name="com.transistorsoft.flutter.backgroundfetch.ACTION_TASK_TIMEOUT" />
-                <action android:name="com.transistorsoft.flutter.backgroundfetch.ACTION_TASK_FINISH" />
-                <action android:name="com.transistorsoft.flutter.backgroundfetch.ACTION_FETCH" />
-            </intent-filter>
-        </receiver>
-        <!-- Background Fetch -->
+        <!-- awesome_notifications (AwnCore) declares a foreground service of type
+             phoneCall. The app never starts it (no AndroidForegroundService in lib/),
+             and a phoneCall FGS type in a Quran app is an avoidable Play review
+             question. Remove it from the merged manifest. -->
+        <service
+            android:name="me.carda.awesome_notifications.core.services.ForegroundService"
+            tools:node="remove" />
 
 
         <!-- ADD THIS for audioservice -->
@@ -85,18 +69,14 @@
 
 
     </application>
-    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
-    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Reschedules reading reminders after a reboot: awesome_notifications'
+         DartRefreshSchedulesReceiver listens for BOOT_COMPLETED but the plugin
+         does not declare this permission itself. -->
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.VIBRATE" />
     <uses-permission android:name="android.permission.WAKE_LOCK" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-    <!-- إزالة إذن FOREGROUND_SERVICE -->
-    <!-- <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/> -->
+    <!-- FOREGROUND_SERVICE itself is merged from quran_library (audio_service). -->
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
-    <!-- Background Fetch -->
-    <!--    <uses-permission android:minSdkVersion="34"
-    android:name="android.permission.USE_EXACT_ALARM" />-->
-    <!-- Background Fetch -->
 </manifest>

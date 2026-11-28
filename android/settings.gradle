@@ -14,7 +14,6 @@ pluginManagement {
         google()
         mavenCentral()
         gradlePluginPortal()
-        maven { url "https://maven.transistorsoft.com/release" }
     }
 
     plugins {
@@ -30,4 +29,3 @@ plugins {
 }
 
 include ":app"
-// include ":background_fetch"

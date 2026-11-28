@@ -914,5 +914,6 @@
     "placeholders": {}
   },
   "hideTranslation": "Masquer la traduction",
-  "showTranslation": "Afficher la traduction"
+  "showTranslation": "Afficher la traduction",
+  "emailCopied": "Aucune application de messagerie. L'adresse a été copiée : @email"
 }

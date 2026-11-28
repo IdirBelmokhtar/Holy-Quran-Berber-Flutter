@@ -1,4 +1,3 @@
-import 'dart:io' show Platform;
 
 import 'package:drift/drift.dart' show driftRuntimeOptions;
 import 'package:flutter/foundation.dart';
@@ -11,7 +10,6 @@ import 'package:quran_library/quran_library.dart';
 import 'package:timezone/data/latest.dart' as tz;
 
 import '/core/services/languages/dependency_inj.dart' as dep;
-import 'core/services/background_services.dart';
 import 'core/services/notifications_helper.dart';
 import 'core/services/services_locator.dart';
 import 'core/utils/constants/shared_preferences_constants.dart';
@@ -43,9 +41,6 @@ Future<void> initializeApp() async {
   await ServicesLocator().init();
   tz.initializeTimeZones();
 
-  if (!kIsWeb && (Platform.isIOS || Platform.isAndroid)) {
-    await BGServices().registerTask();
-  }
   FlutterNativeSplash.remove();
   GetStorage().write(AUDIO_SERVICE_INITIALIZED, false);
   // try {
