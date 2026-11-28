@@ -6,6 +6,7 @@ import 'dart:io' show Platform;
 import 'package:background_fetch/background_fetch.dart';
 import 'package:get_storage/get_storage.dart';
 
+import '../utils/constants/api_constants.dart';
 import '../widgets/local_notification/controller/local_notifications_controller.dart';
 
 // [Android-only] This "Headless Task" is run when the Android app is terminated with `enableHeadless: true`
@@ -29,6 +30,15 @@ void backgroundFetchHeadlessTask(HeadlessTask task) async {
 
 class BGServices {
   Future<void> registerTask() async {
+    // The posts feed is not published yet (the URL is a placeholder): no
+    // background polling until it points to a JSON file. Also cancel any
+    // schedule left by an earlier version of the app.
+    if (!ApiConstants.notificationsUrl.endsWith('.json')) {
+      try {
+        await BackgroundFetch.stop();
+      } catch (_) {}
+      return;
+    }
     // Register the headless task for Android
     // if (Platform.isAndroid) {
     await BackgroundFetch.registerHeadlessTask(backgroundFetchHeadlessTask);
