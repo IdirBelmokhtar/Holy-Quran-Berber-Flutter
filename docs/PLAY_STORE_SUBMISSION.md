@@ -255,6 +255,8 @@ Adding Firebase Analytics/Crashlytics/Messaging, any ad SDK, an account, or
 the posts feed (`ApiConstants.notificationsUrl`) if it ever sends anything.
 
 ### 4.4 Privacy policy — must be updated before submitting
+
+> **Done (after this audit):** `web/privacy.html` rewritten in Arabic, English and French to match the answers above (no data collected, no analytics/ads/tracking, local data only, HTTPS content hosts, local reminders, write-only photo saving). It goes live with the next `./deploy_web.sh`.
 `web/privacy.html` (live at `/privacy.html`, last updated 16 March 2026)
 **contradicts the Data safety answers**: it says the app may use Firebase
 Analytics, Firebase Crashlytics, Firebase Cloud Messaging and Google Play
