@@ -286,8 +286,12 @@ class _VerseCard extends StatelessWidget {
     final font = riwaya == Riwaya.warsh
         ? WarshController.instance.font.value
         : 'uthmanic2';
+    final cardColor = Color.alphaBlend(
+      scheme.surface.withValues(alpha: .10),
+      scheme.primaryContainer,
+    );
     return Material(
-      color: scheme.surface.withValues(alpha: .10),
+      color: cardColor,
       borderRadius: const BorderRadius.all(Radius.circular(18)),
       child: Padding(
         padding: const EdgeInsets.fromLTRB(14, 8, 14, 14),
@@ -356,6 +360,7 @@ class _VerseCard extends StatelessWidget {
                 ayah: verse.ayah,
                 parts: parts,
                 height: 30,
+                background: cardColor,
               ),
             ],
           ],

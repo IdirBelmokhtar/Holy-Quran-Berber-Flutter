@@ -13,7 +13,7 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 | 1 | Clean-up | Remove upstream modules, unused fonts/assets/packages, junk files, "Al Heekmah" traces | ✅ Done |
 | 2 | Own visual assets | Your logo everywhere, Lucide icons, own ornaments, library fonts for surah names & Basmala, no Lottie | ✅ Done |
 | 3 | New app shell | Opens full screen on the Mushaf (last page); ☰ side menu: Read · Listen · Saved · Settings · About (Translation added in step 4); theme names + follow device; Kabyle interface | ✅ Done |
-| 4 | Warsh + Hafs | Riwaya choice in onboarding/settings (Warsh recommended); Warsh reader from Android + Warsh Kabyle data; Hafs reader from quran_library + `_hafs` data | ⏳ |
+| 4 | Warsh + Hafs | Riwaya choice (first launch + Settings); Warsh reader from your Android data; Kabyle translation & tafsir per riwaya; Saved per riwaya; Translation screen | ✅ Done (Warsh audio waits for your upload) |
 | 5 | Audio "learn mode" | Arabic → Kabyle verse by verse, repeat each verse ×N, all reciters, lock-screen controls | ⏳ |
 | 6 | Features | Android-style index (surah/juz/hizb eighths), Flutter saved verses, search per riwaya, library tafsir, share-verse image (Quran style), onboarding | ⏳ |
 | 7 | Devices & web | iPad two-pane (mushaf + translation), responsive web, dark/auto/battery themes | ⏳ |
@@ -58,6 +58,20 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 | 3c | Theme | Names Emerald / Amber / Sand / Night; previews drawn in code (no upstream thumbnails); **Follow the device** switch (Night when the phone is dark) | ✅ |
 | 3d | Kabyle interface | `kab.json` (Latin script) as 4th language; 154 unused upstream strings removed from all languages; About text rewritten for this app. Review: [KABYLE_TRANSLATION_REVIEW.md](KABYLE_TRANSLATION_REVIEW.md) | ✅ (draft, needs your review) |
 | — | Translation tab | Added in step 4 (depends on Warsh/Hafs choice) | ⏳ |
+
+## Step 4 — Warsh + Hafs (detail)
+
+| # | Task | Details | Status |
+|---|---|---|---|
+| 4a | Riwaya choice | First-launch sheet + Settings section; Read, Saved and Translation follow the riwaya | ✅ |
+| 4a | Warsh data | From the Android app, unchanged: `warshData_v3.db` → `assets/warsh/quran_warsh.json` (6214 ayahs, 604 pages), Tafsir al-Muyassar (Warsh numbering), fonts `uthmanic_qaloun_v21` / `uthmanic_warsh_v21`; Kabyle Warsh images bundled like Hafs | ✅ |
+| 4a | Warsh reader | Pages fill the screen like a printed Mushaf (opening pages centred like Hafs); surah banner + Basmala; index (surahs/juz), search, font/size/reciter settings | ✅ |
+| 4a | Ayah menu | Long-press → floating menu above the ayah (ⵣ Kabyle, tafsir, listen, bookmark, share), same as Hafs | ✅ |
+| 4a | Ayah sheet | Kabyle images + Kabyle voice, Tafsir al-Muyassar, recitation, copy, previous/next | ✅ |
+| 4b | Saved per riwaya | Warsh ayah bookmarks (separate from Hafs); Saved shows the right list | ✅ |
+| 4c | Translation screen | Verse by verse: Arabic + Kabyle images + voice, surah picker, both riwayas | ✅ |
+| 4c | Image manifests | `tool/build_kabyle_manifest.py`: exact image count per ayah for both sets (no more 80 probes per ayah) | ✅ |
+| — | Warsh audio | Expected on Firebase: `translate_kabyle_voix_warsh/`, `warsh_yassine_el_jazaery/`, `warsh_ibrahim_al_dossari/` (`SSS/AAA.mp3`) | ⏳ waiting for your upload |
 
 ## Kept as-is (not touched)
 

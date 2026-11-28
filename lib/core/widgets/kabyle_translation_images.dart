@@ -35,6 +35,7 @@ class KabyleTranslationImages extends StatelessWidget {
     required this.ayah,
     required this.parts,
     this.height = 32,
+    this.background,
   });
 
   final Riwaya riwaya;
@@ -42,6 +43,9 @@ class KabyleTranslationImages extends StatelessWidget {
   final int ayah;
   final int parts;
   final double height;
+
+  /// Colour behind the images (defaults to the page colour).
+  final Color? background;
 
   /// Inverts colours but keeps alpha (transparent stays transparent).
   static const ColorFilter _invert = ColorFilter.matrix(<double>[
@@ -76,7 +80,7 @@ class KabyleTranslationImages extends StatelessWidget {
   /// with the background so the white disappears (on Night, the same on
   /// inverted colours, which gives white text on the dark background).
   Widget _image(BuildContext context, String path) {
-    final bg = Theme.of(context).colorScheme.primaryContainer;
+    final bg = background ?? Theme.of(context).colorScheme.primaryContainer;
     final dark = ThemeController.instance.isDarkMode;
     final tint = dark
         ? Color.from(alpha: 1, red: 1 - bg.r, green: 1 - bg.g, blue: 1 - bg.b)
