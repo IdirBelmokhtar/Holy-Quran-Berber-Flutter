@@ -134,36 +134,43 @@ class _PageFrame extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final ink = Theme.of(context).hintColor;
-    return SingleChildScrollView(
-      padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 8),
-      child: Column(
-        children: [
-          child,
-          const SizedBox(height: 24),
-          Text(
-            title,
-            textAlign: TextAlign.center,
-            style: TextStyle(
-              fontFamily: 'kufi',
-              fontSize: 22,
-              fontWeight: FontWeight.bold,
-              color: ink,
-            ),
-          ),
-          if (subtitle != null) ...[
-            const SizedBox(height: 10),
-            Text(
-              subtitle!,
-              textAlign: TextAlign.center,
-              style: TextStyle(
-                fontFamily: 'kufi',
-                fontSize: 15,
-                height: 1.6,
-                color: ink.withValues(alpha: .8),
+    // Centred vertically; scrolls on small screens.
+    return LayoutBuilder(
+      builder: (context, constraints) => SingleChildScrollView(
+        padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 8),
+        child: ConstrainedBox(
+          constraints: BoxConstraints(minHeight: constraints.maxHeight - 16),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              child,
+              const SizedBox(height: 24),
+              Text(
+                title,
+                textAlign: TextAlign.center,
+                style: TextStyle(
+                  fontFamily: 'kufi',
+                  fontSize: 22,
+                  fontWeight: FontWeight.bold,
+                  color: ink,
+                ),
               ),
-            ),
-          ],
-        ],
+              if (subtitle != null) ...[
+                const SizedBox(height: 10),
+                Text(
+                  subtitle!,
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    fontFamily: 'kufi',
+                    fontSize: 15,
+                    height: 1.6,
+                    color: ink.withValues(alpha: .8),
+                  ),
+                ),
+              ],
+            ],
+          ),
+        ),
       ),
     );
   }
@@ -179,7 +186,7 @@ class _WelcomePage extends StatelessWidget {
       title: 'appName'.tr,
       subtitle: 'onboardWelcome'.tr,
       child: Padding(
-        padding: const EdgeInsets.only(top: 48),
+        padding: EdgeInsets.zero,
         child: Container(
           padding: const EdgeInsets.all(24),
           decoration: BoxDecoration(
@@ -204,7 +211,7 @@ class _LanguagePage extends StatelessWidget {
       builder: (loc) => _PageFrame(
         title: 'appLang'.tr,
         child: Padding(
-          padding: const EdgeInsets.only(top: 40),
+          padding: EdgeInsets.zero,
           child: Column(
             children: [
               for (int i = 0; i < AppConstants.languages.length; i++)
@@ -264,10 +271,7 @@ class _RiwayaPage extends StatelessWidget {
     return _PageFrame(
       title: 'chooseRiwaya'.tr,
       subtitle: 'chooseRiwayaHint'.tr,
-      child: const Padding(
-        padding: EdgeInsets.only(top: 40),
-        child: RiwayaPicker(),
-      ),
+      child: const Padding(padding: EdgeInsets.zero, child: RiwayaPicker()),
     );
   }
 }
@@ -311,7 +315,7 @@ class _HowToPage extends StatelessWidget {
     return _PageFrame(
       title: 'onboardHowTitle'.tr,
       child: Padding(
-        padding: const EdgeInsets.only(top: 40),
+        padding: EdgeInsets.zero,
         child: Column(
           children: [
             tip(Icons.touch_app_rounded, 'onboardTipLongPress'),
