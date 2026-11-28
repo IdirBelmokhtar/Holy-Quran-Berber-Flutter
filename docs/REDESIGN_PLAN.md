@@ -17,7 +17,7 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 | 5 | Audio "learn mode" | Arabic → Kabyle verse by verse, repeat each verse ×N, all reciters, lock-screen controls | ⏳ |
 | 6 | Features | Android-style index (surah/juz/hizb eighths), Flutter saved verses, search per riwaya, library tafsir, share-verse image (Quran style), onboarding | ⏳ |
 | 7 | Devices & web | Wide screens (iPad landscape, desktop web): Mushaf + Kabyle translation of the open page side by side; Night status bar fixed; follow-device theme (step 3) | ✅ to test (battery-saver theme dropped: follow-device covers it) |
-| 8 | Store submission | New screenshots & description, App Review notes explaining the difference | ⏳ |
+| 8 | Store submission | Texts ready in [APP_STORE_SUBMISSION.md](APP_STORE_SUBMISSION.md) (descriptions en/fr/ar, keywords, App Review notes, screenshot list, checklist); screenshots after testing | 🔄 texts ready |
 | Later | After approval | Push notifications (FCM) | ⏳ |
 
 ## Step 1 — Clean-up (detail)
