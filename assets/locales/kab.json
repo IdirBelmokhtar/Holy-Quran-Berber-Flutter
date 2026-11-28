@@ -912,5 +912,7 @@
     "description": "onboardTipMenu",
     "type": "text",
     "placeholders": {}
-  }
+  },
+  "hideTranslation": "Ffer tasuqilt",
+  "showTranslation": "Sken tasuqilt"
 }

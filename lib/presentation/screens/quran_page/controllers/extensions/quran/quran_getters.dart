@@ -16,9 +16,7 @@ extension QuranGetters on QuranController {
   /// even if the page contains another surah..
   /// if you wanna get the last's ayah's surah information
   /// you can use [ayahs.last].
-  int getSurahNumberFromPage(int pageNumber) => QuranLibrary
-      .quranCtrl
-      .surahs
+  int getSurahNumberFromPage(int pageNumber) => QuranLibrary.quranCtrl.surahs
       .firstWhere(
         (s) => s.ayahs.firstWhereOrNull((a) => a.page == pageNumber) != null,
       )
@@ -45,14 +43,10 @@ extension QuranGetters on QuranController {
       : false.obs;
 
   PreloadPageController getPageController(BuildContext context) {
-    final Orientation orientation = MediaQuery.of(context).orientation;
-
-    // احسب قيمة الـ viewportFraction الهدف بناءً على حجم/اتجاه الشاشة
-    // استخدم GetPlatform.isDesktop للتحقق من المنصة (macOS, Windows, Linux)
-    // مع التأكد من أن الشاشة عريضة بما يكفي لعرض صفحتين
-    final bool isWideDesktop =
-        Responsive.isDesktop(context) && orientation == Orientation.landscape;
-    double targetFraction = isWideDesktop ? 0.5 : 1.0;
+    // Always one page per item: two facing pages are shown by the book
+    // spread layout (BookSpreadView), never by a half-width viewport.
+    const bool isWideDesktop = false;
+    const double targetFraction = 1.0;
 
     log(
       'getPageController: isDesktop=${GetPlatform.isDesktop}, isWideDesktop=$isWideDesktop, '
@@ -76,10 +70,12 @@ extension QuranGetters on QuranController {
         currentIndex = (p != null)
             ? p.round()
             : state.currentPageNumber.value - 1;
+      } else if (state.currentPageNumber.value > 0) {
+        // The open page (kept up to date by both layouts).
+        currentIndex = state.currentPageNumber.value - 1;
       } else {
-        // إذا لم يكن هناك clients، استخدم القيمة المحفوظة مباشرة
-        final savedPage = state.box.read(MSTART_PAGE) ?? 1;
-        currentIndex = savedPage;
+        // First build: the saved page index.
+        currentIndex = state.box.read(MSTART_PAGE) ?? 0;
       }
       currentIndex = currentIndex.clamp(0, 603);
 
@@ -102,6 +98,26 @@ extension QuranGetters on QuranController {
       }
     }
     return QuranLibrary.quranCtrl.quranPagesController;
+  }
+
+  /// Page controller of the two-page (book spread) layout, starting on the
+  /// spread of the open page. Recreated whenever it is not attached (first
+  /// build, or coming back from the one-page layout).
+  PreloadPageController spreadPageController() {
+    final existing = state.spreadController;
+    if (existing != null && existing.hasClients) return existing;
+    final controller = PreloadPageController(
+      initialPage: BookSpread.spreadOf(state.currentPageNumber.value),
+    );
+    state.spreadController = controller;
+    if (existing != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        try {
+          existing.dispose();
+        } catch (_) {}
+      });
+    }
+    return controller;
   }
 
   // PageController get pageController {

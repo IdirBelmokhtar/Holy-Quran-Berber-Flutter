@@ -23,17 +23,50 @@ class QuranPages extends StatelessWidget {
           autofocus: true,
           onKeyEvent: (node, event) =>
               quranCtrl.controlRLByKeyboard(node, event),
-          child: PreloadPageView.builder(
-            controller: quranCtrl.getPageController(context),
-            itemCount: 604,
-            scrollDirection: Axis.horizontal,
-            physics: const ClampingScrollPhysics(),
-            onPageChanged: quranCtrl.pageChanged,
-            itemBuilder: (_, index) {
-              // sl<TranslateDataController>().fetchTranslate();
-              return !quranCtrl.state.isPageMode.value
-                  ? _regularModeWidget(context, index)
-                  : _pageModeWidget(context, index);
+          // Tablet/desktop landscape: two facing pages, like a book.
+          child: LayoutBuilder(
+            builder: (context, constraints) {
+              final spread = BookSpread.use(context, constraints);
+              BookSpread.report(spread);
+              if (spread) {
+                return PreloadPageView.builder(
+                  key: const ValueKey('hafs_spread'),
+                  controller: quranCtrl.spreadPageController(),
+                  itemCount: BookSpread.spreadCount,
+                  scrollDirection: Axis.horizontal,
+                  physics: const ClampingScrollPhysics(),
+                  onPageChanged: (spread) =>
+                      quranCtrl.pageChanged(BookSpread.firstPageOf(spread) - 1),
+                  itemBuilder: (_, spread) => BookSpreadView(
+                    spread: spread,
+                    background: quranCtrl.backgroundColor,
+                    pageBuilder: (page) => Container(
+                      color: quranCtrl.backgroundColor,
+                      child: TextBuild(pageIndex: page - 1),
+                    ),
+                  ),
+                );
+              }
+              // The page is laid out for the area it really has (e.g. next
+              // to the translation panel), not for the whole screen.
+              return MediaQuery(
+                data: MediaQuery.of(
+                  context,
+                ).copyWith(size: constraints.biggest),
+                child: PreloadPageView.builder(
+                  key: const ValueKey('hafs_single'),
+                  controller: quranCtrl.getPageController(context),
+                  itemCount: 604,
+                  scrollDirection: Axis.horizontal,
+                  physics: const ClampingScrollPhysics(),
+                  onPageChanged: quranCtrl.pageChanged,
+                  itemBuilder: (_, index) {
+                    return !quranCtrl.state.isPageMode.value
+                        ? _regularModeWidget(context, index)
+                        : _pageModeWidget(context, index);
+                  },
+                ),
+              );
             },
           ),
         ),

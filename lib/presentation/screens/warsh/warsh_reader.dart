@@ -6,6 +6,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:get/get.dart';
 
 import '../../../core/widgets/basmala_text.dart';
+import '../../../core/widgets/book_spread.dart';
 import '../../../core/widgets/surah_name_text.dart';
 import '../../../core/widgets/tab_bar_widget.dart';
 import '../../../core/widgets/theme_change.dart';
@@ -39,11 +40,31 @@ class WarshReader extends StatelessWidget {
           children: [
             Directionality(
               textDirection: TextDirection.rtl,
-              child: PageView.builder(
-                controller: ctrl.pageController,
-                itemCount: WarshQuran.pageCount,
-                onPageChanged: ctrl.onPageChanged,
-                itemBuilder: (_, i) => WarshPage(pageNumber: i + 1),
+              // Tablet/desktop landscape: two facing pages, like a book.
+              child: LayoutBuilder(
+                builder: (context, constraints) {
+                  final spread = BookSpread.use(context, constraints);
+                  BookSpread.report(spread);
+                  if (spread) {
+                    return PageView.builder(
+                      key: const ValueKey('warsh_spread'),
+                      controller: ctrl.pageControllerFor(spread: true),
+                      itemCount: BookSpread.spreadCount,
+                      onPageChanged: ctrl.onSpreadChanged,
+                      itemBuilder: (_, i) => BookSpreadView(
+                        spread: i,
+                        pageBuilder: (page) => WarshPage(pageNumber: page),
+                      ),
+                    );
+                  }
+                  return PageView.builder(
+                    key: const ValueKey('warsh_single'),
+                    controller: ctrl.pageControllerFor(spread: false),
+                    itemCount: WarshQuran.pageCount,
+                    onPageChanged: ctrl.onPageChanged,
+                    itemBuilder: (_, i) => WarshPage(pageNumber: i + 1),
+                  );
+                },
               ),
             ),
             Obx(
@@ -153,7 +174,9 @@ class _BottomBar extends StatelessWidget {
             Expanded(
               child: Obx(
                 () => Text(
-                  '${'page'.tr} ${WarshController.instance.currentPage.value}',
+                  BookSpread.active.value
+                      ? '${'page'.tr} ${BookSpreadView.pagesLabel(WarshController.instance.currentPage.value)}'
+                      : '${'page'.tr} ${WarshController.instance.currentPage.value}',
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontFamily: 'kufi',
@@ -236,7 +259,9 @@ class _WarshPageState extends State<WarshPage> {
       preferDirection: PreferDirection.topCenter,
       animationDuration: const Duration(milliseconds: 150),
       animationReverseDuration: const Duration(milliseconds: 150),
-      onClose: () => ctrl.selected.value = null,
+      // May run while the page is being disposed (rotation, page turn):
+      // never mark widgets dirty during that frame.
+      onClose: () => Future.microtask(() => ctrl.selected.value = null),
       attachedBuilder: (cancel) => WarshAyahMenu(ayah: ayah, cancel: cancel),
     );
   }

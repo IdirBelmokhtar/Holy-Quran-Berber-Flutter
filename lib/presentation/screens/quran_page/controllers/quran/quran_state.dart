@@ -8,6 +8,8 @@ class QuranState {
 
   /// Page Controller
   // PageController quranPageController = PageController();
+  /// Two-page (book spread) layout on tablets in landscape.
+  PreloadPageController? spreadController;
   final FocusNode quranPageRLFocusNode = FocusNode();
   final FocusNode quranPageUDFocusNode = FocusNode();
   ScrollController ScrollUpDownQuranPage = ScrollController();

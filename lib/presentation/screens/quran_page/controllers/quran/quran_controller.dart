@@ -106,7 +106,7 @@ class QuranController extends GetxController {
         if (state.currentPageNumber.value != pageOneBased) {
           state.currentPageNumber.value = pageOneBased;
         }
-        state.box.write(MSTART_PAGE, pageOneBased);
+        state.box.write(MSTART_PAGE, firstItemIndex);
       });
     } else {}
   }
@@ -117,7 +117,7 @@ class QuranController extends GetxController {
 
   void getLastPage() {
     try {
-      state.currentPageNumber.value = state.box.read(MSTART_PAGE) ?? 1;
+      state.currentPageNumber.value = (state.box.read(MSTART_PAGE) ?? 0) + 1;
       state.lastReadSurahNumber.value = state.box.read(MLAST_URAH) ?? 1;
     } catch (e) {
       print('Failed to load last page: $e');

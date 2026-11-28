@@ -605,9 +605,7 @@ class _BerberTranslateSheetState extends State<BerberTranslateSheet> {
                                     Alignment.centerRight, // Fill from right
                                 widthFactor: progress.clamp(0.0, 1.0),
                                 child: Container(
-                                  color: surface.withOpacity(
-                                    0.3,
-                                  ), // Progress color (Gold)
+                                  color: surface.withValues(alpha: 0.3), // Progress color (Gold)
                                 ),
                               ),
                             ),

@@ -37,6 +37,10 @@ extension QuranUi on QuranController {
       if (state.itemScrollController.isAttached) {
         state.itemScrollController.jumpTo(index: page - 1);
       }
+    } else if (state.spreadController?.hasClients ?? false) {
+      // Two-page layout: open the spread holding [page].
+      state.spreadController!.jumpToPage(BookSpread.spreadOf(page));
+      state.currentPageNumber.value = page;
     } else if (QuranLibrary.quranCtrl.quranPagesController.hasClients) {
       // [page] is 1-based; the page view is 0-based.
       QuranLibrary.quranCtrl.quranPagesController.jumpToPage(
@@ -81,8 +85,9 @@ extension QuranUi on QuranController {
     update(['ayahs_menu']);
   }
 
+  /// [index] is the 0-based page index; currentPageNumber is 1-based.
   void pageChanged(int index) {
-    state.currentPageNumber.value = index;
+    state.currentPageNumber.value = index + 1;
     // sl<PlayListController>().reset();
     GeneralController.instance.state.isShowControl.value = false;
     // AudioCtrl.instance.state.pageAyahNumber = '0';
@@ -103,6 +108,23 @@ extension QuranUi on QuranController {
   }
 
   KeyEventResult controlRLByKeyboard(FocusNode node, KeyEvent event) {
+    final spread = state.spreadController;
+    if (spread != null && spread.hasClients) {
+      if (event.logicalKey == LogicalKeyboardKey.arrowLeft) {
+        spread.nextPage(
+          duration: const Duration(milliseconds: 600),
+          curve: Curves.easeInOut,
+        );
+        return KeyEventResult.handled;
+      } else if (event.logicalKey == LogicalKeyboardKey.arrowRight) {
+        spread.previousPage(
+          duration: const Duration(milliseconds: 600),
+          curve: Curves.easeInOut,
+        );
+        return KeyEventResult.handled;
+      }
+      return KeyEventResult.ignored;
+    }
     if (event.logicalKey == LogicalKeyboardKey.arrowLeft) {
       QuranLibrary.quranCtrl.quranPagesController.nextPage(
         duration: const Duration(milliseconds: 600),

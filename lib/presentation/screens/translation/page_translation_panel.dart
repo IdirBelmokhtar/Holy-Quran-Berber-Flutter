@@ -2,10 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:quran_library/quran_library.dart';
 
+import '../../../core/widgets/book_spread.dart';
 import '../../../core/widgets/kabyle_translation_images.dart';
 import '../../../core/widgets/surah_name_text.dart';
 import '../../../core/widgets/translator_credit.dart';
 import '../../controllers/riwaya_controller.dart';
+import '../main_shell/main_shell.dart';
 import '../quran_page/quran.dart';
 import '../warsh/warsh_controller.dart';
 
@@ -58,7 +60,16 @@ class PageTranslationPanel extends StatelessWidget {
               : QuranController.instance.state.currentPageNumber.value;
           // Re-read when the Warsh data finishes loading.
           WarshController.instance.ready.value;
-          final verses = _versesOn(riwaya, page.clamp(1, 604));
+          // Two facing pages: the verses of both.
+          final first = BookSpread.active.value
+              ? BookSpread.firstPageOf(BookSpread.spreadOf(page))
+              : page.clamp(1, 604);
+          final last = BookSpread.active.value
+              ? (first + 1).clamp(1, 604)
+              : first;
+          final verses = [
+            for (int p = first; p <= last; p++) ..._versesOn(riwaya, p),
+          ];
           final background = Color.alphaBlend(
             scheme.surface.withValues(alpha: .08),
             scheme.primaryContainer,
@@ -86,12 +97,21 @@ class PageTranslationPanel extends StatelessWidget {
                         ),
                       ),
                       Text(
-                        '${'page'.tr} $page',
+                        first == last
+                            ? '${'page'.tr} $first'
+                            : '${'page'.tr} $first–$last',
                         style: TextStyle(
                           fontFamily: 'kufi',
                           fontSize: 12,
                           color: ink.withValues(alpha: .7),
                         ),
+                      ),
+                      IconButton(
+                        tooltip: 'hideTranslation'.tr,
+                        visualDensity: VisualDensity.compact,
+                        onPressed:
+                            MainShellController.instance.toggleTranslationPanel,
+                        icon: Icon(Icons.close_rounded, color: ink),
                       ),
                     ],
                   ),

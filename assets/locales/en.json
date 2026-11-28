@@ -912,5 +912,7 @@
     "description": "onboardTipMenu",
     "type": "text",
     "placeholders": {}
-  }
+  },
+  "hideTranslation": "Hide translation",
+  "showTranslation": "Show translation"
 }

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:get_storage/get_storage.dart';
 
+import '../../../core/widgets/book_spread.dart';
 import 'warsh_data.dart';
 
 /// State of the Warsh reader: data, current page, font and selection.
@@ -28,7 +29,25 @@ class WarshController extends GetxController {
   final Rxn<WarshAyah> selected = Rxn<WarshAyah>();
   final RxBool showControls = true.obs;
 
-  late final PageController pageController;
+  PageController? _pageController;
+  bool _spread = false;
+
+  /// Page controller for the current layout: one page per item, or one
+  /// spread (two facing pages) per item. Recreated when the layout changes,
+  /// starting on the page that is open.
+  PageController pageControllerFor({required bool spread}) {
+    final existing = _pageController;
+    if (existing != null && spread == _spread) return existing;
+    _spread = spread;
+    final initial = spread
+        ? BookSpread.spreadOf(currentPage.value)
+        : currentPage.value - 1;
+    _pageController = PageController(initialPage: initial);
+    if (existing != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => existing.dispose());
+    }
+    return _pageController!;
+  }
 
   @override
   void onInit() {
@@ -36,7 +55,6 @@ class WarshController extends GetxController {
     fontSize.value = (_box.read<double>(_fontSizeKey) ?? 23.0).clamp(16, 40);
     final savedFont = _box.read<String>(_fontKey);
     if (savedFont != null && fonts.contains(savedFont)) font.value = savedFont;
-    pageController = PageController(initialPage: currentPage.value - 1);
     WarshQuran.load().then((q) {
       quran = q;
       ready.value = true;
@@ -46,9 +64,13 @@ class WarshController extends GetxController {
 
   @override
   void onClose() {
-    pageController.dispose();
+    _pageController?.dispose();
     super.onClose();
   }
+
+  /// A spread was turned: the open page is its right-hand page.
+  void onSpreadChanged(int spread) =>
+      onPageChanged(BookSpread.firstPageOf(spread) - 1);
 
   void onPageChanged(int index) {
     currentPage.value = index + 1;
@@ -59,8 +81,13 @@ class WarshController extends GetxController {
   /// Opens [page] (1-based).
   void jumpToPage(int page) {
     final target = page.clamp(1, 604) - 1;
-    if (pageController.hasClients) {
-      pageController.jumpToPage(target);
+    final pc = _pageController;
+    if (pc != null && pc.hasClients) {
+      pc.jumpToPage(_spread ? BookSpread.spreadOf(target + 1) : target);
+      // A spread keeps its right-hand page as the open one; remember the
+      // exact page that was asked for.
+      currentPage.value = target + 1;
+      _box.write(_pageKey, currentPage.value);
     } else {
       currentPage.value = target + 1;
       _box.write(_pageKey, currentPage.value);

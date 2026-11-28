@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_app_info/flutter_app_info.dart';
 import 'package:get/get.dart';
+import 'package:get_storage/get_storage.dart';
 import 'package:quran_library/quran_library.dart';
 
 import '../../../core/widgets/app_logo.dart';
@@ -53,6 +54,18 @@ class MainShellController extends GetxController {
   final GlobalKey<ScaffoldState> scaffoldKey = GlobalKey<ScaffoldState>();
 
   bool get isOnRead => current.value == ShellTab.read;
+
+  static const _panelKey = 'TRANSLATION_PANEL';
+
+  /// Wide screens: whether the Kabyle translation panel is shown next to
+  /// the Mushaf (the reader then has room for two facing pages).
+  final RxBool showTranslationPanel =
+      (GetStorage().read<bool>(_panelKey) ?? true).obs;
+
+  void toggleTranslationPanel() {
+    showTranslationPanel.toggle();
+    GetStorage().write(_panelKey, showTranslationPanel.value);
+  }
 
   void openMenu() => scaffoldKey.currentState?.openDrawer();
 
@@ -116,21 +129,34 @@ class MainShell extends StatelessWidget {
         );
         // Wide screens (iPad landscape, desktop web): Mushaf + the Kabyle
         // translation of the open page side by side.
+        // The tree keeps the same shape whether the panel is shown or not,
+        // so toggling it (or rotating) never rebuilds the reader.
         return LayoutBuilder(
-          builder: (context, constraints) {
-            if (constraints.maxWidth < 900) return reader;
+          builder: (context, constraints) => Obx(() {
+            final wide = constraints.maxWidth >= 900;
+            final show = wide && shell.showTranslationPanel.value;
             final panelWidth = (constraints.maxWidth * .36).clamp(320.0, 460.0);
             return Row(
               children: [
-                Expanded(child: reader),
-                const VerticalDivider(width: 1),
+                Expanded(
+                  child: Stack(
+                    children: [
+                      Positioned.fill(child: reader),
+                      if (wide && !show) const _ShowPanelTab(),
+                    ],
+                  ),
+                ),
                 SizedBox(
-                  width: panelWidth,
-                  child: const PageTranslationPanel(),
+                  width: show ? 1 : 0,
+                  child: show ? const VerticalDivider(width: 1) : null,
+                ),
+                SizedBox(
+                  width: show ? panelWidth : 0,
+                  child: show ? const PageTranslationPanel() : null,
                 ),
               ],
             );
-          },
+          }),
         );
       case ShellTab.translation:
         return const TranslationScreen();
@@ -346,6 +372,54 @@ class AppMenuDrawer extends StatelessWidget {
                 ),
               ),
           ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Small tab on the screen edge that shows the translation panel again.
+class _ShowPanelTab extends StatelessWidget {
+  const _ShowPanelTab();
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return PositionedDirectional(
+      end: 0,
+      top: MediaQuery.sizeOf(context).height * .42,
+      child: Tooltip(
+        message: 'showTranslation'.tr,
+        child: Material(
+          color: scheme.primary,
+          elevation: 2,
+          borderRadius: const BorderRadiusDirectional.horizontal(
+            start: Radius.circular(14),
+          ).resolve(Directionality.of(context)),
+          child: InkWell(
+            borderRadius: const BorderRadiusDirectional.horizontal(
+              start: Radius.circular(14),
+            ).resolve(Directionality.of(context)),
+            onTap: MainShellController.instance.toggleTranslationPanel,
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 14),
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Text(
+                    'ⵣ',
+                    style: TextStyle(fontSize: 18, color: scheme.secondary),
+                  ),
+                  const SizedBox(height: 4),
+                  Icon(
+                    Icons.translate_rounded,
+                    size: 18,
+                    color: scheme.secondary,
+                  ),
+                ],
+              ),
+            ),
+          ),
         ),
       ),
     );
