@@ -813,5 +813,47 @@
     "description": "shareImageKabyle",
     "type": "text",
     "placeholders": {}
+  },
+  "sourcesTitle": "المصادر",
+  "@sourcesTitle": {
+    "description": "sourcesTitle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceKabyleTranslation": "ترجمة معاني القرآن الكريم إلى اللغة الأمازيغية (القبائلية) بالحرف العربي، للأستاذ سي حاج محند الطيب رحمه الله، من إصدار مجمع الملك فهد لطباعة المصحف الشريف بالمدينة المنورة.",
+  "@sourceKabyleTranslation": {
+    "description": "sourceKabyleTranslation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceLinkArchive": "نسخة PDF",
+  "@sourceLinkArchive": {
+    "description": "sourceLinkArchive",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceLinkQuranComplex": "مجمع الملك فهد",
+  "@sourceLinkQuranComplex": {
+    "description": "sourceLinkQuranComplex",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceTafsirMuyassar": "التفسير الميسر، إصدار مجمع الملك فهد لطباعة المصحف الشريف (بترقيم رواية ورش في قراءة ورش).",
+  "@sourceTafsirMuyassar": {
+    "description": "sourceTafsirMuyassar",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceMushafTitle": "المصحف",
+  "@sourceMushafTitle": {
+    "description": "sourceMushafTitle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceMushaf": "مصحف المدينة برواية حفص وخطوط رواية ورش من مجمع الملك فهد لطباعة المصحف الشريف.",
+  "@sourceMushaf": {
+    "description": "sourceMushaf",
+    "type": "text",
+    "placeholders": {}
   }
 }

@@ -73,6 +73,16 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 | 4c | Image manifests | `tool/build_kabyle_manifest.py`: exact image count per ayah for both sets (no more 80 probes per ayah) | ✅ |
 | — | Warsh audio | Expected on Firebase: `translate_kabyle_voix_warsh/`, `warsh_yassine_el_jazaery/`, `warsh_ibrahim_al_dossari/` (`SSS/AAA.mp3`) | ⏳ waiting for your upload |
 
+## Step 5 & 6 (detail)
+
+| # | Task | Details | Status |
+|---|---|---|---|
+| 5 | Listen & learn | Translation screen bar: Arabic → Kabyle / Arabic only / Kabyle only, repeat ×1/2/3/5, play from a verse, highlight + auto-scroll; lock screen shows "سورة … · آية N" (plays on quran_library's player) | ✅ to test |
+| 6a | Index | Surah / juz / hizb (eighths for Warsh from your Android data, quarters for Hafs) in both readers | ✅ to test |
+| 6b | Share verse | Own image design (logo, banner, verse, optional Kabyle translation) + text; both menus | ✅ to test |
+| 6c | Sources | About page: Kabyle translation by Professor Si Hadj Mohand Tayeb (رحمه الله), King Fahd Complex; Tafsir al-Muyassar; Mushaf | ✅ to test |
+| 6d | Onboarding | Short intro on first launch | ⏳ |
+
 ## Kept as-is (not touched)
 
 | Item | Reason |

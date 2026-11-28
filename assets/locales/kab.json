@@ -816,5 +816,47 @@
     "description": "shareImageKabyle",
     "type": "text",
     "placeholders": {}
+  },
+  "sourcesTitle": "Iɣbula",
+  "@sourcesTitle": {
+    "description": "sourcesTitle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceKabyleTranslation": "Tasuqilt n yinumak n Leqran ameqqran ɣer tmaziɣt (taqbaylit), s yisekkilen n taɛrabt, sɣur Ccix Si Ḥadj Muḥend Ṭayeb (ad t-yaɛfu Rebbi), d asuffeɣ n Usegrew n Ugellid Fahd i usiggez n Leqran, Lmadina.",
+  "@sourceKabyleTranslation": {
+    "description": "sourceKabyleTranslation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceLinkArchive": "Anɣal PDF",
+  "@sourceLinkArchive": {
+    "description": "sourceLinkArchive",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceLinkQuranComplex": "Asegrew n Ugellid Fahd",
+  "@sourceLinkQuranComplex": {
+    "description": "sourceLinkQuranComplex",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceTafsirMuyassar": "Tafsir al-Muyassar, d asuffeɣ n Usegrew n Ugellid Fahd i usiggez n Leqran (s umḍan n Warsh i tɣuri n Warsh).",
+  "@sourceTafsirMuyassar": {
+    "description": "sourceTafsirMuyassar",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceMushafTitle": "Lmuṣḥaf",
+  "@sourceMushafTitle": {
+    "description": "sourceMushafTitle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceMushaf": "Lmuṣḥaf n Lmadina (Ḥafs) d tsefsiyin n Lmuṣḥaf n Warsh sɣur Usegrew n Ugellid Fahd i usiggez n Leqran.",
+  "@sourceMushaf": {
+    "description": "sourceMushaf",
+    "type": "text",
+    "placeholders": {}
   }
 }

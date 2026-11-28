@@ -7,6 +7,7 @@ import 'package:get/get.dart';
 import '/core/utils/constants/extensions/alignment_rotated_extension.dart';
 import '../../../core/utils/constants/extensions/extensions.dart';
 import 'about_app_text.dart';
+import 'sources_card.dart';
 import 'user_options.dart';
 
 class AboutApp extends StatelessWidget {
@@ -50,7 +51,10 @@ class AboutApp extends StatelessWidget {
                 const Gap(32),
                 const AboutAppText(),
                 const Gap(16),
+                const SourcesCard(),
+                const Gap(16),
                 const UserOptions(),
+                const Gap(24),
               ],
             ),
             Row(
@@ -66,7 +70,13 @@ class AboutApp extends StatelessWidget {
                 Expanded(
                   flex: 4,
                   child: ListView(
-                    children: const [AboutAppText(), Gap(16), UserOptions()],
+                    children: const [
+                      AboutAppText(),
+                      Gap(16),
+                      SourcesCard(),
+                      Gap(16),
+                      UserOptions(),
+                    ],
                   ),
                 ),
               ],

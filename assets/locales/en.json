@@ -816,5 +816,47 @@
     "description": "shareImageKabyle",
     "type": "text",
     "placeholders": {}
+  },
+  "sourcesTitle": "Sources",
+  "@sourcesTitle": {
+    "description": "sourcesTitle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceKabyleTranslation": "Translation of the meanings of the Holy Quran into Tamazight (Kabyle), in Arabic script, by Professor Si Hadj Mohand Tayeb (may Allah have mercy on him), published by the King Fahd Glorious Quran Printing Complex, Madinah.",
+  "@sourceKabyleTranslation": {
+    "description": "sourceKabyleTranslation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceLinkArchive": "PDF copy",
+  "@sourceLinkArchive": {
+    "description": "sourceLinkArchive",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceLinkQuranComplex": "King Fahd Complex",
+  "@sourceLinkQuranComplex": {
+    "description": "sourceLinkQuranComplex",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceTafsirMuyassar": "Tafsir al-Muyassar, published by the King Fahd Glorious Quran Printing Complex (in Warsh numbering for the Warsh reading).",
+  "@sourceTafsirMuyassar": {
+    "description": "sourceTafsirMuyassar",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceMushafTitle": "Mushaf",
+  "@sourceMushafTitle": {
+    "description": "sourceMushafTitle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceMushaf": "Madinah Mushaf (Hafs) and the Warsh Mushaf fonts from the King Fahd Glorious Quran Printing Complex.",
+  "@sourceMushaf": {
+    "description": "sourceMushaf",
+    "type": "text",
+    "placeholders": {}
   }
 }

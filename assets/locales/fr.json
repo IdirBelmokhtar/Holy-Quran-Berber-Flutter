@@ -816,5 +816,47 @@
     "description": "shareImageKabyle",
     "type": "text",
     "placeholders": {}
+  },
+  "sourcesTitle": "Sources",
+  "@sourcesTitle": {
+    "description": "sourcesTitle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceKabyleTranslation": "Traduction des sens du Saint Coran en tamazight (kabyle), en caractères arabes, par le Professeur Si Hadj Mohand Tayeb (qu'Allah lui fasse miséricorde), publiée par le Complexe du Roi Fahd pour l'impression du Saint Coran, Médine.",
+  "@sourceKabyleTranslation": {
+    "description": "sourceKabyleTranslation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceLinkArchive": "Copie PDF",
+  "@sourceLinkArchive": {
+    "description": "sourceLinkArchive",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceLinkQuranComplex": "Complexe du Roi Fahd",
+  "@sourceLinkQuranComplex": {
+    "description": "sourceLinkQuranComplex",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceTafsirMuyassar": "Tafsir al-Muyassar, publié par le Complexe du Roi Fahd pour l'impression du Saint Coran (numérotation Warsh pour la lecture Warsh).",
+  "@sourceTafsirMuyassar": {
+    "description": "sourceTafsirMuyassar",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceMushafTitle": "Mushaf",
+  "@sourceMushafTitle": {
+    "description": "sourceMushafTitle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceMushaf": "Mushaf de Médine (Hafs) et polices du Mushaf Warsh du Complexe du Roi Fahd pour l'impression du Saint Coran.",
+  "@sourceMushaf": {
+    "description": "sourceMushaf",
+    "type": "text",
+    "placeholders": {}
   }
 }
