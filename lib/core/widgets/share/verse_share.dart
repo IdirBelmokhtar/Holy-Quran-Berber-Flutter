@@ -182,7 +182,7 @@ class VerseShareCard extends StatelessWidget {
               child: Divider(color: scheme.surface, thickness: 1),
             ),
             Padding(
-              padding: const EdgeInsets.fromLTRB(20, 4, 20, 10),
+              padding: const EdgeInsets.fromLTRB(30, 4, 30, 12),
               child: Column(
                 children: [
                   Text(
