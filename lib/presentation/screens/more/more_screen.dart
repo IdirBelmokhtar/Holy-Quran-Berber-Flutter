@@ -9,6 +9,7 @@ import '../../../core/widgets/language_list.dart';
 import '../../../core/widgets/theme_change.dart';
 import '../about_app/about_app.dart';
 import '../main_shell/main_shell.dart';
+import 'riwaya_picker.dart';
 
 /// Settings: app-wide preferences and information.
 class MoreScreen extends StatelessWidget {
@@ -44,6 +45,19 @@ class MoreScreen extends StatelessWidget {
             ),
             const Gap(16),
             const _Header(),
+            const Gap(24),
+            Text(
+              'riwaya'.tr,
+              style: TextStyle(
+                fontFamily: 'kufi',
+                fontSize: 16,
+                fontWeight: FontWeight.bold,
+                fontStyle: FontStyle.italic,
+                color: Theme.of(context).hintColor,
+              ),
+            ),
+            const Gap(8),
+            const RiwayaPicker(),
             const Gap(24),
             const LanguageList(),
             const Gap(24),

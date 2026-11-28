@@ -615,5 +615,137 @@
     "description": "menu",
     "type": "text",
     "placeholders": {}
+  },
+  "riwaya": "الرواية",
+  "@riwaya": {
+    "description": "riwaya",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaWarsh": "ورش عن نافع",
+  "@riwayaWarsh": {
+    "description": "riwayaWarsh",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaHafs": "حفص عن عاصم",
+  "@riwayaHafs": {
+    "description": "riwayaHafs",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaWarshDesc": "رواية أهل المغرب، مع الترجمة القبائلية الأصلية",
+  "@riwayaWarshDesc": {
+    "description": "riwayaWarshDesc",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaHafsDesc": "الرواية الأكثر انتشارًا، مع مصحف التجويد الملوّن",
+  "@riwayaHafsDesc": {
+    "description": "riwayaHafsDesc",
+    "type": "text",
+    "placeholders": {}
+  },
+  "recommended": "موصى بها",
+  "@recommended": {
+    "description": "recommended",
+    "type": "text",
+    "placeholders": {}
+  },
+  "chooseRiwaya": "اختر الرواية",
+  "@chooseRiwaya": {
+    "description": "chooseRiwaya",
+    "type": "text",
+    "placeholders": {}
+  },
+  "chooseRiwayaHint": "يمكنك تغييرها لاحقًا من الإعدادات",
+  "@chooseRiwayaHint": {
+    "description": "chooseRiwayaHint",
+    "type": "text",
+    "placeholders": {}
+  },
+  "kabyleTranslation": "الترجمة القبائلية",
+  "@kabyleTranslation": {
+    "description": "kabyleTranslation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "kabyleVoice": "الاستماع للترجمة",
+  "@kabyleVoice": {
+    "description": "kabyleVoice",
+    "type": "text",
+    "placeholders": {}
+  },
+  "voiceNotAvailable": "الترجمة الصوتية غير متوفرة لهذه الآية بعد",
+  "@voiceNotAvailable": {
+    "description": "voiceNotAvailable",
+    "type": "text",
+    "placeholders": {}
+  },
+  "noTranslationImage": "لا توجد ترجمة لهذه الآية",
+  "@noTranslationImage": {
+    "description": "noTranslationImage",
+    "type": "text",
+    "placeholders": {}
+  },
+  "textSize": "حجم الخط",
+  "@textSize": {
+    "description": "textSize",
+    "type": "text",
+    "placeholders": {}
+  },
+  "ayah": "الآية",
+  "@ayah": {
+    "description": "ayah",
+    "type": "text",
+    "placeholders": {}
+  },
+  "basmala": "البسملة",
+  "@basmala": {
+    "description": "basmala",
+    "type": "text",
+    "placeholders": {}
+  },
+  "listenRecitation": "استماع",
+  "@listenRecitation": {
+    "description": "listenRecitation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "recitationNotAvailable": "التلاوة غير متوفرة لهذه الآية بعد",
+  "@recitationNotAvailable": {
+    "description": "recitationNotAvailable",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafsirMuyassar": "التفسير الميسر",
+  "@tafsirMuyassar": {
+    "description": "tafsirMuyassar",
+    "type": "text",
+    "placeholders": {}
+  },
+  "reciter": "القارئ",
+  "@reciter": {
+    "description": "reciter",
+    "type": "text",
+    "placeholders": {}
+  },
+  "readerYassineElJazaery": "ياسين الجزائري",
+  "@readerYassineElJazaery": {
+    "description": "readerYassineElJazaery",
+    "type": "text",
+    "placeholders": {}
+  },
+  "readerIbrahimAlDossari": "إبراهيم الدوسري",
+  "@readerIbrahimAlDossari": {
+    "description": "readerIbrahimAlDossari",
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareAyah": "مشاركة",
+  "@shareAyah": {
+    "description": "shareAyah",
+    "type": "text",
+    "placeholders": {}
   }
 }

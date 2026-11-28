@@ -618,5 +618,137 @@
     "description": "menu",
     "type": "text",
     "placeholders": {}
+  },
+  "riwaya": "Riwaya",
+  "@riwaya": {
+    "description": "riwaya",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaWarsh": "Warsh from Nafiʿ",
+  "@riwayaWarsh": {
+    "description": "riwayaWarsh",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaHafs": "Hafs from ʿAsim",
+  "@riwayaHafs": {
+    "description": "riwayaHafs",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaWarshDesc": "Read across North Africa, with the original Kabyle translation",
+  "@riwayaWarshDesc": {
+    "description": "riwayaWarshDesc",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaHafsDesc": "The most widespread riwaya, with the colour-coded Tajweed Mushaf",
+  "@riwayaHafsDesc": {
+    "description": "riwayaHafsDesc",
+    "type": "text",
+    "placeholders": {}
+  },
+  "recommended": "Recommended",
+  "@recommended": {
+    "description": "recommended",
+    "type": "text",
+    "placeholders": {}
+  },
+  "chooseRiwaya": "Choose your riwaya",
+  "@chooseRiwaya": {
+    "description": "chooseRiwaya",
+    "type": "text",
+    "placeholders": {}
+  },
+  "chooseRiwayaHint": "You can change it later in Settings",
+  "@chooseRiwayaHint": {
+    "description": "chooseRiwayaHint",
+    "type": "text",
+    "placeholders": {}
+  },
+  "kabyleTranslation": "Kabyle translation",
+  "@kabyleTranslation": {
+    "description": "kabyleTranslation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "kabyleVoice": "Listen to the translation",
+  "@kabyleVoice": {
+    "description": "kabyleVoice",
+    "type": "text",
+    "placeholders": {}
+  },
+  "voiceNotAvailable": "The Kabyle audio is not available for this verse yet",
+  "@voiceNotAvailable": {
+    "description": "voiceNotAvailable",
+    "type": "text",
+    "placeholders": {}
+  },
+  "noTranslationImage": "No translation for this verse",
+  "@noTranslationImage": {
+    "description": "noTranslationImage",
+    "type": "text",
+    "placeholders": {}
+  },
+  "textSize": "Text size",
+  "@textSize": {
+    "description": "textSize",
+    "type": "text",
+    "placeholders": {}
+  },
+  "ayah": "Verse",
+  "@ayah": {
+    "description": "ayah",
+    "type": "text",
+    "placeholders": {}
+  },
+  "basmala": "Basmala",
+  "@basmala": {
+    "description": "basmala",
+    "type": "text",
+    "placeholders": {}
+  },
+  "listenRecitation": "Listen",
+  "@listenRecitation": {
+    "description": "listenRecitation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "recitationNotAvailable": "The recitation is not available for this verse yet",
+  "@recitationNotAvailable": {
+    "description": "recitationNotAvailable",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafsirMuyassar": "Tafsir al-Muyassar",
+  "@tafsirMuyassar": {
+    "description": "tafsirMuyassar",
+    "type": "text",
+    "placeholders": {}
+  },
+  "reciter": "Reciter",
+  "@reciter": {
+    "description": "reciter",
+    "type": "text",
+    "placeholders": {}
+  },
+  "readerYassineElJazaery": "Yassine El Jazaery",
+  "@readerYassineElJazaery": {
+    "description": "readerYassineElJazaery",
+    "type": "text",
+    "placeholders": {}
+  },
+  "readerIbrahimAlDossari": "Ibrahim Al-Dossari",
+  "@readerIbrahimAlDossari": {
+    "description": "readerIbrahimAlDossari",
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareAyah": "Share",
+  "@shareAyah": {
+    "description": "shareAyah",
+    "type": "text",
+    "placeholders": {}
   }
 }

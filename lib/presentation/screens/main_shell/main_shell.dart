@@ -5,10 +5,13 @@ import 'package:get/get.dart';
 import 'package:quran_library/quran_library.dart';
 
 import '../../../core/widgets/app_logo.dart';
+import '../../controllers/riwaya_controller.dart';
 import '../about_app/about_app.dart';
 import '../more/more_screen.dart';
+import '../more/riwaya_picker.dart';
 import '../quran_page/quran.dart';
 import '../surah_audio/surah_audio.dart';
+import '../warsh/warsh_reader.dart';
 
 /// The app's main destinations, in menu order.
 ///
@@ -46,6 +49,13 @@ class MainShellController extends GetxController {
   final GlobalKey<ScaffoldState> scaffoldKey = GlobalKey<ScaffoldState>();
 
   bool get isOnRead => current.value == ShellTab.read;
+
+  @override
+  void onReady() {
+    super.onReady();
+    // First launch: ask which riwaya to read (Warsh recommended).
+    RiwayaFirstChoiceSheet.showIfNeeded();
+  }
 
   void openMenu() => scaffoldKey.currentState?.openDrawer();
 
@@ -101,7 +111,12 @@ class MainShell extends StatelessWidget {
   Widget _page(ShellTab tab) {
     switch (tab) {
       case ShellTab.read:
-        return QuranHome();
+        // Each riwaya has its own Mushaf (and its own Kabyle data).
+        return Obx(
+          () => RiwayaController.instance.isWarsh
+              ? const WarshReader()
+              : QuranHome(),
+        );
       case ShellTab.listen:
         return const AudioScreen();
       case ShellTab.saved:

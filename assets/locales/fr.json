@@ -618,5 +618,137 @@
     "description": "menu",
     "type": "text",
     "placeholders": {}
+  },
+  "riwaya": "Riwaya",
+  "@riwaya": {
+    "description": "riwaya",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaWarsh": "Warsh d'après Nafiʿ",
+  "@riwayaWarsh": {
+    "description": "riwayaWarsh",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaHafs": "Hafs d'après ʿAsim",
+  "@riwayaHafs": {
+    "description": "riwayaHafs",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaWarshDesc": "Lue au Maghreb, avec la traduction kabyle originale",
+  "@riwayaWarshDesc": {
+    "description": "riwayaWarshDesc",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaHafsDesc": "La riwaya la plus répandue, avec le Mushaf du tajwid en couleurs",
+  "@riwayaHafsDesc": {
+    "description": "riwayaHafsDesc",
+    "type": "text",
+    "placeholders": {}
+  },
+  "recommended": "Recommandée",
+  "@recommended": {
+    "description": "recommended",
+    "type": "text",
+    "placeholders": {}
+  },
+  "chooseRiwaya": "Choisissez votre riwaya",
+  "@chooseRiwaya": {
+    "description": "chooseRiwaya",
+    "type": "text",
+    "placeholders": {}
+  },
+  "chooseRiwayaHint": "Vous pourrez la changer plus tard dans les réglages",
+  "@chooseRiwayaHint": {
+    "description": "chooseRiwayaHint",
+    "type": "text",
+    "placeholders": {}
+  },
+  "kabyleTranslation": "Traduction kabyle",
+  "@kabyleTranslation": {
+    "description": "kabyleTranslation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "kabyleVoice": "Écouter la traduction",
+  "@kabyleVoice": {
+    "description": "kabyleVoice",
+    "type": "text",
+    "placeholders": {}
+  },
+  "voiceNotAvailable": "L'audio kabyle n'est pas encore disponible pour ce verset",
+  "@voiceNotAvailable": {
+    "description": "voiceNotAvailable",
+    "type": "text",
+    "placeholders": {}
+  },
+  "noTranslationImage": "Pas de traduction pour ce verset",
+  "@noTranslationImage": {
+    "description": "noTranslationImage",
+    "type": "text",
+    "placeholders": {}
+  },
+  "textSize": "Taille du texte",
+  "@textSize": {
+    "description": "textSize",
+    "type": "text",
+    "placeholders": {}
+  },
+  "ayah": "Verset",
+  "@ayah": {
+    "description": "ayah",
+    "type": "text",
+    "placeholders": {}
+  },
+  "basmala": "Basmala",
+  "@basmala": {
+    "description": "basmala",
+    "type": "text",
+    "placeholders": {}
+  },
+  "listenRecitation": "Écouter",
+  "@listenRecitation": {
+    "description": "listenRecitation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "recitationNotAvailable": "La récitation n'est pas encore disponible pour ce verset",
+  "@recitationNotAvailable": {
+    "description": "recitationNotAvailable",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafsirMuyassar": "Tafsir al-Muyassar",
+  "@tafsirMuyassar": {
+    "description": "tafsirMuyassar",
+    "type": "text",
+    "placeholders": {}
+  },
+  "reciter": "Récitateur",
+  "@reciter": {
+    "description": "reciter",
+    "type": "text",
+    "placeholders": {}
+  },
+  "readerYassineElJazaery": "Yassine El Djazairi",
+  "@readerYassineElJazaery": {
+    "description": "readerYassineElJazaery",
+    "type": "text",
+    "placeholders": {}
+  },
+  "readerIbrahimAlDossari": "Ibrahim Al-Dossari",
+  "@readerIbrahimAlDossari": {
+    "description": "readerIbrahimAlDossari",
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareAyah": "Partager",
+  "@shareAyah": {
+    "description": "shareAyah",
+    "type": "text",
+    "placeholders": {}
   }
 }

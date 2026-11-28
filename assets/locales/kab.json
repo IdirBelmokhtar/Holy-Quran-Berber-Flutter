@@ -618,5 +618,137 @@
     "description": "menu",
     "type": "text",
     "placeholders": {}
+  },
+  "riwaya": "Riwaya",
+  "@riwaya": {
+    "description": "riwaya",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaWarsh": "Warsh seg Nafiɛ",
+  "@riwayaWarsh": {
+    "description": "riwayaWarsh",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaHafs": "Ḥafs seg Ɛaṣim",
+  "@riwayaHafs": {
+    "description": "riwayaHafs",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaWarshDesc": "Tettwaɣra deg Tmazɣa, s tsuqilt tamezwarut s teqbaylit",
+  "@riwayaWarshDesc": {
+    "description": "riwayaWarshDesc",
+    "type": "text",
+    "placeholders": {}
+  },
+  "riwayaHafsDesc": "Riwaya yettwassnen s waṭas, s lmuṣḥaf n tejwid s yiniten",
+  "@riwayaHafsDesc": {
+    "description": "riwayaHafsDesc",
+    "type": "text",
+    "placeholders": {}
+  },
+  "recommended": "Yettwawellah",
+  "@recommended": {
+    "description": "recommended",
+    "type": "text",
+    "placeholders": {}
+  },
+  "chooseRiwaya": "Fren riwaya-k",
+  "@chooseRiwaya": {
+    "description": "chooseRiwaya",
+    "type": "text",
+    "placeholders": {}
+  },
+  "chooseRiwayaHint": "Tzemreḍ ad tt-tbeddleḍ ticki deg yiɣewwaṛen",
+  "@chooseRiwayaHint": {
+    "description": "chooseRiwayaHint",
+    "type": "text",
+    "placeholders": {}
+  },
+  "kabyleTranslation": "Tasuqilt s teqbaylit",
+  "@kabyleTranslation": {
+    "description": "kabyleTranslation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "kabyleVoice": "Sel i tsuqilt",
+  "@kabyleVoice": {
+    "description": "kabyleVoice",
+    "type": "text",
+    "placeholders": {}
+  },
+  "voiceNotAvailable": "Ṣṣut s teqbaylit ulac-it akka tura i taya-a",
+  "@voiceNotAvailable": {
+    "description": "voiceNotAvailable",
+    "type": "text",
+    "placeholders": {}
+  },
+  "noTranslationImage": "Ulac tasuqilt i taya-a",
+  "@noTranslationImage": {
+    "description": "noTranslationImage",
+    "type": "text",
+    "placeholders": {}
+  },
+  "textSize": "Tiddi n uḍris",
+  "@textSize": {
+    "description": "textSize",
+    "type": "text",
+    "placeholders": {}
+  },
+  "ayah": "Taya",
+  "@ayah": {
+    "description": "ayah",
+    "type": "text",
+    "placeholders": {}
+  },
+  "basmala": "Bismillah",
+  "@basmala": {
+    "description": "basmala",
+    "type": "text",
+    "placeholders": {}
+  },
+  "listenRecitation": "Sel",
+  "@listenRecitation": {
+    "description": "listenRecitation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "recitationNotAvailable": "Taɣuri ulac-itt akka tura i taya-a",
+  "@recitationNotAvailable": {
+    "description": "recitationNotAvailable",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tafsirMuyassar": "Tafsir al-Muyassar",
+  "@tafsirMuyassar": {
+    "description": "tafsirMuyassar",
+    "type": "text",
+    "placeholders": {}
+  },
+  "reciter": "Ameɣri",
+  "@reciter": {
+    "description": "reciter",
+    "type": "text",
+    "placeholders": {}
+  },
+  "readerYassineElJazaery": "Yassine El Jazaery",
+  "@readerYassineElJazaery": {
+    "description": "readerYassineElJazaery",
+    "type": "text",
+    "placeholders": {}
+  },
+  "readerIbrahimAlDossari": "Ibrahim Al-Dossari",
+  "@readerIbrahimAlDossari": {
+    "description": "readerIbrahimAlDossari",
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareAyah": "Bḍu",
+  "@shareAyah": {
+    "description": "shareAyah",
+    "type": "text",
+    "placeholders": {}
   }
 }
