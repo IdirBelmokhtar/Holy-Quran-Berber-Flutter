@@ -864,5 +864,53 @@
     "description": "translatorCredit",
     "type": "text",
     "placeholders": {}
+  },
+  "skip": "Skip",
+  "@skip": {
+    "description": "skip",
+    "type": "text",
+    "placeholders": {}
+  },
+  "start": "Start",
+  "@start": {
+    "description": "start",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardWelcome": "The Holy Quran with the translation of its meanings into Tamazight (Kabyle), written and spoken.",
+  "@onboardWelcome": {
+    "description": "onboardWelcome",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardHowTitle": "How to use the app",
+  "@onboardHowTitle": {
+    "description": "onboardHowTitle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipLongPress": "Long-press a verse to see its translation and tafsir, and to listen to it.",
+  "@onboardTipLongPress": {
+    "description": "onboardTipLongPress",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipTranslation": "The \"Translation\" screen shows each verse with its Kabyle translation.",
+  "@onboardTipTranslation": {
+    "description": "onboardTipTranslation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipLearn": "\"Listen & learn\": each verse in Arabic, then its Kabyle translation, with repetition.",
+  "@onboardTipLearn": {
+    "description": "onboardTipLearn",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipMenu": "The ☰ menu opens the Quran, Translation, Listen, Saved and Settings.",
+  "@onboardTipMenu": {
+    "description": "onboardTipMenu",
+    "type": "text",
+    "placeholders": {}
   }
 }

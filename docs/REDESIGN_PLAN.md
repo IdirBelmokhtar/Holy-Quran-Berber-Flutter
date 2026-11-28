@@ -81,7 +81,7 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 | 6a | Index | Surah / juz / hizb (eighths for Warsh from your Android data, quarters for Hafs) in both readers | ✅ to test |
 | 6b | Share verse | Own image design (logo, banner, verse, optional Kabyle translation) + text; both menus | ✅ to test |
 | 6c | Sources | About page: Kabyle translation by Professor Si Hadj Mohand Tayeb (رحمه الله), King Fahd Complex; Tafsir al-Muyassar; Mushaf | ✅ to test |
-| 6d | Onboarding | Short intro on first launch | ⏳ |
+| 6d | Onboarding | First launch: welcome, language, riwaya, how to use (skip available) | ✅ to test |
 
 ## Kept as-is (not touched)
 

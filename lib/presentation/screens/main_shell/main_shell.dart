@@ -8,7 +8,6 @@ import '../../../core/widgets/app_logo.dart';
 import '../../controllers/riwaya_controller.dart';
 import '../about_app/about_app.dart';
 import '../more/more_screen.dart';
-import '../more/riwaya_picker.dart';
 import '../quran_page/quran.dart';
 import '../surah_audio/surah_audio.dart';
 import '../translation/translation_screen.dart';
@@ -53,13 +52,6 @@ class MainShellController extends GetxController {
   final GlobalKey<ScaffoldState> scaffoldKey = GlobalKey<ScaffoldState>();
 
   bool get isOnRead => current.value == ShellTab.read;
-
-  @override
-  void onReady() {
-    super.onReady();
-    // First launch: ask which riwaya to read (Warsh recommended).
-    RiwayaFirstChoiceSheet.showIfNeeded();
-  }
 
   void openMenu() => scaffoldKey.currentState?.openDrawer();
 

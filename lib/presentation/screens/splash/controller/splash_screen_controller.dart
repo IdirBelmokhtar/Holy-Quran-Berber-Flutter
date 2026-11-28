@@ -46,7 +46,12 @@ class SplashScreenController extends GetxController {
     state.animate.value = true;
     await Future.delayed(const Duration(seconds: 3));
     WidgetsBinding.instance.addPostFrameCallback(
-      (_) => Get.offAll(() => MainShell()),
+      (_) => Get.offAll(
+        // First launch: short introduction (language, riwaya, how to use).
+        () => OnboardingScreen.isDone || RiwayaController.instance.hasChosen
+            ? MainShell()
+            : const OnboardingScreen(),
+      ),
     );
   }
 

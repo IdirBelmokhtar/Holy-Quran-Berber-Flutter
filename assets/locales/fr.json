@@ -864,5 +864,53 @@
     "description": "translatorCredit",
     "type": "text",
     "placeholders": {}
+  },
+  "skip": "Passer",
+  "@skip": {
+    "description": "skip",
+    "type": "text",
+    "placeholders": {}
+  },
+  "start": "Commencer",
+  "@start": {
+    "description": "start",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardWelcome": "Le Saint Coran avec la traduction de ses sens en tamazight (kabyle), écrite et lue à voix haute.",
+  "@onboardWelcome": {
+    "description": "onboardWelcome",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardHowTitle": "Comment utiliser l'application",
+  "@onboardHowTitle": {
+    "description": "onboardHowTitle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipLongPress": "Appuyez longuement sur un verset pour voir sa traduction et son tafsir, et l'écouter.",
+  "@onboardTipLongPress": {
+    "description": "onboardTipLongPress",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipTranslation": "L'écran « Traduction » montre chaque verset avec sa traduction kabyle.",
+  "@onboardTipTranslation": {
+    "description": "onboardTipTranslation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipLearn": "« Écouter et apprendre » : chaque verset en arabe, puis sa traduction kabyle, avec répétition.",
+  "@onboardTipLearn": {
+    "description": "onboardTipLearn",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipMenu": "Le menu ☰ ouvre le Coran, la Traduction, l'Écoute, les Favoris et les Réglages.",
+  "@onboardTipMenu": {
+    "description": "onboardTipMenu",
+    "type": "text",
+    "placeholders": {}
   }
 }

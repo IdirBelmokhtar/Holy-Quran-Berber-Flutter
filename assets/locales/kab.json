@@ -864,5 +864,53 @@
     "description": "translatorCredit",
     "type": "text",
     "placeholders": {}
+  },
+  "skip": "Zgel",
+  "@skip": {
+    "description": "skip",
+    "type": "text",
+    "placeholders": {}
+  },
+  "start": "Bdu",
+  "@start": {
+    "description": "start",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardWelcome": "Leqran ameqqran s tsuqilt n yinumak-is ɣer tmaziɣt (taqbaylit), s tira akked s ṣṣut.",
+  "@onboardWelcome": {
+    "description": "onboardWelcome",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardHowTitle": "Amek ara tesqedceḍ asnas",
+  "@onboardHowTitle": {
+    "description": "onboardHowTitle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipLongPress": "Ṭṭef taya akken ad twaliḍ tasuqilt-is d tefsir-is, u ad as-tesleḍ.",
+  "@onboardTipLongPress": {
+    "description": "onboardTipLongPress",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipTranslation": "Agdil «Tasuqilt» yeskanay-d yal taya s tsuqilt-is s teqbaylit.",
+  "@onboardTipTranslation": {
+    "description": "onboardTipTranslation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipLearn": "«Sel u lmed»: yal taya s taɛrabt, syin tasuqilt-is s teqbaylit, s wallus.",
+  "@onboardTipLearn": {
+    "description": "onboardTipLearn",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipMenu": "Umuɣ ☰ yeldi-d Leqran, Tasuqilt, Asefled, Ayen yettwaskelsen d Yiɣewwaṛen.",
+  "@onboardTipMenu": {
+    "description": "onboardTipMenu",
+    "type": "text",
+    "placeholders": {}
   }
 }

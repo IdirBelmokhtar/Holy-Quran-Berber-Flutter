@@ -12,7 +12,9 @@ import '../../../core/widgets/container_with_border.dart';
 import '../../controllers/general/general_controller.dart';
 import '../../controllers/settings_controller.dart';
 import '../quran_page/quran.dart';
+import '../../controllers/riwaya_controller.dart';
 import '../main_shell/main_shell.dart';
+import '../onboarding/onboarding_screen.dart';
 
 part 'controller/splash_screen_controller.dart';
 part 'controller/splash_screen_state.dart';

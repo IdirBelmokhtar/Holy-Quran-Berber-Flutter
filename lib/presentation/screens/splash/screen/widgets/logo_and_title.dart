@@ -20,14 +20,15 @@ class LogoAndTitle extends StatelessWidget {
               child: Text(
                 'وَرَتِّلِ ٱلۡقُرۡءَانَ تَرۡتِيلًا',
                 style: TextStyle(
-                    fontFamily: 'uthmanic2',
-                    color: Theme.of(context).canvasColor,
-                    fontSize: 22),
+                  fontFamily: 'uthmanic2',
+                  color: Theme.of(context).canvasColor,
+                  fontSize: 22,
+                ),
               ),
             );
           }),
         ),
-        const Gap(16)
+        const Gap(16),
       ],
     );
   }

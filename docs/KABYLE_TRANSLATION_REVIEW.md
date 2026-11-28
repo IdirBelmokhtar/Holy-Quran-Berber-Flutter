@@ -101,3 +101,50 @@ Not listed (kept as proper names): reciter names (`reader1`–`reader20`) and ta
 | `followDevice` | Follow the device | Ḍfer ibenk | |
 | `followDeviceHint` | Use Night automatically when the device is in dark mode | Seqdec Iḍ s wudem awurman mi ara yili yibenk deg uskar aberkan | |
 | `menu` | Menu | Umuɣ | |
+| `riwaya` | Riwaya | Riwaya | |
+| `riwayaWarsh` | Warsh from Nafiʿ | Warsh seg Nafiɛ | |
+| `riwayaHafs` | Hafs from ʿAsim | Ḥafs seg Ɛaṣim | |
+| `chooseRiwaya` | Choose your riwaya | Fren riwaya-k | |
+| `chooseRiwayaHint` | You can change it later in Settings | Tzemreḍ ad tt-tbeddleḍ ticki deg yiɣewwaṛen | |
+| `kabyleTranslation` | Kabyle translation | Tasuqilt s teqbaylit | |
+| `kabyleVoice` | Listen to the translation | Sel i tsuqilt | |
+| `voiceNotAvailable` | The Kabyle audio is not available for this verse yet | Ṣṣut s teqbaylit ulac-it akka tura i taya-a | |
+| `noTranslationImage` | No translation for this verse | Ulac tasuqilt i taya-a | |
+| `textSize` | Text size | Tiddi n uḍris | |
+| `ayah` | Verse | Taya | |
+| `basmala` | Basmala | Bismillah | |
+| `listenRecitation` | Listen | Sel | |
+| `recitationNotAvailable` | The recitation is not available for this verse yet | Taɣuri ulac-itt akka tura i taya-a | |
+| `tafsirMuyassar` | Tafsir al-Muyassar | Tafsir al-Muyassar | |
+| `reciter` | Reciter | Ameɣri | |
+| `shareAyah` | Share | Bḍu | |
+| `noSavedAyahs` | No saved verses yet. Long-press a verse, then tap the bookmark. | Ulac tiyatin yettwaskelsen. Ṭṭef taya, sakin sit ɣef tcreḍt. | |
+| `learnStart` | Listen & learn | Sel u lmed | |
+| `learnArabicThenKabyle` | Arabic then Kabyle | Taɛrabt syin Taqbaylit | |
+| `learnArabicOnly` | Arabic only | Taɛrabt kan | |
+| `learnKabyleOnly` | Kabyle only | Taqbaylit kan | |
+| `learnRepeat` | Repeat each verse | Ales yal taya | |
+| `learnSettings` | Listening options | Tixtiṛiyin n usefled | |
+| `learnSettingsHint` | For Hafs, the reciter is the one chosen in the Quran reader. | I Ḥafs, ameɣri d win i tferneḍ deg lmuṣḥaf. | |
+| `audioNotAvailable` | The audio is not available for this surah yet | Ṣṣut ulac-it akka tura i tsurat-a | |
+| `arabicPart` | Recitation | Taɣuri | |
+| `kabylePart` | Kabyle translation | Tasuqilt s teqbaylit | |
+| `playFromHere` | Play from here | Sel seg da | |
+| `ahzab` | Hizbs | Iḥizben | |
+| `shareImageKabyle` | Image with the Kabyle translation | Tugna s tsuqilt s teqbaylit | |
+| `sourcesTitle` | Sources | Iɣbula | |
+| `sourceKabyleTranslation` | Translation of the meanings of the Holy Quran into Tamazight (Kabyle), in Arabic script, by Professor Si Hadj Mohand Tayeb (may Allah have mercy on him), published by the King Fahd Glorious Quran Printing Complex, Madinah. | Tasuqilt n yinumak n Leqran ameqqran ɣer tmaziɣt (taqbaylit), s yisekkilen n taɛrabt, sɣur Ccix Si Ḥadj Muḥend Ṭayeb (ad t-yaɛfu Rebbi), d asuffeɣ n Usegrew n Ugellid Fahd i usiggez n Leqran, Lmadina. | |
+| `sourceLinkArchive` | PDF copy | Anɣal PDF | |
+| `sourceLinkQuranComplex` | King Fahd Complex | Asegrew n Ugellid Fahd | |
+| `sourceTafsirMuyassar` | Tafsir al-Muyassar, published by the King Fahd Glorious Quran Printing Complex (in Warsh numbering for the Warsh reading). | Tafsir al-Muyassar, d asuffeɣ n Usegrew n Ugellid Fahd i usiggez n Leqran (s umḍan n Warsh i tɣuri n Warsh). | |
+| `sourceMushafTitle` | Mushaf | Lmuṣḥaf | |
+| `sourceMushaf` | Madinah Mushaf (Hafs) and the Warsh Mushaf fonts from the King Fahd Glorious Quran Printing Complex. | Lmuṣḥaf n Lmadina (Ḥafs) d tsefsiyin n Lmuṣḥaf n Warsh sɣur Usegrew n Ugellid Fahd i usiggez n Leqran. | |
+| `translatorCredit` | Translation: Professor Si Hadj Mohand Tayeb (may Allah have mercy on him) | Tasuqilt: Ccix Si Ḥadj Muḥend Ṭayeb (ad t-yaɛfu Rebbi) | |
+| `skip` | Skip | Zgel | |
+| `start` | Start | Bdu | |
+| `onboardWelcome` | The Holy Quran with the translation of its meanings into Tamazight (Kabyle), written and spoken. | Leqran ameqqran s tsuqilt n yinumak-is ɣer tmaziɣt (taqbaylit), s tira akked s ṣṣut. | |
+| `onboardHowTitle` | How to use the app | Amek ara tesqedceḍ asnas | |
+| `onboardTipLongPress` | Long-press a verse to see its translation and tafsir, and to listen to it. | Ṭṭef taya akken ad twaliḍ tasuqilt-is d tefsir-is, u ad as-tesleḍ. | |
+| `onboardTipTranslation` | The "Translation" screen shows each verse with its Kabyle translation. | Agdil «Tasuqilt» yeskanay-d yal taya s tsuqilt-is s teqbaylit. | |
+| `onboardTipLearn` | "Listen & learn": each verse in Arabic, then its Kabyle translation, with repetition. | «Sel u lmed»: yal taya s taɛrabt, syin tasuqilt-is s teqbaylit, s wallus. | |
+| `onboardTipMenu` | The ☰ menu opens the Quran, Translation, Listen, Saved and Settings. | Umuɣ ☰ yeldi-d Leqran, Tasuqilt, Asefled, Ayen yettwaskelsen d Yiɣewwaṛen. | |

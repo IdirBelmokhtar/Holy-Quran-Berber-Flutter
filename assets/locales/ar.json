@@ -861,5 +861,53 @@
     "description": "translatorCredit",
     "type": "text",
     "placeholders": {}
+  },
+  "skip": "تخطي",
+  "@skip": {
+    "description": "skip",
+    "type": "text",
+    "placeholders": {}
+  },
+  "start": "ابدأ",
+  "@start": {
+    "description": "start",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardWelcome": "القرآن الكريم مع ترجمة معانيه إلى الأمازيغية (القبائلية)، مكتوبةً ومسموعة.",
+  "@onboardWelcome": {
+    "description": "onboardWelcome",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardHowTitle": "كيف تستعمل التطبيق",
+  "@onboardHowTitle": {
+    "description": "onboardHowTitle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipLongPress": "اضغط مطولًا على آية لعرض ترجمتها وتفسيرها والاستماع إليها.",
+  "@onboardTipLongPress": {
+    "description": "onboardTipLongPress",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipTranslation": "شاشة «الترجمة» تعرض كل آية مع ترجمتها القبائلية.",
+  "@onboardTipTranslation": {
+    "description": "onboardTipTranslation",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipLearn": "«استماع وتعلّم»: الآية بالعربية ثم ترجمتها القبائلية، مع تكرار كل آية.",
+  "@onboardTipLearn": {
+    "description": "onboardTipLearn",
+    "type": "text",
+    "placeholders": {}
+  },
+  "onboardTipMenu": "زر القائمة ☰ يفتح القرآن والترجمة والاستماع والمحفوظات والإعدادات.",
+  "@onboardTipMenu": {
+    "description": "onboardTipMenu",
+    "type": "text",
+    "placeholders": {}
   }
 }

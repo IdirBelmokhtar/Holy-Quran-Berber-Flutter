@@ -18,8 +18,7 @@ class AppLogoAndLoading extends StatelessWidget {
             offset: const Offset(0, 30),
             child: RotatedBox(
               quarterTurns: 2,
-              child: statusVisual(StatusVisualType.loading,
-                  width: 250.0),
+              child: statusVisual(StatusVisualType.loading, width: 250.0),
             ),
           ),
         ],
