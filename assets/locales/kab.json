@@ -637,24 +637,6 @@
     "type": "text",
     "placeholders": {}
   },
-  "riwayaWarshDesc": "Tettwaɣra deg Tmazɣa, s tsuqilt tamezwarut s teqbaylit",
-  "@riwayaWarshDesc": {
-    "description": "riwayaWarshDesc",
-    "type": "text",
-    "placeholders": {}
-  },
-  "riwayaHafsDesc": "Riwaya yettwassnen s waṭas, s lmuṣḥaf n tejwid s yiniten",
-  "@riwayaHafsDesc": {
-    "description": "riwayaHafsDesc",
-    "type": "text",
-    "placeholders": {}
-  },
-  "recommended": "Yettwawellah",
-  "@recommended": {
-    "description": "recommended",
-    "type": "text",
-    "placeholders": {}
-  },
   "chooseRiwaya": "Fren riwaya-k",
   "@chooseRiwaya": {
     "description": "chooseRiwaya",

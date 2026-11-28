@@ -7,8 +7,6 @@ enum Riwaya { warsh, hafs }
 
 extension RiwayaInfo on Riwaya {
   String get nameKey => this == Riwaya.warsh ? 'riwayaWarsh' : 'riwayaHafs';
-  String get descriptionKey =>
-      this == Riwaya.warsh ? 'riwayaWarshDesc' : 'riwayaHafsDesc';
 }
 
 class RiwayaController extends GetxController {

@@ -637,24 +637,6 @@
     "type": "text",
     "placeholders": {}
   },
-  "riwayaWarshDesc": "Lue au Maghreb, avec la traduction kabyle originale",
-  "@riwayaWarshDesc": {
-    "description": "riwayaWarshDesc",
-    "type": "text",
-    "placeholders": {}
-  },
-  "riwayaHafsDesc": "La riwaya la plus répandue, avec le Mushaf du tajwid en couleurs",
-  "@riwayaHafsDesc": {
-    "description": "riwayaHafsDesc",
-    "type": "text",
-    "placeholders": {}
-  },
-  "recommended": "Recommandée",
-  "@recommended": {
-    "description": "recommended",
-    "type": "text",
-    "placeholders": {}
-  },
   "chooseRiwaya": "Choisissez votre riwaya",
   "@chooseRiwaya": {
     "description": "chooseRiwaya",

@@ -637,24 +637,6 @@
     "type": "text",
     "placeholders": {}
   },
-  "riwayaWarshDesc": "Read across North Africa, with the original Kabyle translation",
-  "@riwayaWarshDesc": {
-    "description": "riwayaWarshDesc",
-    "type": "text",
-    "placeholders": {}
-  },
-  "riwayaHafsDesc": "The most widespread riwaya, with the colour-coded Tajweed Mushaf",
-  "@riwayaHafsDesc": {
-    "description": "riwayaHafsDesc",
-    "type": "text",
-    "placeholders": {}
-  },
-  "recommended": "Recommended",
-  "@recommended": {
-    "description": "recommended",
-    "type": "text",
-    "placeholders": {}
-  },
   "chooseRiwaya": "Choose your riwaya",
   "@chooseRiwaya": {
     "description": "chooseRiwaya",

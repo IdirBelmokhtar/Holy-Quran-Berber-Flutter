@@ -3,7 +3,7 @@ import 'package:get/get.dart';
 
 import '../../controllers/riwaya_controller.dart';
 
-/// Two cards to choose between Warsh (recommended) and Hafs.
+/// Two cards to choose between Warsh and Hafs.
 class RiwayaPicker extends StatelessWidget {
   const RiwayaPicker({super.key, this.onChosen});
 
@@ -68,37 +68,7 @@ class RiwayaPicker extends StatelessWidget {
                                       color: ink,
                                     ),
                                   ),
-                                  if (r == Riwaya.warsh)
-                                    Container(
-                                      padding: const EdgeInsets.symmetric(
-                                        horizontal: 8,
-                                        vertical: 2,
-                                      ),
-                                      decoration: BoxDecoration(
-                                        color: scheme.primary,
-                                        borderRadius: const BorderRadius.all(
-                                          Radius.circular(8),
-                                        ),
-                                      ),
-                                      child: Text(
-                                        'recommended'.tr,
-                                        style: TextStyle(
-                                          fontFamily: 'kufi',
-                                          fontSize: 11,
-                                          color: scheme.secondary,
-                                        ),
-                                      ),
-                                    ),
                                 ],
-                              ),
-                              const SizedBox(height: 4),
-                              Text(
-                                r.descriptionKey.tr,
-                                style: TextStyle(
-                                  fontFamily: 'kufi',
-                                  fontSize: 13,
-                                  color: ink.withValues(alpha: .75),
-                                ),
                               ),
                             ],
                           ),
@@ -115,7 +85,7 @@ class RiwayaPicker extends StatelessWidget {
   }
 }
 
-/// First-launch question: which riwaya to read (Warsh recommended).
+/// First-launch question: which riwaya to read.
 class RiwayaFirstChoiceSheet extends StatelessWidget {
   const RiwayaFirstChoiceSheet({super.key});
 

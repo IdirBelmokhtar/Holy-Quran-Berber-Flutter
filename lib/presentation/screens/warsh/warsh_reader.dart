@@ -280,7 +280,7 @@ class _WarshPageState extends State<WarshPage> {
                 children: [
                   const SizedBox(height: _topPadding),
                   Expanded(
-                    child: _PageFrame(
+                    child: _OpeningPageColumn(
                       enabled: fit.centered,
                       child: Column(
                         mainAxisAlignment: MainAxisAlignment.center,
@@ -343,8 +343,8 @@ class _WarshPageState extends State<WarshPage> {
   static const double _bottomPadding = 40;
   static const double _groupGap = 6;
 
-  /// Horizontal space taken by [_PageFrame] (borders + paddings).
-  static const double _frameInset = 2 * (2.5 + 4 + 1.2 + 14);
+  /// Opening pages use short centred lines (share of the page width).
+  static const double _openingWidth = .78;
   static const double _minLineHeight = 1.85;
   static const double _maxLineHeight = 2.9;
 
@@ -419,7 +419,7 @@ class _WarshPageState extends State<WarshPage> {
       double sLo = preferredSize, sHi = preferredSize * 1.6;
       for (int i = 0; i < 12; i++) {
         final mid = (sLo + sHi) / 2;
-        if (measure(mid, shortLineHeight, maxWidth: width - _frameInset) <=
+        if (measure(mid, shortLineHeight, maxWidth: width * _openingWidth) <=
             target) {
           sLo = mid;
         } else {
@@ -475,9 +475,10 @@ class _WarshPageState extends State<WarshPage> {
   }
 }
 
-/// Thin double frame around the opening pages (like a printed Mushaf).
-class _PageFrame extends StatelessWidget {
-  const _PageFrame({required this.enabled, required this.child});
+/// Opening pages (like the Hafs reader and a printed Mushaf): content in a
+/// narrower centred column, so the lines are short and centred.
+class _OpeningPageColumn extends StatelessWidget {
+  const _OpeningPageColumn({required this.enabled, required this.child});
 
   final bool enabled;
   final Widget child;
@@ -485,20 +486,9 @@ class _PageFrame extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     if (!enabled) return child;
-    final scheme = Theme.of(context).colorScheme;
-    return Container(
-      margin: const EdgeInsets.symmetric(vertical: 8),
-      padding: const EdgeInsets.all(4),
-      decoration: BoxDecoration(
-        borderRadius: const BorderRadius.all(Radius.circular(18)),
-        border: Border.all(color: scheme.primary, width: 2.5),
-      ),
-      child: Container(
-        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-        decoration: BoxDecoration(
-          borderRadius: const BorderRadius.all(Radius.circular(14)),
-          border: Border.all(color: scheme.surface, width: 1.2),
-        ),
+    return Center(
+      child: FractionallySizedBox(
+        widthFactor: _WarshPageState._openingWidth,
         child: child,
       ),
     );

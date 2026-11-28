@@ -634,24 +634,6 @@
     "type": "text",
     "placeholders": {}
   },
-  "riwayaWarshDesc": "رواية أهل المغرب، مع الترجمة القبائلية الأصلية",
-  "@riwayaWarshDesc": {
-    "description": "riwayaWarshDesc",
-    "type": "text",
-    "placeholders": {}
-  },
-  "riwayaHafsDesc": "الرواية الأكثر انتشارًا، مع مصحف التجويد الملوّن",
-  "@riwayaHafsDesc": {
-    "description": "riwayaHafsDesc",
-    "type": "text",
-    "placeholders": {}
-  },
-  "recommended": "موصى بها",
-  "@recommended": {
-    "description": "recommended",
-    "type": "text",
-    "placeholders": {}
-  },
   "chooseRiwaya": "اختر الرواية",
   "@chooseRiwaya": {
     "description": "chooseRiwaya",
