@@ -10,6 +10,7 @@ import '../about_app/about_app.dart';
 import '../more/more_screen.dart';
 import '../quran_page/quran.dart';
 import '../surah_audio/surah_audio.dart';
+import '../translation/page_translation_panel.dart';
 import '../translation/translation_screen.dart';
 import '../warsh/warsh_reader.dart';
 import '../warsh/warsh_saved_screen.dart';
@@ -108,10 +109,28 @@ class MainShell extends StatelessWidget {
     switch (tab) {
       case ShellTab.read:
         // Each riwaya has its own Mushaf (and its own Kabyle data).
-        return Obx(
+        final reader = Obx(
           () => RiwayaController.instance.isWarsh
               ? const WarshReader()
               : QuranHome(),
+        );
+        // Wide screens (iPad landscape, desktop web): Mushaf + the Kabyle
+        // translation of the open page side by side.
+        return LayoutBuilder(
+          builder: (context, constraints) {
+            if (constraints.maxWidth < 900) return reader;
+            final panelWidth = (constraints.maxWidth * .36).clamp(320.0, 460.0);
+            return Row(
+              children: [
+                Expanded(child: reader),
+                const VerticalDivider(width: 1),
+                SizedBox(
+                  width: panelWidth,
+                  child: const PageTranslationPanel(),
+                ),
+              ],
+            );
+          },
         );
       case ShellTab.translation:
         return const TranslationScreen();

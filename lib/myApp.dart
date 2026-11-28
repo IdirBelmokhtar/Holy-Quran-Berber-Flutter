@@ -1,6 +1,7 @@
 import 'package:bot_toast/bot_toast.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
@@ -58,9 +59,15 @@ class MyApp extends StatelessWidget {
               final botToastBuilder = BotToastInit();
               final botWrappedChild = botToastBuilder(context, child);
               final mq = MediaQuery.of(context);
-              return MediaQuery(
-                data: mq.copyWith(textScaler: fixedScaler),
-                child: botWrappedChild,
+              // Light status-bar icons on the Night theme.
+              return AnnotatedRegion<SystemUiOverlayStyle>(
+                value: themeCtrl.isDarkMode
+                    ? SystemUiOverlayStyle.light
+                    : SystemUiOverlayStyle.dark,
+                child: MediaQuery(
+                  data: mq.copyWith(textScaler: fixedScaler),
+                  child: botWrappedChild,
+                ),
               );
             },
             navigatorObservers: [BotToastNavigatorObserver()],

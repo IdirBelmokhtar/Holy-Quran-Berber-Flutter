@@ -16,7 +16,7 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 | 4 | Warsh + Hafs | Riwaya choice (first launch + Settings); Warsh reader from your Android data; Kabyle translation & tafsir per riwaya; Saved per riwaya; Translation screen | ✅ Done (Warsh audio waits for your upload) |
 | 5 | Audio "learn mode" | Arabic → Kabyle verse by verse, repeat each verse ×N, all reciters, lock-screen controls | ⏳ |
 | 6 | Features | Android-style index (surah/juz/hizb eighths), Flutter saved verses, search per riwaya, library tafsir, share-verse image (Quran style), onboarding | ⏳ |
-| 7 | Devices & web | iPad two-pane (mushaf + translation), responsive web, dark/auto/battery themes | ⏳ |
+| 7 | Devices & web | Wide screens (iPad landscape, desktop web): Mushaf + Kabyle translation of the open page side by side; Night status bar fixed; follow-device theme (step 3) | ✅ to test (battery-saver theme dropped: follow-device covers it) |
 | 8 | Store submission | New screenshots & description, App Review notes explaining the difference | ⏳ |
 | Later | After approval | Push notifications (FCM) | ⏳ |
 
