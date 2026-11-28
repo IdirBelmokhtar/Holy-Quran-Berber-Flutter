@@ -96,6 +96,30 @@ class WarshAudio extends GetxController {
     }
   }
 
+  /// Plays (or stops) `<folder>/<SSS>/<AAA>.mp3` from the hosting, e.g. the
+  /// Hafs Kabyle voice. Returns false when the file is not available.
+  Future<bool> toggleFile(String folder, int surah, int ayah) async {
+    final key = '$folder:$surah:$ayah';
+    if (playingKey.value == key) {
+      await stop();
+      return true;
+    }
+    await _player.stop();
+    try {
+      await _player.setUrl(_url(folder, surah, ayah));
+      playingKey.value = key;
+      await _player.play();
+      if (playingKey.value == key) playingKey.value = null;
+      return true;
+    } catch (_) {
+      if (playingKey.value == key) playingKey.value = null;
+      return false;
+    }
+  }
+
+  bool isPlayingFile(String folder, int surah, int ayah) =>
+      playingKey.value == '$folder:$surah:$ayah';
+
   Future<void> stop() async {
     playingKey.value = null;
     await _player.stop();

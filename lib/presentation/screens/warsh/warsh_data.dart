@@ -74,7 +74,7 @@ class WarshQuran {
       'assets/warsh/quran_warsh.json',
     );
     final partsJson = await rootBundle.loadString(
-      'assets/warsh/kabyle_image_parts.json',
+      'assets/kabyle/warsh_image_parts.json',
     );
     return compute(_parse, [quranJson, partsJson]);
   }

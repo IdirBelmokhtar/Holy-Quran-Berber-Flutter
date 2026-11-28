@@ -11,17 +11,19 @@ import '../more/more_screen.dart';
 import '../more/riwaya_picker.dart';
 import '../quran_page/quran.dart';
 import '../surah_audio/surah_audio.dart';
+import '../translation/translation_screen.dart';
 import '../warsh/warsh_reader.dart';
 import '../warsh/warsh_saved_screen.dart';
 
 /// The app's main destinations, in menu order.
 ///
 /// Data-driven so new destinations (e.g. Translation) can be added later.
-enum ShellTab { read, listen, saved, settings }
+enum ShellTab { read, translation, listen, saved, settings }
 
 extension ShellTabInfo on ShellTab {
   String get labelKey => switch (this) {
     ShellTab.read => 'tabRead',
+    ShellTab.translation => 'translation',
     ShellTab.listen => 'tabListen',
     ShellTab.saved => 'tabSaved',
     ShellTab.settings => 'setting',
@@ -29,6 +31,7 @@ extension ShellTabInfo on ShellTab {
 
   IconData get icon => switch (this) {
     ShellTab.read => Icons.menu_book_rounded,
+    ShellTab.translation => Icons.translate_rounded,
     ShellTab.listen => Icons.headphones_rounded,
     ShellTab.saved => Icons.bookmarks_rounded,
     ShellTab.settings => Icons.tune_rounded,
@@ -118,6 +121,8 @@ class MainShell extends StatelessWidget {
               ? const WarshReader()
               : QuranHome(),
         );
+      case ShellTab.translation:
+        return const TranslationScreen();
       case ShellTab.listen:
         return const AudioScreen();
       case ShellTab.saved:

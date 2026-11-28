@@ -5,8 +5,6 @@ Usage:
 
 Writes:
   assets/warsh/quran_warsh.json        ayahs of the Warsh Mushaf (604 pages)
-  assets/warsh/kabyle_image_parts.json number of Kabyle image parts per ayah
-                                       (from assets/data/translate_kabyle_image_warsh)
   assets/warsh/tafsir_muyassar.json    Tafsir al-Muyassar in Warsh numbering
                                        (from the Android app, 2nd argument)
 
@@ -46,25 +44,6 @@ def build_quran(db_path):
     print(f'{len(ayahs)} ayahs, {len(surahs)} surahs, {max(r[1] for r in rows)} pages')
 
 
-def build_image_parts():
-    base = os.path.join(ROOT, 'assets', 'data', 'translate_kabyle_image_warsh')
-    parts = {}
-    pat = re.compile(r'^(\d+)_(\d+)\.jpg$')
-    for folder in sorted(os.listdir(base)):
-        m = re.match(r'translate_(\d+)$', folder)
-        if not m:
-            continue
-        surah = int(m.group(1))
-        for name in os.listdir(os.path.join(base, folder)):
-            pm = pat.match(name)
-            if not pm:
-                continue
-            key = f'{surah}:{int(pm.group(1))}'
-            parts[key] = max(parts.get(key, 0), int(pm.group(2)) + 1)
-    with open(os.path.join(OUT, 'kabyle_image_parts.json'), 'w') as f:
-        json.dump(parts, f, separators=(',', ':'), sort_keys=True)
-    print(f'{len(parts)} ayahs with Kabyle images')
-
 
 def build_tafsir(folder):
     out = {}
@@ -86,6 +65,5 @@ def build_tafsir(folder):
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     build_quran(sys.argv[1])
-    build_image_parts()
     if len(sys.argv) > 2:
         build_tafsir(sys.argv[2])

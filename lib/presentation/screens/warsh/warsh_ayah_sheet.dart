@@ -1,11 +1,10 @@
-import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
 
-import '../../../core/utils/constants/api_constants.dart';
+import '../../../core/widgets/kabyle_translation_images.dart';
 import '../../../core/widgets/surah_name_text.dart';
-import '../../controllers/theme_controller.dart';
+import '../../controllers/riwaya_controller.dart';
 import 'warsh_audio.dart';
 import 'warsh_controller.dart';
 import 'warsh_data.dart';
@@ -42,27 +41,10 @@ class WarshAyahSheet extends StatefulWidget {
 }
 
 class _WarshAyahSheetState extends State<WarshAyahSheet> {
-  static const _imageFolder = 'assets/data/translate_kabyle_image_warsh';
-  static const double _imgHeight = 32;
-
-  /// Inverts colours but keeps alpha (transparent stays transparent).
-  static const ColorFilter _invert = ColorFilter.matrix(<double>[
-    -1, 0, 0, 0, 255, //
-    0, -1, 0, 0, 255, //
-    0, 0, -1, 0, 255, //
-    0, 0, 0, 1, 0,
-  ]);
-
   final audio = WarshAudio.instance;
   late int _ayah = widget.ayah;
 
   WarshQuran get _quran => WarshController.instance.quran!;
-
-  String _pad(int n) => n.toString().padLeft(3, '0');
-
-  /// Bundled asset path of a translation image part.
-  String _imagePath(int part) =>
-      '$_imageFolder/translate_${_pad(widget.surah)}/${_pad(_ayah)}_$part.jpg';
 
   int get _lastAyah => _quran.surah(widget.surah).ayahCount;
 
@@ -268,17 +250,11 @@ class _WarshAyahSheetState extends State<WarshAyahSheet> {
     }
     return SingleChildScrollView(
       padding: const EdgeInsets.all(16),
-      // Each image is one piece of the translation line: flow them
-      // right-to-left like text (same layout as the Hafs sheet).
-      child: Directionality(
-        textDirection: TextDirection.rtl,
-        child: Wrap(
-          alignment: WrapAlignment.start,
-          crossAxisAlignment: WrapCrossAlignment.center,
-          spacing: 4 * _imgHeight / 18,
-          runSpacing: 2 * _imgHeight / 18,
-          children: [for (int i = 0; i < parts; i++) _image(_imagePath(i))],
-        ),
+      child: KabyleTranslationImages(
+        riwaya: Riwaya.warsh,
+        surah: widget.surah,
+        ayah: _ayah,
+        parts: parts,
       ),
     );
   }
@@ -324,37 +300,6 @@ class _WarshAyahSheetState extends State<WarshAyahSheet> {
         );
       },
     );
-  }
-
-  /// The images are bundled with the app: load them locally (works offline);
-  /// fall back to the hosted copy if an asset is missing.
-  ///
-  /// They are black text on white: multiply them with the sheet colour so
-  /// the white disappears (on Night, the same on inverted colours, which
-  /// gives white text on the dark sheet).
-  Widget _image(String path) {
-    final bg = Theme.of(context).colorScheme.primaryContainer;
-    final dark = ThemeController.instance.isDarkMode;
-    final tint = dark
-        ? Color.from(alpha: 1, red: 1 - bg.r, green: 1 - bg.g, blue: 1 - bg.b)
-        : bg;
-    Widget image = Image.asset(
-      path,
-      height: _imgHeight,
-      color: tint,
-      colorBlendMode: BlendMode.multiply,
-      errorBuilder: (_, __, ___) => GetPlatform.isWeb
-          ? const SizedBox.shrink()
-          : CachedNetworkImage(
-              imageUrl: ApiConstants.berberTranslateUrlAssets + path,
-              height: _imgHeight,
-              color: tint,
-              colorBlendMode: BlendMode.multiply,
-              errorWidget: (_, __, ___) => const SizedBox.shrink(),
-            ),
-    );
-    if (dark) image = ColorFiltered(colorFilter: _invert, child: image);
-    return image;
   }
 }
 
