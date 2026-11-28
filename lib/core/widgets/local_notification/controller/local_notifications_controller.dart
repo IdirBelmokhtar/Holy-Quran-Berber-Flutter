@@ -24,7 +24,11 @@ class LocalNotificationsController extends GetxController {
   void onInit() {
     super.onInit();
     NotifyHelper().notificationBadgeListener();
-    fetchNewNotifications();
+    // The posts feed is not published yet (the URL is a placeholder): only
+    // fetch once it points to a JSON file.
+    if (ApiConstants.notificationsUrl.endsWith('.json')) {
+      fetchNewNotifications();
+    }
     loadReadStatus();
   }
 

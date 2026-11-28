@@ -566,7 +566,7 @@ class _BerberTranslateSheetState extends State<BerberTranslateSheet> {
             border: Border.all(
               color: _isPlaying
                   ? surface
-                  : (isDark ? Colors.grey.shade700 : primary.withOpacity(0.2)),
+                  : (isDark ? Colors.grey.shade700 : primary.withValues(alpha: 0.2)),
               width: 1,
             ),
           ),
@@ -627,8 +627,8 @@ class _BerberTranslateSheetState extends State<BerberTranslateSheet> {
                         padding: const EdgeInsets.all(6),
                         decoration: BoxDecoration(
                           color: _isPlaying
-                              ? surface.withOpacity(0.3)
-                              : primary.withOpacity(0.12),
+                              ? surface.withValues(alpha: 0.3)
+                              : primary.withValues(alpha: 0.12),
                           shape: BoxShape.circle,
                         ),
                         child: Icon(

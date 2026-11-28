@@ -3,6 +3,7 @@ import 'package:get/get.dart';
 import 'package:get_storage/get_storage.dart';
 
 import '../../../core/services/languages/app_constants.dart';
+import '../../../core/services/notifications_helper.dart';
 import '../../../core/services/languages/localization_controller.dart';
 import '../../../core/widgets/app_logo.dart';
 import '../main_shell/main_shell.dart';
@@ -48,6 +49,7 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   void _finish() {
     OnboardingScreen.markDone();
     Get.offAll(() => MainShell());
+    NotifyHelper().requistPermissions();
   }
 
   @override

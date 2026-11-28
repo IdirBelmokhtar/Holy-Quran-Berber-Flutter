@@ -5,6 +5,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:get/get.dart';
+import 'presentation/screens/onboarding/onboarding_screen.dart';
 
 import 'core/services/languages/app_constants.dart';
 import 'core/services/languages/localization_controller.dart';
@@ -27,7 +28,8 @@ class MyApp extends StatelessWidget {
     localizationCtrl
         .loadCurrentLanguage(); // تحميل اللغة المحفوظة أو الافتراضية
     LocalNotificationsController.instance;
-    NotifyHelper().requistPermissions();
+    // Asked after the onboarding, not over it.
+    if (OnboardingScreen.isDone) NotifyHelper().requistPermissions();
     final TextScaler fixedScaler = const TextScaler.linear(1.0);
     return ScreenUtilInit(
       designSize: const Size(360, 690),
