@@ -807,5 +807,11 @@
     "description": "ahzab",
     "type": "text",
     "placeholders": {}
+  },
+  "shareImageKabyle": "صورة مع الترجمة القبائلية",
+  "@shareImageKabyle": {
+    "description": "shareImageKabyle",
+    "type": "text",
+    "placeholders": {}
   }
 }

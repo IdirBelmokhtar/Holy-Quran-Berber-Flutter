@@ -6,7 +6,10 @@ import 'package:gap/gap.dart';
 import 'package:get/get.dart';
 
 import '/core/services/services_locator.dart';
-import '/core/widgets/share/share_ayah_options.dart';
+import '/core/widgets/custom_button.dart';
+import '/core/widgets/share/verse_share.dart';
+import '../../../../presentation/controllers/riwaya_controller.dart';
+import '../svg_constants.dart';
 import '../../../../presentation/screens/quran_page/quran.dart';
 import 'extensions.dart';
 
@@ -106,14 +109,23 @@ extension ContextMenuExtension on BuildContext {
                 // const Gap(6),
                 // this.vDivider(height: 18.0),
                 // const Gap(6),
-                ShareAyahOptions(
-                  ayahNumber: ayahNum,
-                  ayahUQNumber: ayahUQNum,
-                  surahNumber: surahNum,
-                  ayahTextNormal: ayahTextNormal,
-                  ayahText: ayahText,
-                  surahName: surahName,
-                  pageNumber: pageIndex,
+                CustomButton(
+                  width: 30,
+                  isCustomSvgColor: true,
+                  svgPath: SvgPath.svgShareIcon,
+                  svgColor: Get.theme.hintColor,
+                  onPressed: () {
+                    cancel();
+                    VerseShare.showOptions(
+                      SharedVerse(
+                        riwaya: Riwaya.hafs,
+                        surah: surahNum,
+                        ayah: ayahNum,
+                        text: ayahText,
+                        font: 'uthmanic2',
+                      ),
+                    );
+                  },
                 ),
               ],
             ),

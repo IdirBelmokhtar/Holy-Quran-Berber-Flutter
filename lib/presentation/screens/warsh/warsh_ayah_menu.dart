@@ -1,12 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:share_plus/share_plus.dart';
 
 import '../../../core/utils/constants/svg_constants.dart';
 import '../../../core/widgets/custom_button.dart';
+import '../../../core/widgets/share/verse_share.dart';
+import '../../controllers/riwaya_controller.dart';
 import 'warsh_audio.dart';
 import 'warsh_ayah_sheet.dart';
 import 'warsh_bookmarks.dart';
+import 'warsh_controller.dart';
 import 'warsh_data.dart';
 
 /// Floating menu shown above a Warsh ayah on long-press - same look as the
@@ -143,9 +145,13 @@ class WarshAyahMenu extends StatelessWidget {
               svgColor: ink,
               onPressed: () {
                 cancel();
-                SharePlus.instance.share(
-                  ShareParams(
-                    text: '﴿${ayah.text}﴾\n[${ayah.surah}:${ayah.ayah}]',
+                VerseShare.showOptions(
+                  SharedVerse(
+                    riwaya: Riwaya.warsh,
+                    surah: ayah.surah,
+                    ayah: ayah.ayah,
+                    text: ayah.text,
+                    font: WarshController.instance.font.value,
                   ),
                 );
               },

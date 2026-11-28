@@ -810,5 +810,11 @@
     "description": "ahzab",
     "type": "text",
     "placeholders": {}
+  },
+  "shareImageKabyle": "Tugna s tsuqilt s teqbaylit",
+  "@shareImageKabyle": {
+    "description": "shareImageKabyle",
+    "type": "text",
+    "placeholders": {}
   }
 }
