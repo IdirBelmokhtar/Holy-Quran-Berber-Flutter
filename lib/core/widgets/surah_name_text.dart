@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-/// Calligraphic surah name drawn with the `surah-name-v4` font bundled in
+/// Calligraphic surah name (with the word "سورة" by default) drawn with the `surah-name-v4` font bundled in
 /// quran_library (MIT). The glyph is scaled to fit [height] and/or [width],
 /// like an image would be.
 class SurahNameText extends StatelessWidget {
@@ -10,6 +10,7 @@ class SurahNameText extends StatelessWidget {
     required this.color,
     this.height,
     this.width,
+    this.withSurahWord = true,
   });
 
   /// Surah number, 1..114.
@@ -17,6 +18,9 @@ class SurahNameText extends StatelessWidget {
   final Color color;
   final double? height;
   final double? width;
+
+  /// Show the word "سورة" before the name (e.g. سورة البقرة).
+  final bool withSurahWord;
 
   @override
   Widget build(BuildContext context) {
@@ -27,7 +31,8 @@ class SurahNameText extends StatelessWidget {
       child: FittedBox(
         fit: BoxFit.contain,
         child: Text(
-          'surah${safeNumber.toString().padLeft(3, '0')}',
+          'surah${safeNumber.toString().padLeft(3, '0')}'
+          '${withSurahWord ? 'surah-icon' : ''}',
           textDirection: TextDirection.rtl,
           style: TextStyle(
             color: color,
