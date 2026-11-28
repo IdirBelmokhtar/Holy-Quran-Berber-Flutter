@@ -732,5 +732,11 @@
     "description": "shareAyah",
     "type": "text",
     "placeholders": {}
+  },
+  "noSavedAyahs": "Aucun verset enregistré. Appuyez longuement sur un verset, puis sur le signet.",
+  "@noSavedAyahs": {
+    "description": "noSavedAyahs",
+    "type": "text",
+    "placeholders": {}
   }
 }

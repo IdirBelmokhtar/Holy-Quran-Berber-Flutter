@@ -12,6 +12,7 @@ import '../more/riwaya_picker.dart';
 import '../quran_page/quran.dart';
 import '../surah_audio/surah_audio.dart';
 import '../warsh/warsh_reader.dart';
+import '../warsh/warsh_saved_screen.dart';
 
 /// The app's main destinations, in menu order.
 ///
@@ -120,7 +121,12 @@ class MainShell extends StatelessWidget {
       case ShellTab.listen:
         return const AudioScreen();
       case ShellTab.saved:
-        return const KhatmahBookmarksScreen(asTab: true);
+        // Bookmarks follow the riwaya (numbering differs).
+        return Obx(
+          () => RiwayaController.instance.isWarsh
+              ? const WarshSavedScreen()
+              : const KhatmahBookmarksScreen(asTab: true),
+        );
       case ShellTab.settings:
         return const MoreScreen();
     }

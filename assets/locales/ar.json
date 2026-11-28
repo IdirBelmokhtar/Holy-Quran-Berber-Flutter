@@ -729,5 +729,11 @@
     "description": "shareAyah",
     "type": "text",
     "placeholders": {}
+  },
+  "noSavedAyahs": "لم تحفظ أي آية بعد. اضغط مطولًا على آية ثم على علامة الحفظ.",
+  "@noSavedAyahs": {
+    "description": "noSavedAyahs",
+    "type": "text",
+    "placeholders": {}
   }
 }

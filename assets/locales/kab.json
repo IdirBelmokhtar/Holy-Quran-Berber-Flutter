@@ -732,5 +732,11 @@
     "description": "shareAyah",
     "type": "text",
     "placeholders": {}
+  },
+  "noSavedAyahs": "Ulac tiyatin yettwaskelsen. Ṭṭef taya, sakin sit ɣef tcreḍt.",
+  "@noSavedAyahs": {
+    "description": "noSavedAyahs",
+    "type": "text",
+    "placeholders": {}
   }
 }

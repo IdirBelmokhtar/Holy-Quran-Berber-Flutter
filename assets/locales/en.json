@@ -732,5 +732,11 @@
     "description": "shareAyah",
     "type": "text",
     "placeholders": {}
+  },
+  "noSavedAyahs": "No saved verses yet. Long-press a verse, then tap the bookmark.",
+  "@noSavedAyahs": {
+    "description": "noSavedAyahs",
+    "type": "text",
+    "placeholders": {}
   }
 }

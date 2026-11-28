@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:get/get.dart';
 import 'package:share_plus/share_plus.dart';
 
@@ -7,10 +6,11 @@ import '../../../core/utils/constants/svg_constants.dart';
 import '../../../core/widgets/custom_button.dart';
 import 'warsh_audio.dart';
 import 'warsh_ayah_sheet.dart';
+import 'warsh_bookmarks.dart';
 import 'warsh_data.dart';
 
 /// Floating menu shown above a Warsh ayah on long-press - same look as the
-/// Hafs ayah menu: Kabyle translation, tafsir, listen, copy, share.
+/// Hafs ayah menu: Kabyle translation, tafsir, listen, bookmark, share.
 class WarshAyahMenu extends StatelessWidget {
   const WarshAyahMenu({super.key, required this.ayah, required this.cancel});
 
@@ -110,21 +110,30 @@ class WarshAyahMenu extends StatelessWidget {
               ),
             ),
             divider(),
-            CustomButton(
-              width: 30,
-              isCustomSvgColor: true,
-              svgPath: SvgPath.svgCopyIcon,
-              svgColor: ink,
-              onPressed: () {
-                Clipboard.setData(ClipboardData(text: ayah.text));
-                cancel();
-                Get.snackbar(
-                  'ⵣ',
-                  'copyAyah'.tr,
-                  snackPosition: SnackPosition.BOTTOM,
-                  duration: const Duration(seconds: 2),
-                );
-              },
+            // Bookmark (Warsh bookmarks, separate from Hafs)
+            Obx(
+              () => CustomButton(
+                width: 30,
+                isCustomSvgColor: true,
+                svgPath: WarshBookmarks.instance.isSaved(ayah.surah, ayah.ayah)
+                    ? SvgPath.svgBookmarkIcon2
+                    : SvgPath.svgBookmarkIcon,
+                svgColor: ink,
+                onPressed: () {
+                  final saved = WarshBookmarks.instance.toggle(
+                    surah: ayah.surah,
+                    ayah: ayah.ayah,
+                    page: ayah.page,
+                  );
+                  cancel();
+                  Get.snackbar(
+                    'ⵣ',
+                    saved ? 'addBookmark'.tr : 'deletedBookmark'.tr,
+                    snackPosition: SnackPosition.BOTTOM,
+                    duration: const Duration(seconds: 2),
+                  );
+                },
+              ),
             ),
             divider(),
             CustomButton(
