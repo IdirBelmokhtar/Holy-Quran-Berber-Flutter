@@ -858,5 +858,11 @@
     "description": "sourceMushaf",
     "type": "text",
     "placeholders": {}
+  },
+  "translatorCredit": "Translation: Professor Si Hadj Mohand Tayeb (may Allah have mercy on him)",
+  "@translatorCredit": {
+    "description": "translatorCredit",
+    "type": "text",
+    "placeholders": {}
   }
 }

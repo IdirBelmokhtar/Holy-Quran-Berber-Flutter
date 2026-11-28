@@ -6,6 +6,7 @@ import 'package:scrollable_positioned_list/scrollable_positioned_list.dart';
 
 import '../../../core/widgets/kabyle_translation_images.dart';
 import '../../../core/widgets/surah_name_text.dart';
+import '../../../core/widgets/translator_credit.dart';
 import '../../controllers/riwaya_controller.dart';
 import '../learn/learn_bar.dart';
 import '../learn/learn_player.dart';
@@ -207,23 +208,28 @@ class _TranslationScreenState extends State<TranslationScreen> {
                           return ScrollablePositionedList.separated(
                             itemScrollController: _items,
                             padding: const EdgeInsets.fromLTRB(12, 4, 12, 24),
-                            itemCount: verses.length,
+                            itemCount: verses.length + 1,
                             separatorBuilder: (_, __) =>
                                 const SizedBox(height: 10),
-                            itemBuilder: (_, i) => _VerseCard(
-                              riwaya: riwaya,
-                              surah: _surah,
-                              verse: verses[i],
-                              parts: parts['$_surah:${verses[i].ayah}'] ?? 0,
-                              ink: ink,
-                              isPlaying: () =>
-                                  _isPlaying(riwaya, verses[i].ayah),
-                              onVoice: () =>
-                                  _toggleVoice(riwaya, verses[i].ayah),
-                              onDetails: () => _openDetails(riwaya, verses[i]),
-                              onPlayFrom: () =>
-                                  _startLearn(riwaya, verses[i].ayah),
-                            ),
+                            itemBuilder: (_, index) {
+                              if (index == 0) return const TranslatorCredit();
+                              final i = index - 1;
+                              return _VerseCard(
+                                riwaya: riwaya,
+                                surah: _surah,
+                                verse: verses[i],
+                                parts: parts['$_surah:${verses[i].ayah}'] ?? 0,
+                                ink: ink,
+                                isPlaying: () =>
+                                    _isPlaying(riwaya, verses[i].ayah),
+                                onVoice: () =>
+                                    _toggleVoice(riwaya, verses[i].ayah),
+                                onDetails: () =>
+                                    _openDetails(riwaya, verses[i]),
+                                onPlayFrom: () =>
+                                    _startLearn(riwaya, verses[i].ayah),
+                              );
+                            },
                           );
                         },
                       ),

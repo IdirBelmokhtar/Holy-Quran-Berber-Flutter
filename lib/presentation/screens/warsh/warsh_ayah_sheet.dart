@@ -4,6 +4,7 @@ import 'package:get/get.dart';
 
 import '../../../core/widgets/kabyle_translation_images.dart';
 import '../../../core/widgets/surah_name_text.dart';
+import '../../../core/widgets/translator_credit.dart';
 import '../../controllers/riwaya_controller.dart';
 import 'warsh_audio.dart';
 import 'warsh_controller.dart';
@@ -250,11 +251,18 @@ class _WarshAyahSheetState extends State<WarshAyahSheet> {
     }
     return SingleChildScrollView(
       padding: const EdgeInsets.all(16),
-      child: KabyleTranslationImages(
-        riwaya: Riwaya.warsh,
-        surah: widget.surah,
-        ayah: _ayah,
-        parts: parts,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          KabyleTranslationImages(
+            riwaya: Riwaya.warsh,
+            surah: widget.surah,
+            ayah: _ayah,
+            parts: parts,
+          ),
+          const SizedBox(height: 16),
+          const TranslatorCredit(),
+        ],
       ),
     );
   }

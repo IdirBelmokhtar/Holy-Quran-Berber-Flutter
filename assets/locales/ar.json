@@ -855,5 +855,11 @@
     "description": "sourceMushaf",
     "type": "text",
     "placeholders": {}
+  },
+  "translatorCredit": "ترجمة: الأستاذ سي حاج محند الطيب رحمه الله",
+  "@translatorCredit": {
+    "description": "translatorCredit",
+    "type": "text",
+    "placeholders": {}
   }
 }

@@ -858,5 +858,11 @@
     "description": "sourceMushaf",
     "type": "text",
     "placeholders": {}
+  },
+  "translatorCredit": "Tasuqilt: Ccix Si Ḥadj Muḥend Ṭayeb (ad t-yaɛfu Rebbi)",
+  "@translatorCredit": {
+    "description": "translatorCredit",
+    "type": "text",
+    "placeholders": {}
   }
 }
