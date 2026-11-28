@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:get/get.dart';
@@ -56,6 +57,23 @@ class VerseShare {
     if (withKabyle) {
       final index = await KabyleImageIndex.of(v.riwaya);
       parts = index['${v.surah}:${v.ayah}'] ?? 0;
+      // The images are streamed: have them downloaded before the capture.
+      final context = Get.context;
+      if (context != null) {
+        try {
+          await Future.wait([
+            for (int i = 0; i < parts; i++)
+              precacheImage(
+                CachedNetworkImageProvider(
+                  KabyleTranslationImages.urlOf(v.riwaya, v.surah, v.ayah, i),
+                ),
+                context,
+              ),
+          ]).timeout(const Duration(seconds: 15));
+        } catch (_) {
+          // Offline or slow: share what is available.
+        }
+      }
     }
     final theme = ThemeController.themeDataOf(
       ThemeController.instance.selectedTheme == AppTheme.dark

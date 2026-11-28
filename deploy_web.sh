@@ -1,84 +1,110 @@
 #!/bin/bash
-# ──────────────────────────────────────────────────────
-#  ./deploy_web.sh — Build & deploy Flutter web to Firebase
+# ──────────────────────────────────────────────────────────────────────
+#  ./deploy_web.sh — Build the web app and deploy it, with the Kabyle data
+#  and the Warsh recitations, to Firebase Hosting.
 #
-#  1. Restores assets from backup if needed
-#  2. Builds with optimizations (tree-shake, PWA caching)
-#  3. Copies large assets into build output
-#  4. Deploys to Firebase Hosting
-# ──────────────────────────────────────────────────────
+#  The large data is NEVER bundled in the iOS / Android / web apps: it is
+#  hosted here and streamed by every app from
+#    https://holy-quran-tamazight.web.app/assets/assets/data/<folder>/...
+#  (ApiConstants.berberTranslateUrlAssets + 'assets/data/...').
+#
+#  1. flutter build web
+#  2. link each data folder into build/web/assets/assets/data
+#     (symbolic links: the Firebase CLI follows them, nothing is copied)
+#  3. firebase deploy --only hosting  (only new/changed files are uploaded)
+#
+#  Options:
+#    --no-build   reuse the existing build/web (only refresh the data links)
+#    --dry-run    build and link, show what would be deployed, don't deploy
+#  Environment:
+#    DATA_DIR     where the data folders are (default: assets/data)
+# ──────────────────────────────────────────────────────────────────────
 
 set -e
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 cd "$SCRIPT_DIR"
 
-AUDIO_SRC="assets/data/translate_kabyle_voix_hafs"
-IMAGE_SRC="assets/data/translate_kabyle_image_hafs"
-BACKUP_DIR="../data-kabyle"
+DATA_DIR="${DATA_DIR:-assets/data}"
 BUILD_ASSETS="build/web/assets/assets/data"
 
-# ── Step 1: Restore audio if it was moved out ──
-if [ ! -d "$AUDIO_SRC" ] && [ -d "$BACKUP_DIR/translate_kabyle_voix_hafs" ]; then
-  echo "📦 Restoring audio assets from backup..."
-  mkdir -p "assets/data"
-  mv "$BACKUP_DIR/translate_kabyle_voix_hafs" "$AUDIO_SRC"
-  echo "✅ Audio restored to $AUDIO_SRC"
-elif [ -d "$AUDIO_SRC" ]; then
-  echo "ℹ️  Audio folder already in assets/. OK."
-else
-  echo "⚠️  WARNING: Audio folder not found anywhere! Web audio will not work."
+# Folder name on the hosting = folder name in DATA_DIR.
+DATA_FOLDERS=(
+  translate_kabyle_image_hafs     # Kabyle translation images (Hafs)
+  translate_kabyle_image_warsh    # Kabyle translation images (Warsh)
+  translate_kabyle_voix_hafs      # Kabyle voice (Hafs)
+  translate_kabyle_voix_warsh     # Kabyle voice (Warsh)
+  warsh_yassine_el_jazaery        # Warsh recitation, Yassine El-Jazaery
+  warsh_ibrahim_al_dossari        # Warsh recitation, Ibrahim Al-Dossari
+)
+
+BUILD=1
+DEPLOY=1
+for arg in "$@"; do
+  case "$arg" in
+    --no-build) BUILD=0 ;;
+    --dry-run) DEPLOY=0 ;;
+    *) echo "Unknown option: $arg"; exit 1 ;;
+  esac
+done
+
+# ── Check the data before anything else ──
+echo "🔎 Checking data in $DATA_DIR ..."
+missing=0
+for folder in "${DATA_FOLDERS[@]}"; do
+  if [ -d "$DATA_DIR/$folder" ]; then
+    count=$(find "$DATA_DIR/$folder" -type f ! -name '._*' ! -name '.DS_Store' | wc -l | tr -d ' ')
+    echo "  ✅ $folder ($count files)"
+  else
+    echo "  ❌ $folder not found"
+    missing=1
+  fi
+done
+if [ "$missing" = 1 ]; then
+  echo ""
+  echo "⚠️  Some data folders are missing. Deploying now would REMOVE them from"
+  echo "   the hosting (Firebase replaces the whole site) and the apps would"
+  echo "   lose them. Put them in $DATA_DIR (or set DATA_DIR) and run again."
+  exit 1
 fi
 
-# ── Restore images if they were moved out ──
-if [ ! -d "$IMAGE_SRC" ] && [ -d "$BACKUP_DIR/translate_kabyle_image_hafs" ]; then
-  echo "📦 Restoring image assets from backup..."
-  mkdir -p "assets/data"
-  mv "$BACKUP_DIR/translate_kabyle_image_hafs" "$IMAGE_SRC"
-  echo "✅ Images restored to $IMAGE_SRC"
-elif [ -d "$IMAGE_SRC" ]; then
-  echo "ℹ️  Image folder already in assets/. OK."
-else
-  echo "⚠️  WARNING: Image folder not found anywhere! Web images will not work."
+# ── Step 1: build ──
+if [ "$BUILD" = 1 ]; then
+  echo ""
+  echo "🔨 Building Flutter Web (release)..."
+  flutter build web --release --tree-shake-icons --pwa-strategy=offline-first
+fi
+if [ ! -f build/web/index.html ]; then
+  echo "❌ build/web is missing: run without --no-build."
+  exit 1
 fi
 
-# ── Uncomment voix + image paths in pubspec.yaml ──
-echo "📝 Uncommenting translation asset paths in pubspec.yaml..."
-sed -i '' 's|^    # - assets/data/translate_kabyle_voix_hafs/|    - assets/data/translate_kabyle_voix_hafs/|' pubspec.yaml
-sed -i '' 's|^    # - assets/data/translate_kabyle_image_hafs/|    - assets/data/translate_kabyle_image_hafs/|' pubspec.yaml
-echo "✅ pubspec.yaml updated (translation paths active)"
-
-# ── Step 2: Build with optimizations ──
+# ── Step 2: link the data into the build output ──
 echo ""
-echo "🔨 Building Flutter Web (optimized)..."
-flutter build web --release --tree-shake-icons --pwa-strategy=offline-first
+echo "🔗 Linking data folders into $BUILD_ASSETS ..."
+mkdir -p "$BUILD_ASSETS"
+ABS_DATA="$(cd "$DATA_DIR" && pwd)"
+for folder in "${DATA_FOLDERS[@]}"; do
+  rm -rf "${BUILD_ASSETS:?}/$folder"
+  ln -s "$ABS_DATA/$folder" "$BUILD_ASSETS/$folder"
+  echo "  🔗 $folder"
+done
 
-# ── Step 3: Copy large assets into the build output ──
-echo ""
-echo "📂 Copying translation assets to web build..."
-
-# Copy images
-if [ -d "$IMAGE_SRC" ]; then
-  mkdir -p "$BUILD_ASSETS/translate_kabyle_image_hafs"
-  cp -R "$IMAGE_SRC"/* "$BUILD_ASSETS/translate_kabyle_image_hafs/"
-  echo "  ✅ Images copied"
-else
-  echo "  ⚠️  Image folder not found, skipping."
+# macOS metadata files must not be uploaded.
+if find -L "$BUILD_ASSETS" -name '._*' -print -quit | grep -q .; then
+  echo "  ℹ️  '._*' files found in the data: they are skipped by firebase.json (\"**/.*\")."
 fi
 
-# Copy audio
-if [ -d "$AUDIO_SRC" ]; then
-  mkdir -p "$BUILD_ASSETS/translate_kabyle_voix_hafs"
-  cp -R "$AUDIO_SRC"/* "$BUILD_ASSETS/translate_kabyle_voix_hafs/"
-  echo "  ✅ Audio copied"
-else
-  echo "  ⚠️  Audio folder not found, skipping."
-fi
-
-# ── Step 4: Deploy to Firebase ──
+# ── Step 3: deploy ──
 echo ""
-echo "🚀 Deploying to Firebase Hosting..."
+if [ "$DEPLOY" = 0 ]; then
+  echo "🧪 Dry run: not deploying. Size of what would be served:"
+  du -shL build/web
+  exit 0
+fi
+echo "🚀 Deploying to Firebase Hosting (only new or changed files are uploaded)..."
 firebase deploy --only hosting
 
 echo ""
 echo "✅ Deployment complete!"
+echo "   Check: https://holy-quran-tamazight.web.app/assets/assets/data/warsh_yassine_el_jazaery/001/001.mp3"

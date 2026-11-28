@@ -66,14 +66,15 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 | # | Task | Details | Status |
 |---|---|---|---|
 | 4a | Riwaya choice | First-launch sheet + Settings section; Read, Saved and Translation follow the riwaya | ✅ |
-| 4a | Warsh data | From the Android app, unchanged: `warshData_v3.db` → `assets/warsh/quran_warsh.json` (6214 ayahs, 604 pages), Tafsir al-Muyassar (Warsh numbering), fonts `uthmanic_qaloun_v21` / `uthmanic_warsh_v21`; Kabyle Warsh images bundled like Hafs | ✅ |
+| 4a | Warsh data | From the Android app, unchanged: `warshData_v3.db` → `assets/warsh/quran_warsh.json` (6214 ayahs, 604 pages), Tafsir al-Muyassar (Warsh numbering), fonts `uthmanic_qaloun_v21` / `uthmanic_warsh_v21`; Kabyle Warsh images hosted like Hafs (streamed) | ✅ |
 | 4a | Warsh reader | Pages fill the screen like a printed Mushaf (opening pages centred like Hafs); surah banner + Basmala; index (surahs/juz), search, font/size/reciter settings | ✅ |
 | 4a | Ayah menu | Long-press → floating menu above the ayah (ⵣ Kabyle, tafsir, listen, bookmark, share), same as Hafs | ✅ |
 | 4a | Ayah sheet | Kabyle images + Kabyle voice, Tafsir al-Muyassar, recitation, copy, previous/next | ✅ |
 | 4b | Saved per riwaya | Warsh ayah bookmarks (separate from Hafs); Saved shows the right list | ✅ |
 | 4c | Translation screen | Verse by verse: Arabic + Kabyle images + voice, surah picker, both riwayas | ✅ |
 | 4c | Image manifests | `tool/build_kabyle_manifest.py`: exact image count per ayah for both sets (no more 80 probes per ayah) | ✅ |
-| — | Warsh audio | Expected on Firebase: `translate_kabyle_voix_warsh/`, `warsh_yassine_el_jazaery/`, `warsh_ibrahim_al_dossari/` (`SSS/AAA.mp3`) | ⏳ waiting for your upload |
+| — | Warsh audio | `translate_kabyle_voix_warsh/` (complete, from your disk), `warsh_yassine_el_jazaery/`, `warsh_ibrahim_al_dossari/` (6214 ayahs each) in `assets/data/` | ✅ ready — online after `./deploy_web.sh` |
+| 8b | Streaming data | No Kabyle/recitation data bundled in any app: hosted on Firebase by `./deploy_web.sh` (links the 6 folders into the web build), streamed and cached by the apps; pubspec data lines removed; `run_android.sh`/`run_web.sh` no longer move folders | ✅ (deploy needed) |
 
 ## Step 5 & 6 (detail)
 
@@ -89,7 +90,7 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 
 | Item | Reason |
 |---|---|
-| Kabyle images & voice (`translate_kabyle_image_hafs`, `translate_kabyle_voix_hafs`) | Your data; still bundled because the web deploy publishes it to Firebase |
+| Kabyle images & voice (`translate_kabyle_image_*`, `translate_kabyle_voix_*`) | Your data, unchanged; kept in `assets/data/` (git-ignored) and published to Firebase by `deploy_web.sh` |
 | `berber_translate_sheet.dart` and hosting URLs | Your Berber code |
 | Kabyle translation as images | No text version exists (special characters) |
 | Khatmah, surah audio, quran page | Re-designed in later steps |
@@ -118,6 +119,6 @@ Branch base: `chore/quran-library-4.3.0` · one branch / commit per step · each
 
 | # | Question |
 |---|---|
-| 1 | Warsh Kabyle voice is missing 214 ayahs (surahs 3, 6, 29, 42, 43, 63, 64, 105) — do you have them? |
-| 2 | Warsh audio (Kabyle voice, El Jazaery, Al-Dossari) is on Google Drive — move it to Firebase next to the Hafs data? |
+| 1 | ~~Warsh Kabyle voice missing ayahs~~ — resolved: the copy on your disk is complete (all 6214 ayahs + Basmala) |
+| 2 | ~~Warsh audio to Firebase~~ — done: copied from your disk, deployed by `deploy_web.sh` |
 | 3 | Tafsir in Warsh mode: build a Warsh→Hafs ayah mapping, or show your Android Tafsir al-Muyassar? |

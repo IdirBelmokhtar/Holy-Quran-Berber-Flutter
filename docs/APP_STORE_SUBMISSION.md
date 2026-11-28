@@ -136,7 +136,9 @@ Required sizes: **iPhone 6.9"** (e.g. iPhone 16/17 Pro Max) and **iPad 13"**.
 - [ ] Lock-screen controls while Listen & learn plays (title "سورة … · آية N").
 - [ ] Warsh audio uploaded to Firebase (otherwise Warsh "Listen" shows "not available yet" — acceptable, but better uploaded).
 - [ ] Kabyle interface text reviewed (`docs/KABYLE_TRANSLATION_REVIEW.md`).
-- [ ] App size: the Kabyle images/voice are bundled (~1.6 GB). Consider removing the voice files from the iOS bundle (phones already stream them) — decide before upload.
+- [x] App size: nothing large is bundled any more. Kabyle images and voice (Hafs + Warsh) and the Warsh recitations are hosted on Firebase (`./deploy_web.sh`) and streamed/cached by the app.
+- [ ] Run `./deploy_web.sh` **before** submitting (Warsh images, Warsh Kabyle voice and Warsh recitations are not online yet), then check Warsh Translation/Listen in the app.
+- [ ] Firebase plan: ~4 GB hosted; Spark allows 10 GB storage and ~10 GB/month transfer (site disabled when exceeded). Blaze recommended for an audio app (with a budget alert); keep 1–2 Hosting release versions.
 - [x] Privacy audited (section 8): App Privacy → **"Data Not Collected"**, no tracking. Re-check only if an SDK is added (analytics, Firebase Messaging, ads).
 - [ ] Xcode: add `ios/Runner/PrivacyInfo.xcprivacy` to the Runner target (section 8.4) — it is **not** in the build yet.
 - [ ] After archiving: Organizer → right-click the archive → *Generate Privacy Report*; after upload, check the email for ITMS-91053 / ITMS-90683 warnings.
@@ -221,6 +223,6 @@ All rows below were applied (background fetch removed from Dart, `Info.plist`, `
 | Remove background fetch: delete the `BGServices().registerTask()` call in `lib/main.dart`, **then** remove `fetch`, `processing` and `BGTaskSchedulerPermittedIdentifiers` from `Info.plist`, and `background_fetch` from pubspec. Bring it back when the posts feed exists (or use push). | Background modes used for a feature that does nothing (2.5.4); it also downloads a PNG every 20 minutes. Do the Dart and plist parts together: removing only the plist keys crashes at launch. | `background_services.dart`, `ApiConstants.notificationsUrl` |
 | Remove `flutter_local_notifications` | 0 imports in `lib/`, but its iOS plugin is linked and registered (a second notification-center plugin next to awesome_notifications). | `grep "package:flutter_local_notifications/" lib` → 0 |
 | Move `flutter_launcher_icons`, `package_rename` to `dev_dependencies` | Build tools, not runtime code. | 0 imports |
-| Remove `glob`, `responsive_builder`, `shimmer`, `cupertino_icons` | Unused, pure Dart (no privacy impact; smaller dependency set). | 0 imports / no `CupertinoIcons` usage |
+| Remove `glob`, `responsive_builder`, `shimmer` (`cupertino_icons` kept: the web build reports CupertinoIcons in use by a dependency) | Unused, pure Dart (no privacy impact; smaller dependency set). | 0 imports / no `CupertinoIcons` usage |
 | Keep `connectivity_plus`, `audio_service`, `awesome_notifications_core` | 0 direct imports, but quran_library depends on the first two (removing them changes nothing on iOS), and the third is required by awesome_notifications 0.10. | quran_library `pubspec.yaml` |
 | "Contact us": show a fallback (copy the e-mail address) when `canLaunchUrl` returns false | A reviewer device without the Mail app gets a button that does nothing (2.1). | `contact_us_extension.dart` |

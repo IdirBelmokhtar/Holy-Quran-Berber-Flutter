@@ -60,6 +60,7 @@ app.*.map.json
 /assets/QuranData.sqlite
 *.db
 /assets/pages/
-/assets/data/translate_kabyle_image_hafs
-/assets/data/translate_kabyle_voix_hafs
-/assets/data/translate_kabyle_image_warsh
+
+# Kabyle images/voice and Warsh recitations: hosted on Firebase (deploy_web.sh),
+# streamed by the apps, never bundled.
+/assets/data/

@@ -372,6 +372,8 @@ How: Play Console → App bundle explorer shows "16 KB supported", or
 
 ## 6. App size
 
+> **Update (after this audit):** the developer chose full streaming. All `assets/data/` lines were removed from pubspec: no Kabyle image/voice or recitation is bundled on Android, iOS or web. They are hosted on Firebase by `./deploy_web.sh` and streamed/cached by the app. The analysis below describes the situation before that change; the size problem is solved (the AAB is now well under the limits).
+
 ### 6.1 What is bundled today (pubspec, measured)
 
 | Content | Files | Raw | Zip-compressed (measured / estimated) | Read by the app from the bundle? |

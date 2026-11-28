@@ -3,7 +3,6 @@ import 'dart:convert';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:get/get.dart';
 
 import '../../presentation/controllers/riwaya_controller.dart';
 import '../../presentation/controllers/theme_controller.dart';
@@ -61,9 +60,12 @@ class KabyleTranslationImages extends StatelessWidget {
 
   static String _pad(int n) => n.toString().padLeft(3, '0');
 
-  /// Bundled asset path of an image part.
-  String _path(int part) =>
-      'assets/data/translate_kabyle_image_${riwaya.name}/translate_${_pad(surah)}/${_pad(ayah)}_$part.jpg';
+  /// Hosted URL of an image part (Firebase Hosting, deployed by
+  /// deploy_web.sh; not bundled with the app).
+  static String urlOf(Riwaya riwaya, int surah, int ayah, int part) =>
+      '${ApiConstants.berberTranslateUrlAssets}assets/data/'
+      'translate_kabyle_image_${riwaya.name}/translate_${_pad(surah)}/'
+      '${_pad(ayah)}_$part.jpg';
 
   @override
   Widget build(BuildContext context) {
@@ -74,35 +76,33 @@ class KabyleTranslationImages extends StatelessWidget {
         crossAxisAlignment: WrapCrossAlignment.center,
         spacing: 4 * height / 18,
         runSpacing: 2 * height / 18,
-        children: [for (int i = 0; i < parts; i++) _image(context, _path(i))],
+        children: [
+          for (int i = 0; i < parts; i++)
+            _image(context, urlOf(riwaya, surah, ayah, i)),
+        ],
       ),
     );
   }
 
-  /// The images are bundled with the app: load them locally (works offline),
-  /// hosted copy as fallback. They are black text on white: multiply them
-  /// with the background so the white disappears (on Night, the same on
-  /// inverted colours, which gives white text on the dark background).
-  Widget _image(BuildContext context, String path) {
+  /// The images are streamed from the hosting and cached on the device
+  /// (on the web, the browser caches them). They are black text on white:
+  /// multiply them with the background so the white disappears (on Night,
+  /// the same on inverted colours, which gives white text on the dark
+  /// background).
+  Widget _image(BuildContext context, String url) {
     final bg = background ?? Theme.of(context).colorScheme.primaryContainer;
     final dark = this.dark ?? ThemeController.instance.isDarkMode;
     final tint = dark
         ? Color.from(alpha: 1, red: 1 - bg.r, green: 1 - bg.g, blue: 1 - bg.b)
         : bg;
-    Widget image = Image.asset(
-      path,
+    Widget image = CachedNetworkImage(
+      imageUrl: url,
       height: height,
       color: tint,
       colorBlendMode: BlendMode.multiply,
-      errorBuilder: (_, __, ___) => GetPlatform.isWeb
-          ? const SizedBox.shrink()
-          : CachedNetworkImage(
-              imageUrl: ApiConstants.berberTranslateUrlAssets + path,
-              height: height,
-              color: tint,
-              colorBlendMode: BlendMode.multiply,
-              errorWidget: (_, __, ___) => const SizedBox.shrink(),
-            ),
+      // Keep the line height while loading so the layout does not jump.
+      placeholder: (_, __) => SizedBox(height: height, width: height * 2),
+      errorWidget: (_, __, ___) => const SizedBox.shrink(),
     );
     if (dark) image = ColorFiltered(colorFilter: _invert, child: image);
     return image;
