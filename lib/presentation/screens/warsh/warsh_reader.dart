@@ -251,59 +251,178 @@ class _WarshPageState extends State<WarshPage> {
           ? ctrl.selected.value = null
           : ctrl.toggleControls(),
       child: SafeArea(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.fromLTRB(18, 64, 18, 72),
-          child: Obx(() {
+        child: LayoutBuilder(
+          builder: (context, constraints) => Obx(() {
             final selected = ctrl.selected.value;
+            final groups = _groups(ayahs);
+            final textWidth = constraints.maxWidth - 2 * _hPadding;
+            final textHeight =
+                constraints.maxHeight - _topPadding - _bottomPadding;
+            final fit = _fitPage(
+              groups,
+              width: textWidth,
+              height: textHeight,
+              font: ctrl.font.value,
+              preferredSize: ctrl.fontSize.value,
+            );
             final textStyle = TextStyle(
               fontFamily: ctrl.font.value,
-              fontSize: ctrl.fontSize.value,
-              height: 2.0,
+              fontSize: fit.fontSize,
+              height: fit.lineHeight,
               color: scheme.inversePrimary,
             );
             final markerColor = scheme.primary == scheme.inversePrimary
                 ? scheme.surface
                 : scheme.primary;
-            return Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                for (final group in _groups(ayahs)) ...[
-                  if (group.first.ayah == 1) _SurahHeader(group.first.surah),
-                  Text.rich(
-                    TextSpan(
+            return Padding(
+              padding: const EdgeInsets.symmetric(horizontal: _hPadding),
+              child: Column(
+                children: [
+                  const SizedBox(height: _topPadding),
+                  Expanded(
+                    child: Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        for (final a in group)
-                          ..._ayahSpans(
-                            a,
-                            isSelected: selected?.id == a.id,
-                            markerColor: markerColor,
-                            highlight: scheme.surface.withValues(alpha: .3),
+                        for (final group in groups) ...[
+                          if (group.first.ayah == 1)
+                            _SurahHeader(group.first.surah),
+                          Text.rich(
+                            TextSpan(
+                              children: [
+                                for (final a in group)
+                                  ..._ayahSpans(
+                                    a,
+                                    isSelected: selected?.id == a.id,
+                                    markerColor: markerColor,
+                                    highlight: scheme.surface.withValues(
+                                      alpha: .3,
+                                    ),
+                                  ),
+                              ],
+                            ),
+                            textAlign: fit.centered
+                                ? TextAlign.center
+                                : TextAlign.justify,
+                            textDirection: TextDirection.rtl,
+                            style: textStyle,
                           ),
+                          const SizedBox(height: _groupGap),
+                        ],
                       ],
                     ),
-                    textAlign: TextAlign.justify,
-                    textDirection: TextDirection.rtl,
-                    style: textStyle,
                   ),
-                  const SizedBox(height: 6),
+                  SizedBox(
+                    height: _bottomPadding,
+                    child: Center(
+                      child: Text(
+                        '${widget.pageNumber}',
+                        style: TextStyle(
+                          fontFamily: 'kufi',
+                          fontSize: 13,
+                          color: scheme.inversePrimary.withValues(alpha: .6),
+                        ),
+                      ),
+                    ),
+                  ),
                 ],
-                const SizedBox(height: 8),
-                Text(
-                  '${widget.pageNumber}',
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    fontFamily: 'kufi',
-                    fontSize: 13,
-                    color: scheme.inversePrimary.withValues(alpha: .6),
-                  ),
-                ),
-              ],
+              ),
             );
           }),
         ),
       ),
     );
   }
+
+  // Page layout (like a printed Mushaf page).
+  static const double _hPadding = 16;
+  static const double _topPadding = 60;
+  static const double _bottomPadding = 40;
+  static const double _groupGap = 6;
+  static const double _minLineHeight = 1.85;
+  static const double _maxLineHeight = 2.9;
+
+  /// Height of a surah header (banner + Basmala), see [_SurahHeader].
+  static double _headerHeight(int surah) =>
+      _SurahHeader.bannerBlock + (surah == 9 ? 0 : _SurahHeader.basmalaBlock);
+
+  /// Picks the font size and line height so the page text fills the
+  /// available area edge to edge (justified, top to bottom). Short pages
+  /// (e.g. the first two) keep the preferred size and are centred.
+  _PageFit _fitPage(
+    List<List<WarshAyah>> groups, {
+    required double width,
+    required double height,
+    required String font,
+    required double preferredSize,
+  }) {
+    final key = '${widget.pageNumber}|$width|$height|$font|$preferredSize';
+    if (_fitKey == key && _fit != null) return _fit!;
+
+    double fixed = 0;
+    for (final g in groups) {
+      if (g.first.ayah == 1) fixed += _headerHeight(g.first.surah);
+      fixed += _groupGap;
+    }
+    // Small safety margin so rounding never makes the page overflow.
+    final textArea = height - fixed - 10;
+
+    double measure(double size, double lineHeight) {
+      double total = 0;
+      for (final g in groups) {
+        final painter = TextPainter(
+          text: TextSpan(
+            text: g.map((a) => '${a.text.trimRight()} ').join(),
+            style: TextStyle(
+              fontFamily: font,
+              fontSize: size,
+              height: lineHeight,
+            ),
+          ),
+          textAlign: TextAlign.justify,
+          textDirection: TextDirection.rtl,
+        )..layout(maxWidth: width);
+        total += painter.height;
+        painter.dispose();
+      }
+      return total;
+    }
+
+    final maxSize = preferredSize * 1.25;
+    double lo = 12, hi = maxSize;
+    if (measure(hi, _minLineHeight) <= textArea) {
+      lo = hi;
+    } else {
+      for (int i = 0; i < 12; i++) {
+        final mid = (lo + hi) / 2;
+        if (measure(mid, _minLineHeight) <= textArea) {
+          lo = mid;
+        } else {
+          hi = mid;
+        }
+      }
+    }
+
+    _PageFit result;
+    final used = measure(lo, _minLineHeight);
+    if (lo >= maxSize - .01 && used < textArea * .75) {
+      // Short page: preferred size, centred.
+      result = _PageFit(preferredSize, 2.1, centered: true);
+    } else {
+      // Spread the lines over the whole height.
+      final lineHeight = (_minLineHeight * textArea / used).clamp(
+        _minLineHeight,
+        _maxLineHeight,
+      );
+      result = _PageFit(lo, lineHeight * .995, centered: false);
+    }
+    _fitKey = key;
+    _fit = result;
+    return result;
+  }
+
+  String? _fitKey;
+  _PageFit? _fit;
 
   List<InlineSpan> _ayahSpans(
     WarshAyah a, {
@@ -331,8 +450,20 @@ class _WarshPageState extends State<WarshPage> {
   }
 }
 
+class _PageFit {
+  const _PageFit(this.fontSize, this.lineHeight, {required this.centered});
+
+  final double fontSize;
+  final double lineHeight;
+  final bool centered;
+}
+
 class _SurahHeader extends StatelessWidget {
   const _SurahHeader(this.surah);
+
+  /// Fixed heights, used to fit the page text around the header.
+  static const double bannerBlock = 42 + 8 + 4;
+  static const double basmalaBlock = 6 + 40;
 
   final int surah;
 
@@ -367,10 +498,16 @@ class _SurahHeader extends StatelessWidget {
               onTap: () => WarshAyahSheet.show(surah, 0),
               child: Padding(
                 padding: const EdgeInsets.only(top: 6),
-                child: BasmalaText(
-                  surahNumber: surah,
-                  color: scheme.inversePrimary,
-                  width: 200,
+                child: SizedBox(
+                  height: 40,
+                  child: FittedBox(
+                    fit: BoxFit.contain,
+                    child: BasmalaText(
+                      surahNumber: surah,
+                      color: scheme.inversePrimary,
+                      width: 200,
+                    ),
+                  ),
                 ),
               ),
             ),
