@@ -1,3 +1,4 @@
+import 'package:bot_toast/bot_toast.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -68,13 +69,6 @@ class WarshReader extends StatelessWidget {
               ),
             ),
             Obx(() {
-              final selected = ctrl.selected.value;
-              if (selected != null) {
-                return Align(
-                  alignment: Alignment.bottomCenter,
-                  child: WarshAyahActionBar(ayah: selected),
-                );
-              }
               return ctrl.showControls.value
                   ? const Align(
                       alignment: Alignment.bottomCenter,
@@ -208,7 +202,9 @@ class _WarshPageState extends State<WarshPage> {
   LongPressGestureRecognizer _recognizerFor(WarshAyah a) {
     return _recognizers.putIfAbsent(
       a.id,
-      () => LongPressGestureRecognizer()..onLongPressStart = (_) => _select(a),
+      () =>
+          LongPressGestureRecognizer()
+            ..onLongPressStart = (d) => _showMenu(a, d.globalPosition),
     );
   }
 
@@ -225,11 +221,22 @@ class _WarshPageState extends State<WarshPage> {
     return groups;
   }
 
-  /// Long-press on an ayah: highlight it; the reader then shows the ayah
-  /// action bar (translation, tafsir, listen, copy, share).
-  void _select(WarshAyah ayah) {
+  /// Long-press on an ayah: highlight it and show the ayah menu above it
+  /// (same behaviour and look as the Hafs reader).
+  void _showMenu(WarshAyah ayah, Offset position) {
+    final ctrl = WarshController.instance;
     HapticFeedback.selectionClick();
-    WarshController.instance.selected.value = ayah;
+    ctrl.selected.value = ayah;
+    BotToast.showAttachedWidget(
+      target: position,
+      verticalOffset: 30.0,
+      horizontalOffset: 0.0,
+      preferDirection: PreferDirection.topCenter,
+      animationDuration: const Duration(milliseconds: 150),
+      animationReverseDuration: const Duration(milliseconds: 150),
+      onClose: () => ctrl.selected.value = null,
+      attachedBuilder: (cancel) => WarshAyahMenu(ayah: ayah, cancel: cancel),
+    );
   }
 
   @override

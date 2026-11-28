@@ -45,18 +45,12 @@ class _WarshAyahSheetState extends State<WarshAyahSheet> {
   static const _imageFolder = 'assets/data/translate_kabyle_image_warsh';
   static const double _imgHeight = 32;
 
-  /// White background -> transparent; ink -> black (light) or white (dark).
-  static const ColorFilter _darkFilter = ColorFilter.matrix(<double>[
-    0, 0, 0, 0, 255, //
-    0, 0, 0, 0, 255, //
-    0, 0, 0, 0, 255, //
-    -1, 0, 0, 0, 255,
-  ]);
-  static const ColorFilter _lightFilter = ColorFilter.matrix(<double>[
-    0, 0, 0, 0, 0, //
-    0, 0, 0, 0, 0, //
-    0, 0, 0, 0, 0, //
-    -1, 0, 0, 0, 255,
+  /// Inverts colours but keeps alpha (transparent stays transparent).
+  static const ColorFilter _invert = ColorFilter.matrix(<double>[
+    -1, 0, 0, 0, 255, //
+    0, -1, 0, 0, 255, //
+    0, 0, -1, 0, 255, //
+    0, 0, 0, 1, 0,
   ]);
 
   final audio = WarshAudio.instance;
@@ -66,13 +60,9 @@ class _WarshAyahSheetState extends State<WarshAyahSheet> {
 
   String _pad(int n) => n.toString().padLeft(3, '0');
 
-  String _imagePath(int part) {
-    final path =
-        '$_imageFolder/translate_${_pad(widget.surah)}/${_pad(_ayah)}_$part.jpg';
-    return GetPlatform.isWeb
-        ? path
-        : ApiConstants.berberTranslateUrlAssets + path;
-  }
+  /// Bundled asset path of a translation image part.
+  String _imagePath(int part) =>
+      '$_imageFolder/translate_${_pad(widget.surah)}/${_pad(_ayah)}_$part.jpg';
 
   int get _lastAyah => _quran.surah(widget.surah).ayahCount;
 
@@ -287,15 +277,7 @@ class _WarshAyahSheetState extends State<WarshAyahSheet> {
           crossAxisAlignment: WrapCrossAlignment.center,
           spacing: 4 * _imgHeight / 18,
           runSpacing: 2 * _imgHeight / 18,
-          children: [
-            for (int i = 0; i < parts; i++)
-              ColorFiltered(
-                colorFilter: ThemeController.instance.isDarkMode
-                    ? _darkFilter
-                    : _lightFilter,
-                child: _image(_imagePath(i)),
-              ),
-          ],
+          children: [for (int i = 0; i < parts; i++) _image(_imagePath(i))],
         ),
       ),
     );
@@ -344,30 +326,35 @@ class _WarshAyahSheetState extends State<WarshAyahSheet> {
     );
   }
 
+  /// The images are bundled with the app: load them locally (works offline);
+  /// fall back to the hosted copy if an asset is missing.
+  ///
+  /// They are black text on white: multiply them with the sheet colour so
+  /// the white disappears (on Night, the same on inverted colours, which
+  /// gives white text on the dark sheet).
   Widget _image(String path) {
-    if (GetPlatform.isWeb) {
-      return Image.asset(
-        path,
-        height: _imgHeight,
-        errorBuilder: (_, __, ___) => const SizedBox.shrink(),
-      );
-    }
-    return CachedNetworkImage(
-      imageUrl: path,
+    final bg = Theme.of(context).colorScheme.primaryContainer;
+    final dark = ThemeController.instance.isDarkMode;
+    final tint = dark
+        ? Color.from(alpha: 1, red: 1 - bg.r, green: 1 - bg.g, blue: 1 - bg.b)
+        : bg;
+    Widget image = Image.asset(
+      path,
       height: _imgHeight,
-      fadeInDuration: const Duration(milliseconds: 150),
-      placeholder: (_, __) => const SizedBox(
-        width: 32,
-        height: _imgHeight,
-        child: Center(
-          child: SizedBox.square(
-            dimension: 14,
-            child: CircularProgressIndicator(strokeWidth: 2),
-          ),
-        ),
-      ),
-      errorWidget: (_, __, ___) => const SizedBox.shrink(),
+      color: tint,
+      colorBlendMode: BlendMode.multiply,
+      errorBuilder: (_, __, ___) => GetPlatform.isWeb
+          ? const SizedBox.shrink()
+          : CachedNetworkImage(
+              imageUrl: ApiConstants.berberTranslateUrlAssets + path,
+              height: _imgHeight,
+              color: tint,
+              colorBlendMode: BlendMode.multiply,
+              errorWidget: (_, __, ___) => const SizedBox.shrink(),
+            ),
     );
+    if (dark) image = ColorFiltered(colorFilter: _invert, child: image);
+    return image;
   }
 }
 
