@@ -24,6 +24,9 @@ dependencies:
   cupertino_icons: ^1.0.8
   desktop_window: ^0.4.2
   dio: ^5.9.1
+  # Used directly by the learn-mode player (same constraints as quran_library).
+  just_audio: ^0.10.5
+  audio_service: ^0.18.18
   drift: ^2.30.1
 
   either_dart: ^1.0.0

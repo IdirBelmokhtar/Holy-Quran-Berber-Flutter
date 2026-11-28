@@ -738,5 +738,71 @@
     "description": "noSavedAyahs",
     "type": "text",
     "placeholders": {}
+  },
+  "learnStart": "Sel u lmed",
+  "@learnStart": {
+    "description": "learnStart",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnArabicThenKabyle": "Taɛrabt syin Taqbaylit",
+  "@learnArabicThenKabyle": {
+    "description": "learnArabicThenKabyle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnArabicOnly": "Taɛrabt kan",
+  "@learnArabicOnly": {
+    "description": "learnArabicOnly",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnKabyleOnly": "Taqbaylit kan",
+  "@learnKabyleOnly": {
+    "description": "learnKabyleOnly",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnRepeat": "Ales yal taya",
+  "@learnRepeat": {
+    "description": "learnRepeat",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnSettings": "Tixtiṛiyin n usefled",
+  "@learnSettings": {
+    "description": "learnSettings",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnSettingsHint": "I Ḥafs, ameɣri d win i tferneḍ deg lmuṣḥaf.",
+  "@learnSettingsHint": {
+    "description": "learnSettingsHint",
+    "type": "text",
+    "placeholders": {}
+  },
+  "audioNotAvailable": "Ṣṣut ulac-it akka tura i tsurat-a",
+  "@audioNotAvailable": {
+    "description": "audioNotAvailable",
+    "type": "text",
+    "placeholders": {}
+  },
+  "arabicPart": "Taɣuri",
+  "@arabicPart": {
+    "description": "arabicPart",
+    "type": "text",
+    "placeholders": {}
+  },
+  "kabylePart": "Tasuqilt s teqbaylit",
+  "@kabylePart": {
+    "description": "kabylePart",
+    "type": "text",
+    "placeholders": {}
+  },
+  "playFromHere": "Sel seg da",
+  "@playFromHere": {
+    "description": "playFromHere",
+    "type": "text",
+    "placeholders": {}
   }
 }

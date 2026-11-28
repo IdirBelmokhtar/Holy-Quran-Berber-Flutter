@@ -3,6 +3,7 @@ import 'package:get_storage/get_storage.dart';
 import 'package:just_audio/just_audio.dart';
 
 import '../../../core/utils/constants/api_constants.dart';
+import '../learn/learn_player.dart';
 
 /// Warsh reciters (audio hosted next to the Kabyle data, Warsh numbering).
 enum WarshReciter { yassineElJazaery, ibrahimAlDossari }
@@ -81,6 +82,7 @@ class WarshAudio extends GetxController {
       return true;
     }
     await _player.stop();
+    await LearnPlayer.instance.stop(); // never two audios at once
     final folder = kind == WarshAudioKind.kabyle
         ? kabyleVoiceFolder
         : reciter.value.folder;
@@ -105,6 +107,7 @@ class WarshAudio extends GetxController {
       return true;
     }
     await _player.stop();
+    await LearnPlayer.instance.stop(); // never two audios at once
     try {
       await _player.setUrl(_url(folder, surah, ayah));
       playingKey.value = key;

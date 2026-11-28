@@ -735,5 +735,71 @@
     "description": "noSavedAyahs",
     "type": "text",
     "placeholders": {}
+  },
+  "learnStart": "استماع وتعلّم",
+  "@learnStart": {
+    "description": "learnStart",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnArabicThenKabyle": "العربية ثم القبائلية",
+  "@learnArabicThenKabyle": {
+    "description": "learnArabicThenKabyle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnArabicOnly": "العربية فقط",
+  "@learnArabicOnly": {
+    "description": "learnArabicOnly",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnKabyleOnly": "القبائلية فقط",
+  "@learnKabyleOnly": {
+    "description": "learnKabyleOnly",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnRepeat": "تكرار كل آية",
+  "@learnRepeat": {
+    "description": "learnRepeat",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnSettings": "خيارات الاستماع",
+  "@learnSettings": {
+    "description": "learnSettings",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnSettingsHint": "القارئ في رواية حفص هو نفسه المختار في المصحف.",
+  "@learnSettingsHint": {
+    "description": "learnSettingsHint",
+    "type": "text",
+    "placeholders": {}
+  },
+  "audioNotAvailable": "الصوت غير متوفر لهذه السورة بعد",
+  "@audioNotAvailable": {
+    "description": "audioNotAvailable",
+    "type": "text",
+    "placeholders": {}
+  },
+  "arabicPart": "التلاوة",
+  "@arabicPart": {
+    "description": "arabicPart",
+    "type": "text",
+    "placeholders": {}
+  },
+  "kabylePart": "الترجمة القبائلية",
+  "@kabylePart": {
+    "description": "kabylePart",
+    "type": "text",
+    "placeholders": {}
+  },
+  "playFromHere": "استمع من هنا",
+  "@playFromHere": {
+    "description": "playFromHere",
+    "type": "text",
+    "placeholders": {}
   }
 }

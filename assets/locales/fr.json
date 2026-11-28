@@ -738,5 +738,71 @@
     "description": "noSavedAyahs",
     "type": "text",
     "placeholders": {}
+  },
+  "learnStart": "Écouter et apprendre",
+  "@learnStart": {
+    "description": "learnStart",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnArabicThenKabyle": "Arabe puis kabyle",
+  "@learnArabicThenKabyle": {
+    "description": "learnArabicThenKabyle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnArabicOnly": "Arabe seulement",
+  "@learnArabicOnly": {
+    "description": "learnArabicOnly",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnKabyleOnly": "Kabyle seulement",
+  "@learnKabyleOnly": {
+    "description": "learnKabyleOnly",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnRepeat": "Répéter chaque verset",
+  "@learnRepeat": {
+    "description": "learnRepeat",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnSettings": "Options d'écoute",
+  "@learnSettings": {
+    "description": "learnSettings",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnSettingsHint": "Pour Hafs, le récitateur est celui choisi dans le lecteur du Coran.",
+  "@learnSettingsHint": {
+    "description": "learnSettingsHint",
+    "type": "text",
+    "placeholders": {}
+  },
+  "audioNotAvailable": "L'audio n'est pas encore disponible pour cette sourate",
+  "@audioNotAvailable": {
+    "description": "audioNotAvailable",
+    "type": "text",
+    "placeholders": {}
+  },
+  "arabicPart": "Récitation",
+  "@arabicPart": {
+    "description": "arabicPart",
+    "type": "text",
+    "placeholders": {}
+  },
+  "kabylePart": "Traduction kabyle",
+  "@kabylePart": {
+    "description": "kabylePart",
+    "type": "text",
+    "placeholders": {}
+  },
+  "playFromHere": "Écouter à partir d'ici",
+  "@playFromHere": {
+    "description": "playFromHere",
+    "type": "text",
+    "placeholders": {}
   }
 }

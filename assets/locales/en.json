@@ -738,5 +738,71 @@
     "description": "noSavedAyahs",
     "type": "text",
     "placeholders": {}
+  },
+  "learnStart": "Listen & learn",
+  "@learnStart": {
+    "description": "learnStart",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnArabicThenKabyle": "Arabic then Kabyle",
+  "@learnArabicThenKabyle": {
+    "description": "learnArabicThenKabyle",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnArabicOnly": "Arabic only",
+  "@learnArabicOnly": {
+    "description": "learnArabicOnly",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnKabyleOnly": "Kabyle only",
+  "@learnKabyleOnly": {
+    "description": "learnKabyleOnly",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnRepeat": "Repeat each verse",
+  "@learnRepeat": {
+    "description": "learnRepeat",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnSettings": "Listening options",
+  "@learnSettings": {
+    "description": "learnSettings",
+    "type": "text",
+    "placeholders": {}
+  },
+  "learnSettingsHint": "For Hafs, the reciter is the one chosen in the Quran reader.",
+  "@learnSettingsHint": {
+    "description": "learnSettingsHint",
+    "type": "text",
+    "placeholders": {}
+  },
+  "audioNotAvailable": "The audio is not available for this surah yet",
+  "@audioNotAvailable": {
+    "description": "audioNotAvailable",
+    "type": "text",
+    "placeholders": {}
+  },
+  "arabicPart": "Recitation",
+  "@arabicPart": {
+    "description": "arabicPart",
+    "type": "text",
+    "placeholders": {}
+  },
+  "kabylePart": "Kabyle translation",
+  "@kabylePart": {
+    "description": "kabylePart",
+    "type": "text",
+    "placeholders": {}
+  },
+  "playFromHere": "Play from here",
+  "@playFromHere": {
+    "description": "playFromHere",
+    "type": "text",
+    "placeholders": {}
   }
 }
