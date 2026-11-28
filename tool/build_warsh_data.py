@@ -8,7 +8,10 @@ Writes:
   assets/warsh/tafsir_muyassar.json    Tafsir al-Muyassar in Warsh numbering
                                        (from the Android app, 2nd argument)
 
-Usage: python3 tool/build_warsh_data.py <warshData_v3.db> <"Tafsir al-Muyassar" folder>
+  assets/warsh/hizb_warsh.json         60 hizbs, each with its 7 eighths (thumun)
+                                       (from the Android juz.json, 3rd argument)
+
+Usage: python3 tool/build_warsh_data.py <warshData_v3.db> <"Tafsir al-Muyassar" folder> <juz.json>
 """
 import json
 import os
@@ -62,8 +65,38 @@ def build_tafsir(folder):
     print(f'{len(out)} tafsir entries')
 
 
+def build_hizbs(db_path, juz_json):
+    con = sqlite3.connect(db_path)
+    page_of = {
+        (s, a): p for s, a, p in con.execute(
+            'SELECT sura_no, aya_no, CAST(page AS INTEGER) FROM holy_quran')
+    }
+    with open(juz_json, encoding='utf-8') as f:
+        juz_list = json.load(f)
+    hizbs = []
+    for j, juz in enumerate(juz_list, start=1):
+        for start in juz['list']:
+            # The Android file is 0-based (surah and ayah).
+            s, a = start['surah'] + 1, start['ayah'] + 1
+            eighths = []
+            for t in start['thoemoens']:
+                ts, ta = t['surah'] + 1, t['ayah'] + 1
+                eighths.append([ts, ta, page_of[(ts, ta)]])
+            hizbs.append({
+                'hizb': len(hizbs) + 1,
+                'juz': j,
+                'start': [s, a, page_of[(s, a)]],
+                'eighths': eighths,
+            })
+    with open(os.path.join(OUT, 'hizb_warsh.json'), 'w', encoding='utf-8') as f:
+        json.dump(hizbs, f, separators=(',', ':'))
+    print(f'{len(hizbs)} hizbs')
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     build_quran(sys.argv[1])
     if len(sys.argv) > 2:
         build_tafsir(sys.argv[2])
+    if len(sys.argv) > 3:
+        build_hizbs(sys.argv[1], sys.argv[3])

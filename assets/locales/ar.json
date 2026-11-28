@@ -801,5 +801,11 @@
     "description": "playFromHere",
     "type": "text",
     "placeholders": {}
+  },
+  "ahzab": "الأحزاب",
+  "@ahzab": {
+    "description": "ahzab",
+    "type": "text",
+    "placeholders": {}
   }
 }

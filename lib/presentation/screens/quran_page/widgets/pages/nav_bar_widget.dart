@@ -40,11 +40,11 @@ class NavBarWidget extends StatelessWidget {
               children: [
                 _buildPillButton(
                   context,
-                  () {
-                    if (GlobalKeyManager().drawerKey.currentState != null) {
-                      GlobalKeyManager().drawerKey.currentState!.toggle();
-                    }
-                  },
+                  // Surah / juz / hizb index (shared with the Warsh reader).
+                  () => QuranIndexSheet.show(
+                    Riwaya.hafs,
+                    QuranController.instance.changeSurahListOnTap,
+                  ),
                   customSvgWithColor(
                     SvgPath.svgListIcon,
                     height: 22.0,

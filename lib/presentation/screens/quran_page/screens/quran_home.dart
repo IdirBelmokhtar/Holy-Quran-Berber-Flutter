@@ -29,7 +29,7 @@ class QuranHome extends StatelessWidget {
             SlideDirection.leftToRight,
           ),
           sliderOpenSize: 300.0,
-          isDraggable: true,
+          isDraggable: false,
           appBar: const SizedBox.shrink(),
           slider: SurahJuzList(),
           child: Container(

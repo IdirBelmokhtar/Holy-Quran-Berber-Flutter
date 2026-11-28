@@ -10,6 +10,8 @@ import '../../../core/widgets/surah_name_text.dart';
 import '../../../core/widgets/tab_bar_widget.dart';
 import '../../../core/widgets/theme_change.dart';
 import '../quran_page/quran.dart';
+import '../../controllers/riwaya_controller.dart';
+import '../quran_index/quran_index_sheet.dart';
 import 'warsh_audio.dart';
 import 'warsh_ayah_menu.dart';
 import 'warsh_ayah_sheet.dart';
@@ -143,9 +145,9 @@ class _BottomBar extends StatelessWidget {
             button(
               Icons.format_list_bulleted_rounded,
               'quran_sorah'.tr,
-              () => Get.bottomSheet(
-                const _WarshIndexSheet(),
-                isScrollControlled: true,
+              () => QuranIndexSheet.show(
+                Riwaya.warsh,
+                WarshController.instance.jumpToPage,
               ),
             ),
             Expanded(
@@ -605,115 +607,6 @@ class _SheetFrame extends StatelessWidget {
               Expanded(child: child),
             ],
           ),
-        ),
-      ),
-    );
-  }
-}
-
-/// Surah and juz index of the Warsh Mushaf.
-class _WarshIndexSheet extends StatelessWidget {
-  const _WarshIndexSheet();
-
-  @override
-  Widget build(BuildContext context) {
-    final ctrl = WarshController.instance;
-    final quran = ctrl.quran!;
-    final ink = Theme.of(context).hintColor;
-    final scheme = Theme.of(context).colorScheme;
-    final juzFirstPage = <int, int>{};
-    for (final a in quran.ayahs) {
-      juzFirstPage.putIfAbsent(a.juz, () => a.page);
-    }
-
-    void open(int page) {
-      ctrl.jumpToPage(page);
-      Get.back();
-    }
-
-    return DefaultTabController(
-      length: 2,
-      child: _SheetFrame(
-        title: 'quran_sorah'.tr,
-        child: Column(
-          children: [
-            TabBar(
-              labelColor: ink,
-              indicatorColor: scheme.surface,
-              labelStyle: const TextStyle(fontFamily: 'kufi', fontSize: 14),
-              tabs: [
-                Tab(text: 'quran_sorah'.tr),
-                Tab(text: 'allJuz'.tr),
-              ],
-            ),
-            Expanded(
-              child: TabBarView(
-                children: [
-                  ListView.builder(
-                    itemCount: quran.surahs.length,
-                    itemBuilder: (_, i) {
-                      final s = quran.surahs[i];
-                      return ListTile(
-                        onTap: () => open(s.firstPage),
-                        leading: CircleAvatar(
-                          backgroundColor: scheme.surface.withValues(alpha: .2),
-                          child: Text(
-                            '${s.number}',
-                            style: TextStyle(color: ink, fontSize: 13),
-                          ),
-                        ),
-                        title: Align(
-                          alignment: AlignmentDirectional.centerStart,
-                          child: SurahNameText(
-                            number: s.number,
-                            color: ink,
-                            height: 30,
-                          ),
-                        ),
-                        subtitle: Text(
-                          '${'aya_count'.tr}: ${s.ayahCount}',
-                          style: TextStyle(
-                            fontFamily: 'kufi',
-                            fontSize: 12,
-                            color: ink.withValues(alpha: .7),
-                          ),
-                        ),
-                        trailing: Text(
-                          '${s.firstPage}',
-                          style: TextStyle(color: ink.withValues(alpha: .7)),
-                        ),
-                      );
-                    },
-                  ),
-                  ListView(
-                    children: [
-                      for (final e in juzFirstPage.entries)
-                        ListTile(
-                          onTap: () => open(e.value),
-                          leading: CircleAvatar(
-                            backgroundColor: scheme.surface.withValues(
-                              alpha: .2,
-                            ),
-                            child: Text(
-                              '${e.key}',
-                              style: TextStyle(color: ink, fontSize: 13),
-                            ),
-                          ),
-                          title: Text(
-                            '${'juz'.tr} ${e.key}',
-                            style: TextStyle(fontFamily: 'kufi', color: ink),
-                          ),
-                          trailing: Text(
-                            '${e.value}',
-                            style: TextStyle(color: ink.withValues(alpha: .7)),
-                          ),
-                        ),
-                    ],
-                  ),
-                ],
-              ),
-            ),
-          ],
         ),
       ),
     );
