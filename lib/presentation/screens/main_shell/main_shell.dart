@@ -134,7 +134,9 @@ class MainShell extends StatelessWidget {
         return LayoutBuilder(
           builder: (context, constraints) => Obx(() {
             final wide = constraints.maxWidth >= 900;
-            final show = wide && shell.showTranslationPanel.value;
+            // Read the observable first (also on phones): an Obx that reads
+            // no observable throws.
+            final show = shell.showTranslationPanel.value && wide;
             final panelWidth = (constraints.maxWidth * .36).clamp(320.0, 460.0);
             return Row(
               children: [
