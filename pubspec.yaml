@@ -3,7 +3,7 @@ description: Holy Quran Tamazight - القرآن الكريم بالأمازيغ
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
-version: 5.0.0+105
+version: 6.0.0+110
 
 environment:
   sdk: '>=3.9.2 <4.0.0'
