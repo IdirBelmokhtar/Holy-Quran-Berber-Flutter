@@ -20,14 +20,21 @@ class SettingsController extends GetxController {
   void getLanguageName() {
     // Get the language name from the box.
     // الحصول على اسم اللغة من الصندوق.
-    int langIndex = AppConstants.languages.indexWhere((l) =>
-        l.languageCode == PlatformDispatcher.instance.locale.languageCode);
-    String? langName = box.read("langName");
-    if (langName != null) {
-      languageName.value = langName;
-    } else {
-      languageName.value = AppConstants.languages[langIndex].languageName;
+    final langs = AppConstants.languages;
+    final String? saved = box.read("langName");
+    // A saved name is refreshed from the current list, so a renamed language
+    // (e.g. "Taqbaylit" → "Taqbaylit (beta)") shows its new name.
+    for (final l in langs) {
+      if (saved != null &&
+          (l.languageName == saved || l.languageName.startsWith(saved))) {
+        languageName.value = l.languageName;
+        return;
+      }
     }
+    final langIndex = langs.indexWhere((l) =>
+        l.languageCode == PlatformDispatcher.instance.locale.languageCode);
+    languageName.value =
+        saved ?? langs[langIndex < 0 ? 0 : langIndex].languageName;
   }
 
   void setLocale(Locale value) {

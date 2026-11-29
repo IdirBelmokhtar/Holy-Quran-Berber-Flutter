@@ -23,8 +23,9 @@ class AppConstants {
       languageCode: 'fr',
       appLang: 'Langue de l\'application',
     ),
+    // "(beta)": the Kabyle interface text is still being reviewed.
     LanguageModel(
-      languageName: 'Taqbaylit',
+      languageName: 'Taqbaylit (beta)',
       countryCode: '',
       languageCode: 'kab',
       appLang: 'Tutlayt n usnas',
