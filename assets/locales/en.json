@@ -1,5 +1,5 @@
 {
-  "appName": "Holy Quran Berber",
+  "appName": "Holy Quran Tamazight",
   "@appName": {
     "description": "appName",
     "type": "text",
@@ -26,12 +26,12 @@
     "type": "text",
     "placeholders": {}
   },
-  "about_app": "Holy Quran Berber brings the Noble Quran closer to Amazigh (Kabyle) speakers: read the Mushaf and understand every verse through its Kabyle translation, in writing and by voice.",
+  "about_app": "Holy Quran Tamazight brings the Noble Quran closer to Amazigh (Kabyle) speakers: read the Mushaf and understand every verse through its Tamazight translation, in writing and by voice.",
   "@about_app": {
     "type": "text",
     "placeholders": {}
   },
-  "about_app3": "۞ Kabyle translation of every verse, with the translation read aloud.\n۞ Read the Mushaf page by page, or verse by verse.\n۞ Listen to the whole Quran with many renowned reciters, and download surahs to listen offline.\n۞ Tafsir and translations for each verse.\n۞ Instant search in the verses of the Quran.\n۞ Save pages and verses, and plan your khatmah.\n۞ Several reading themes, including a night theme.\n\nMay Allah make it beneficial for everyone who reads, listens and reflects.",
+  "about_app3": "۞ Tamazight translation of every verse, with the translation read aloud.\n۞ Read the Mushaf page by page, or verse by verse.\n۞ Listen to the whole Quran with many renowned reciters, and download surahs to listen offline.\n۞ Tafsir and translations for each verse.\n۞ Instant search in the verses of the Quran.\n۞ Save pages and verses, and plan your khatmah.\n۞ Several reading themes, including a night theme.\n\nMay Allah make it beneficial for everyone who reads, listens and reflects.",
   "@about_app3": {
     "type": "text",
     "placeholders": {}
@@ -649,7 +649,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "kabyleTranslation": "Kabyle translation",
+  "kabyleTranslation": "Tamazight translation",
   "@kabyleTranslation": {
     "description": "kabyleTranslation",
     "type": "text",
@@ -661,7 +661,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "voiceNotAvailable": "The Kabyle audio is not available for this verse yet",
+  "voiceNotAvailable": "The Tamazight audio is not available for this verse yet",
   "@voiceNotAvailable": {
     "description": "voiceNotAvailable",
     "type": "text",
@@ -745,7 +745,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "learnArabicThenKabyle": "Arabic then Kabyle",
+  "learnArabicThenKabyle": "Arabic then Tamazight",
   "@learnArabicThenKabyle": {
     "description": "learnArabicThenKabyle",
     "type": "text",
@@ -757,7 +757,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "learnKabyleOnly": "Kabyle only",
+  "learnKabyleOnly": "Tamazight only",
   "@learnKabyleOnly": {
     "description": "learnKabyleOnly",
     "type": "text",
@@ -793,7 +793,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "kabylePart": "Kabyle translation",
+  "kabylePart": "Tamazight translation",
   "@kabylePart": {
     "description": "kabylePart",
     "type": "text",
@@ -811,7 +811,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "shareImageKabyle": "Image with the Kabyle translation",
+  "shareImageKabyle": "Image with the Tamazight translation",
   "@shareImageKabyle": {
     "description": "shareImageKabyle",
     "type": "text",
@@ -877,7 +877,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "onboardWelcome": "The Holy Quran with the translation of its meanings into Tamazight (Kabyle), written and spoken.",
+  "onboardWelcome": "The Holy Quran with the translation of its meanings into Tamazight, written and spoken.",
   "@onboardWelcome": {
     "description": "onboardWelcome",
     "type": "text",
@@ -895,13 +895,13 @@
     "type": "text",
     "placeholders": {}
   },
-  "onboardTipTranslation": "The \"Translation\" screen shows each verse with its Kabyle translation.",
+  "onboardTipTranslation": "The \"Translation\" screen shows each verse with its Tamazight translation.",
   "@onboardTipTranslation": {
     "description": "onboardTipTranslation",
     "type": "text",
     "placeholders": {}
   },
-  "onboardTipLearn": "\"Listen & learn\": each verse in Arabic, then its Kabyle translation, with repetition.",
+  "onboardTipLearn": "\"Listen & learn\": each verse in Arabic, then its Tamazight translation, with repetition.",
   "@onboardTipLearn": {
     "description": "onboardTipLearn",
     "type": "text",

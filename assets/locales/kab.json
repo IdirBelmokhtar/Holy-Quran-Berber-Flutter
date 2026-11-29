@@ -26,12 +26,12 @@
     "type": "text",
     "placeholders": {}
   },
-  "about_app": "Leqran ameqqran s tmaziɣt yessqerreb-d Leqran i yimsiwlen s tmaziɣt (taqbaylit): ɣer lmuṣḥaf, tfehmeḍ yal taya s tsuqilt-is s teqbaylit, s tira akked s ṣṣut.",
+  "about_app": "Leqran ameqqran s tmaziɣt yessqerreb-d Leqran i yimsiwlen s tmaziɣt (taqbaylit): ɣer lmuṣḥaf, tfehmeḍ yal taya s tsuqilt-is s tmaziɣt, s tira akked s ṣṣut.",
   "@about_app": {
     "type": "text",
     "placeholders": {}
   },
-  "about_app3": "۞ Tasuqilt s teqbaylit n yal taya, tettwaɣra s ṣṣut.\n۞ Taɣuri n lmuṣḥaf asebter s usebter neɣ taya s taya.\n۞ Asefled n Leqran akk s tuɣac n waṭas n yimeɣriyen, d usider n tsuratin i usefled war Internet.\n۞ Tafsir d tsuqilin i yal taya.\n۞ Anadi askudan deg tyatin n Leqran.\n۞ Asekles n yisebtar d tyatin, d useɣẓen n texetmet-ik.\n۞ Aṭas n yisental n tɣuri, gar-asen asentel n yiḍ.\n\nAd yerr Rebbi lfayda i yal win i t-iɣran, i s-isellen u i d-yemmektin.",
+  "about_app3": "۞ Tasuqilt s tmaziɣt n yal taya, tettwaɣra s ṣṣut.\n۞ Taɣuri n lmuṣḥaf asebter s usebter neɣ taya s taya.\n۞ Asefled n Leqran akk s tuɣac n waṭas n yimeɣriyen, d usider n tsuratin i usefled war Internet.\n۞ Tafsir d tsuqilin i yal taya.\n۞ Anadi askudan deg tyatin n Leqran.\n۞ Asekles n yisebtar d tyatin, d useɣẓen n texetmet-ik.\n۞ Aṭas n yisental n tɣuri, gar-asen asentel n yiḍ.\n\nAd yerr Rebbi lfayda i yal win i t-iɣran, i s-isellen u i d-yemmektin.",
   "@about_app3": {
     "type": "text",
     "placeholders": {}
@@ -649,7 +649,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "kabyleTranslation": "Tasuqilt s teqbaylit",
+  "kabyleTranslation": "Tasuqilt s tmaziɣt",
   "@kabyleTranslation": {
     "description": "kabyleTranslation",
     "type": "text",
@@ -661,7 +661,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "voiceNotAvailable": "Ṣṣut s teqbaylit ulac-it akka tura i taya-a",
+  "voiceNotAvailable": "Ṣṣut s tmaziɣt ulac-it akka tura i taya-a",
   "@voiceNotAvailable": {
     "description": "voiceNotAvailable",
     "type": "text",
@@ -745,7 +745,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "learnArabicThenKabyle": "Taɛrabt syin Taqbaylit",
+  "learnArabicThenKabyle": "Taɛrabt syin Tamaziɣt",
   "@learnArabicThenKabyle": {
     "description": "learnArabicThenKabyle",
     "type": "text",
@@ -757,7 +757,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "learnKabyleOnly": "Taqbaylit kan",
+  "learnKabyleOnly": "Tamaziɣt kan",
   "@learnKabyleOnly": {
     "description": "learnKabyleOnly",
     "type": "text",
@@ -793,7 +793,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "kabylePart": "Tasuqilt s teqbaylit",
+  "kabylePart": "Tasuqilt s tmaziɣt",
   "@kabylePart": {
     "description": "kabylePart",
     "type": "text",
@@ -811,7 +811,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "shareImageKabyle": "Tugna s tsuqilt s teqbaylit",
+  "shareImageKabyle": "Tugna s tsuqilt s tmaziɣt",
   "@shareImageKabyle": {
     "description": "shareImageKabyle",
     "type": "text",
@@ -877,7 +877,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "onboardWelcome": "Leqran ameqqran s tsuqilt n yinumak-is ɣer tmaziɣt (taqbaylit), s tira akked s ṣṣut.",
+  "onboardWelcome": "Leqran ameqqran s tsuqilt n yinumak-is ɣer tmaziɣt, s tira akked s ṣṣut.",
   "@onboardWelcome": {
     "description": "onboardWelcome",
     "type": "text",
@@ -895,13 +895,13 @@
     "type": "text",
     "placeholders": {}
   },
-  "onboardTipTranslation": "Agdil «Tasuqilt» yeskanay-d yal taya s tsuqilt-is s teqbaylit.",
+  "onboardTipTranslation": "Agdil «Tasuqilt» yeskanay-d yal taya s tsuqilt-is s tmaziɣt.",
   "@onboardTipTranslation": {
     "description": "onboardTipTranslation",
     "type": "text",
     "placeholders": {}
   },
-  "onboardTipLearn": "«Sel u lmed»: yal taya s taɛrabt, syin tasuqilt-is s teqbaylit, s wallus.",
+  "onboardTipLearn": "«Sel u lmed»: yal taya s taɛrabt, syin tasuqilt-is s tmaziɣt, s wallus.",
   "@onboardTipLearn": {
     "description": "onboardTipLearn",
     "type": "text",

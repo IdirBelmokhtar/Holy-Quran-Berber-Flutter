@@ -16,7 +16,7 @@ Section 7 lists how to verify on the real AAB.
 
 | Field | Value |
 |---|---|
-| App name (30 max) | EN `Berber Quran - Kabyle Quran` (27) · FR `Coran Berbère - Coran Kabyle` (28) · AR `القرآن الكريم بالأمازيغية` (25) |
+| App name (30 max) | EN `Holy Quran Tamazight` (20) · FR `Saint Coran Tamazight` (21) · AR `القرآن الكريم بالأمازيغية` (25) |
 | Category | Books & Reference (tags: Religion / Education if offered) |
 | Price | Free, no in-app purchases, no ads |
 | Contact e-mail | the support address (the same one as "Contact us" in the app) |
@@ -35,25 +35,25 @@ were counted with Python `len()`.
 
 | Lang | Text | Length |
 |---|---|---|
-| EN | Read the Quran (Warsh or Hafs) with its Kabyle translation, written and spoken. | 79 |
-| FR | Le Coran (Warsh ou Hafs) avec sa traduction kabyle, écrite et lue à voix haute. | 79 |
-| AR | المصحف بروايتي ورش وحفص مع ترجمة معانيه إلى القبائلية، مكتوبةً ومسموعة. | 71 |
+| EN | The Quran (Warsh or Hafs) with its Tamazight translation, written and spoken. | 77 |
+| FR | Le Coran (Warsh ou Hafs) en tamazight, écrit et lu à voix haute. | 64 |
+| AR | المصحف بروايتي ورش وحفص مع ترجمة معانيه إلى الأمازيغية، مكتوبةً ومسموعة. | 72 |
 
 ### 1.2 Full description — English (1,639 / 4,000)
 
 ```
-Berber Quran brings the Noble Quran closer to Amazigh (Kabyle) speakers.
+Holy Quran Tamazight brings the Noble Quran closer to Amazigh (Kabyle) speakers.
 
-Read the Mushaf in the riwaya you use — Warsh (as read across North Africa) or Hafs — and understand every verse through its Kabyle translation, written and read aloud.
+Read the Mushaf in the riwaya you use — Warsh (as read across North Africa) or Hafs — and understand every verse through its Tamazight translation, written and read aloud.
 
-KABYLE TRANSLATION
+TAMAZIGHT TRANSLATION
 • The translation of the meanings of the Quran into Tamazight (Kabyle), in Arabic script, by Professor Si Hadj Mohand Tayeb (may Allah have mercy on him), published by the King Fahd Glorious Quran Printing Complex.
 • Each verse with its translation, verse by verse, for both Warsh and Hafs.
-• Listen to the Kabyle translation of each verse.
+• Listen to the Tamazight translation of each verse.
 
 LISTEN & LEARN
-• Each verse in Arabic, then its Kabyle translation.
-• Arabic only, Kabyle only, or both — repeat each verse 1, 2, 3 or 5 times.
+• Each verse in Arabic, then its Tamazight translation.
+• Arabic only, Tamazight only, or both — repeat each verse 1, 2, 3 or 5 times.
 • Follow along: the current verse is highlighted.
 • Keeps playing with the screen off, with controls on the lock screen and in the notification.
 
@@ -67,7 +67,7 @@ READ
 ALSO
 • Listen to the whole Quran with many reciters.
 • Save verses and plan a khatmah, with optional reading reminders.
-• Share a verse as text or as an image, with its Kabyle translation.
+• Share a verse as text or as an image, with its Tamazight translation.
 • Themes, including Night, and an option to follow the device.
 • Interface in Arabic, French, English and Kabyle.
 
@@ -77,18 +77,18 @@ No account, no ads, no data collected. An internet connection is needed for reci
 ### 1.3 Full description — Français (1,744 / 4,000)
 
 ```
-Berber Quran rapproche le Noble Coran des locuteurs amazighs (kabyles).
+Saint Coran Tamazight rapproche le Noble Coran des locuteurs amazighs (kabyles).
 
-Lisez le Mushaf dans votre riwaya — Warsh (lue au Maghreb) ou Hafs — et comprenez chaque verset grâce à sa traduction kabyle, écrite et lue à voix haute.
+Lisez le Mushaf dans votre riwaya — Warsh (lue au Maghreb) ou Hafs — et comprenez chaque verset grâce à sa traduction en tamazight, écrite et lue à voix haute.
 
-TRADUCTION KABYLE
+TRADUCTION EN TAMAZIGHT
 • Traduction des sens du Coran en tamazight (kabyle), en caractères arabes, par le Professeur Si Hadj Mohand Tayeb (qu'Allah lui fasse miséricorde), publiée par le Complexe du Roi Fahd pour l'impression du Saint Coran.
 • Chaque verset avec sa traduction, verset par verset, pour Warsh et Hafs.
-• Écoutez la traduction kabyle de chaque verset.
+• Écoutez la traduction en tamazight de chaque verset.
 
 ÉCOUTER ET APPRENDRE
-• Chaque verset en arabe, puis sa traduction kabyle.
-• Arabe seul, kabyle seul, ou les deux — répétez chaque verset 1, 2, 3 ou 5 fois.
+• Chaque verset en arabe, puis sa traduction en tamazight.
+• Arabe seul, tamazight seul, ou les deux — répétez chaque verset 1, 2, 3 ou 5 fois.
 • Suivez la lecture : le verset en cours est mis en évidence.
 • La lecture continue écran éteint, avec les commandes sur l'écran de verrouillage et dans la notification.
 
@@ -102,7 +102,7 @@ LIRE
 AUSSI
 • Écoutez tout le Coran avec de nombreux récitateurs.
 • Enregistrez des versets et planifiez une khatma, avec des rappels de lecture facultatifs.
-• Partagez un verset en texte ou en image, avec sa traduction kabyle.
+• Partagez un verset en texte ou en image, avec sa traduction en tamazight.
 • Thèmes, dont Nuit, et option pour suivre l'appareil.
 • Interface en arabe, français, anglais et kabyle.
 
@@ -114,16 +114,16 @@ Sans compte, sans publicité, aucune donnée collectée. Une connexion Internet 
 ```
 تطبيق القرآن الكريم بالأمازيغية يقرّب كتاب الله من الناطقين بالأمازيغية (القبائلية).
 
-اقرأ المصحف بالرواية التي تقرأ بها — ورش (رواية أهل المغرب) أو حفص — وافهم كل آية من خلال ترجمتها القبائلية مكتوبةً ومسموعة.
+اقرأ المصحف بالرواية التي تقرأ بها — ورش (رواية أهل المغرب) أو حفص — وافهم كل آية من خلال ترجمتها الأمازيغية مكتوبةً ومسموعة.
 
-الترجمة القبائلية
+الترجمة الأمازيغية
 • ترجمة معاني القرآن الكريم إلى الأمازيغية (القبائلية) بالحرف العربي، للأستاذ سي حاج محند الطيب رحمه الله، من إصدار مجمع الملك فهد لطباعة المصحف الشريف.
 • كل آية مع ترجمتها، آيةً آية، لروايتي ورش وحفص.
-• استمع إلى الترجمة القبائلية لكل آية.
+• استمع إلى الترجمة الأمازيغية لكل آية.
 
 استماع وتعلّم
-• الآية بالعربية، ثم ترجمتها القبائلية.
-• العربية فقط، أو القبائلية فقط، أو كلتاهما — مع تكرار كل آية 1 أو 2 أو 3 أو 5 مرات.
+• الآية بالعربية، ثم ترجمتها الأمازيغية.
+• العربية فقط، أو الأمازيغية فقط، أو كلتاهما — مع تكرار كل آية 1 أو 2 أو 3 أو 5 مرات.
 • تابع القراءة: الآية الحالية مظلّلة.
 • يستمر التشغيل والشاشة مطفأة، مع أزرار التحكم على شاشة القفل وفي الإشعار.
 
@@ -137,7 +137,7 @@ Sans compte, sans publicité, aucune donnée collectée. Une connexion Internet 
 وأيضًا
 • الاستماع إلى القرآن كاملًا بأصوات قرّاء كثيرين.
 • حفظ الآيات وتنظيم الختمة، مع تذكيرات اختيارية بالقراءة.
-• مشاركة الآية نصًّا أو صورةً مع ترجمتها القبائلية.
+• مشاركة الآية نصًّا أو صورةً مع ترجمتها الأمازيغية.
 • سمات متعددة منها الوضع الليلي، وخيار اتباع إعدادات الجهاز.
 • واجهة بالعربية والفرنسية والإنجليزية والقبائلية.
 
@@ -149,7 +149,7 @@ Sans compte, sans publicité, aucune donnée collectée. Une connexion Internet 
 | Asset | Requirement |
 |---|---|
 | App icon | 512×512 PNG, 32-bit, ≤ 1 MB (export from the adaptive icon source, no transparency cut-outs) |
-| Feature graphic | **1024×500** PNG/JPEG, no alpha. Logo + "Berber Quran" + a Mushaf page with a Kabyle translation strip; keep text away from the edges |
+| Feature graphic | **1024×500** PNG/JPEG, no alpha. Logo + "Holy Quran Tamazight" + a Mushaf page with a Tamazight translation strip; keep text away from the edges |
 | Phone screenshots | 2–8, 16:9 or 9:16, 1080×1920 or larger recommended (Play wants ≥ 4 at 1080 px+ to be eligible for promotion) |
 | 7" tablet screenshots | up to 8 (e.g. 1200×1920 portrait / 1920×1200 landscape) |
 | 10" tablet screenshots | up to 8 (e.g. 1600×2560 / 2560×1600). Needed for the "Designed for tablets" signal — the two-page spread is a strong point |
@@ -276,7 +276,7 @@ See 5.1. None of these permissions is a "data type" for the form.
 The merged manifest has `FOREGROUND_SERVICE_MEDIA_PLAYBACK` and
 `com.ryanheise.audioservice.AudioService` with
 `foregroundServiceType="mediaPlayback"`. Declare **Media playback**:
-- Feature: "Plays Quran recitation and the spoken Kabyle translation
+- Feature: "Plays Quran recitation and the spoken Tamazight translation
   (Listen & learn) when the user starts playback; playback continues with
   the screen off or the app in the background, controlled from the media
   notification and the lock screen."

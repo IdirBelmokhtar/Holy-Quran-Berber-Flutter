@@ -10,8 +10,8 @@ does not match the final build.
 
 | Field | Value |
 |---|---|
-| Name (30 max) | Berber Quran - Kabyle Quran |
-| Subtitle (30 max) | Quran with Kabyle translation |
+| Name (30 max) | Holy Quran Tamazight |
+| Subtitle (30 max) | Tamazight translation & voice |
 | Category | Reference (secondary: Education) |
 | Age rating | 4+ |
 | Price | Free, no in-app purchases, no ads |
@@ -20,24 +20,24 @@ does not match the final build.
 `quran,kabyle,tamazight,amazigh,berber,warsh,hafs,taqbaylit,coran,tafsir,translation,recitation,islam`
 
 **Promotional text (170 max):**
-> Read the Quran in Warsh or Hafs and understand every verse with its Kabyle (Tamazight) translation — written and spoken. Listen & learn: Arabic, then Kabyle.
+> Read the Quran in Warsh or Hafs and understand every verse with its Tamazight translation — written and spoken. Listen & learn: Arabic, then Tamazight.
 
 ---
 
 ## 2. Description — English
 
-> **Berber Quran** brings the Noble Quran closer to Amazigh (Kabyle) speakers.
+> **Holy Quran Tamazight** brings the Noble Quran closer to Amazigh (Kabyle) speakers.
 >
-> Read the Mushaf in the riwaya you use — **Warsh** (as read across North Africa) or **Hafs** — and understand every verse through its **Kabyle translation**, written and read aloud.
+> Read the Mushaf in the riwaya you use — **Warsh** (as read across North Africa) or **Hafs** — and understand every verse through its **Tamazight translation**, written and read aloud.
 >
-> **Kabyle translation**
+> **Tamazight translation**
 > • The translation of the meanings of the Quran into Tamazight (Kabyle), in Arabic script, by Professor Si Hadj Mohand Tayeb (may Allah have mercy on him), published by the King Fahd Glorious Quran Printing Complex.
 > • Each verse with its translation, verse by verse, for both Warsh and Hafs.
-> • Listen to the Kabyle translation of each verse.
+> • Listen to the Tamazight translation of each verse.
 >
 > **Listen & learn**
-> • Each verse in Arabic, then its Kabyle translation.
-> • Arabic only, Kabyle only, or both — repeat each verse 1, 2, 3 or 5 times.
+> • Each verse in Arabic, then its Tamazight translation.
+> • Arabic only, Tamazight only, or both — repeat each verse 1, 2, 3 or 5 times.
 > • Follow along: the current verse is highlighted.
 >
 > **Read**
@@ -50,7 +50,7 @@ does not match the final build.
 > **Also**
 > • Listen to the whole Quran with many reciters.
 > • Save verses, plan a khatmah.
-> • Share a verse as text or as an image, with its Kabyle translation.
+> • Share a verse as text or as an image, with its Tamazight translation.
 > • Themes, including Night, and an option to follow the device.
 > • Interface in Arabic, French, English and Kabyle.
 >
@@ -58,13 +58,13 @@ does not match the final build.
 
 ## 3. Description — Français
 
-> **Berber Quran** rapproche le Noble Coran des locuteurs amazighs (kabyles).
+> **Saint Coran Tamazight** rapproche le Noble Coran des locuteurs amazighs (kabyles).
 >
 > Lisez le Mushaf dans votre riwaya — **Warsh** (lue au Maghreb) ou **Hafs** — et comprenez chaque verset grâce à sa **traduction kabyle**, écrite et lue à voix haute.
 >
 > • Traduction des sens du Coran en tamazight (kabyle), en caractères arabes, par le Professeur Si Hadj Mohand Tayeb (qu'Allah lui fasse miséricorde), publiée par le Complexe du Roi Fahd pour l'impression du Saint Coran.
 > • Verset par verset, pour Warsh et Hafs, avec la traduction lue à voix haute.
-> • « Écouter et apprendre » : chaque verset en arabe puis en kabyle, avec répétition.
+> • « Écouter et apprendre » : chaque verset en arabe puis en tamazight, avec répétition.
 > • Index par sourate, juz et hizb ; recherche ; tafsir al-Muyassar ; favoris ; khatma.
 > • Sur iPad : le Mushaf et la traduction côte à côte.
 > • Thèmes (dont Nuit), interface en arabe, français, anglais et kabyle.
@@ -75,11 +75,11 @@ does not match the final build.
 
 > **القرآن الكريم بالأمازيغية** يقرّب كتاب الله من الناطقين بالأمازيغية (القبائلية).
 >
-> اقرأ المصحف بالرواية التي تقرأ بها — **ورش** (رواية أهل المغرب) أو **حفص** — وافهم كل آية من خلال **ترجمتها القبائلية** مكتوبةً ومسموعة.
+> اقرأ المصحف بالرواية التي تقرأ بها — **ورش** (رواية أهل المغرب) أو **حفص** — وافهم كل آية من خلال **ترجمتها الأمازيغية** مكتوبةً ومسموعة.
 >
 > • ترجمة معاني القرآن الكريم إلى الأمازيغية (القبائلية) بالحرف العربي، للأستاذ سي حاج محند الطيب رحمه الله، من إصدار مجمع الملك فهد لطباعة المصحف الشريف.
 > • آيةً آية لروايتي ورش وحفص، مع الترجمة الصوتية.
-> • «استماع وتعلّم»: الآية بالعربية ثم ترجمتها القبائلية، مع تكرار كل آية.
+> • «استماع وتعلّم»: الآية بالعربية ثم ترجمتها الأمازيغية، مع تكرار كل آية.
 > • فهرس السور والأجزاء والأحزاب، البحث، التفسير الميسر، المحفوظات، الختمة.
 > • على الآيباد: المصحف والترجمة جنبًا إلى جنب.
 >
@@ -96,7 +96,7 @@ does not match the final build.
 > **What makes this app unique**
 > 1. **Kabyle (Tamazight) translation of the Quran** — the translation by Professor Si Hadj Mohand Tayeb, published by the King Fahd Glorious Quran Printing Complex — shown verse by verse, with **spoken Kabyle audio** for each verse. Sources are credited in Settings → About.
 > 2. **Two riwayas with their own data**: Warsh (the reading used in North Africa, with its own Mushaf, numbering, translation set and Tafsir al-Muyassar in Warsh numbering) and Hafs.
-> 3. **"Listen & learn"** (Translation screen): each verse in Arabic then its Kabyle translation, with repetition — designed for Kabyle speakers learning the meaning of the Quran.
+> 3. **"Listen & learn"** (Translation screen): each verse in Arabic then its Tamazight translation, with repetition — designed for Kabyle speakers learning the meaning of the Quran.
 > 4. Interface available in **Kabyle**, Arabic, French and English.
 > 5. Original design: own logo, icons, layout (full-screen Mushaf with a side menu), iPad two-pane reading (Mushaf + translation).
 >
@@ -104,8 +104,8 @@ does not match the final build.
 >
 > **How to see the main features**
 > • First launch: choose the language and the riwaya.
-> • ☰ → **Translation**: verses with the Kabyle translation; tap "Listen & learn".
-> • ☰ → **Quran**: long-press a verse → ⵣ Kabyle translation / tafsir / listen.
+> • ☰ → **Translation**: verses with the Tamazight translation; tap "Listen & learn".
+> • ☰ → **Quran**: long-press a verse → ⵣ Tamazight translation / tafsir / listen.
 > • On iPad in landscape: the translation panel is shown next to the Mushaf.
 >
 > No account or login is required.
@@ -118,8 +118,8 @@ Required sizes: **iPhone 6.9"** (e.g. iPhone 16/17 Pro Max) and **iPad 13"**.
 
 | # | Screen | Caption idea |
 |---|---|---|
-| 1 | Translation screen (Warsh), a surah with Kabyle images | "Every verse with its Kabyle translation" |
-| 2 | Listen & learn playing, current verse highlighted | "Arabic, then Kabyle — listen & learn" |
+| 1 | Translation screen (Warsh), a surah with Kabyle images | "Every verse with its Tamazight translation" |
+| 2 | Listen & learn playing, current verse highlighted | "Arabic, then Tamazight — listen & learn" |
 | 3 | Warsh Mushaf page | "Warsh or Hafs Mushaf" |
 | 4 | Long-press menu above an ayah + ayah sheet | "Translation, tafsir and recitation" |
 | 5 | Index (hizb with eighths) | "Surah, juz and hizb index" |
@@ -170,7 +170,7 @@ linked (`GeneratedPluginRegistrant.m`, SwiftPM package list, `Podfile.lock`) and
 | `ITSAppUsesNonExemptEncryption` | Missing; the app uses only HTTPS through the OS. | **Added = false** (no export-compliance question per build). |
 | `LSApplicationQueriesSchemes` | "Contact us" calls `canLaunchUrl('mailto:…')`; url_launcher requires the scheme to be declared on iOS, otherwise the button can silently do nothing. The other links are `https`. | **Added** `mailto`. |
 | `CFBundleLocalizations` | Missing. Expected to let system UI (share sheet, notification prompt) follow the app language and the store list these languages — check the product page / TestFlight after upload. | **Added** `ar`, `en`, `fr`, `kab`. |
-| `CFBundleDisplayName` | `القرآن الكريم بالأمازيغية` under the icon vs store name "Berber Quran - Kabyle Quran". A name very different from the store name can be flagged (2.3.8). Same meaning, different script. | **Developer decision**: keep, or localize it with `InfoPlist.strings` (Xcode step), or use a Latin name. |
+| `CFBundleDisplayName` | `القرآن الكريم بالأمازيغية` under the icon vs store name "Holy Quran Tamazight". A name very different from the store name can be flagged (2.3.8). Same meaning, different script. | **Developer decision**: keep, or localize it with `InfoPlist.strings` (Xcode step), or use a Latin name. |
 | Privacy manifest | `ios/PrivacyInfo.xcprivacy` existed but was **not in the Xcode project** (not in the built `Runner.app`). Not bundled: awesome_notifications/IosAwnCore (UserDefaults, statically linked, no manifest of its own) and `sqlite3.framework` (drift; `stat`/`fstat`/`lstat`, no manifest). | **Created** `ios/Runner/PrivacyInfo.xcprivacy`; stray copy deleted. **Manual Xcode step needed** (8.4). |
 | Tracking / analytics / ads | None. No Firebase SDK, analytics, crash reporting, ads, IDFA or ATT in `pubspec.lock` or `lib/`. ("Firebase" is only static Hosting for the website/audio files.) | None. |
 | Push entitlement | None. Correct while push is not implemented. | When adding push: Xcode → Signing & Capabilities → Push Notifications (creates `Runner.entitlements` with `aps-environment`). Add `remote-notification` back only for silent pushes. Re-check App Privacy if Firebase Messaging is used. |

@@ -225,7 +225,7 @@ class _BerberTranslateSheetState extends State<BerberTranslateSheet> {
                           icon: Semantics(
                             button: true,
                             enabled: true,
-                            label: 'Change Berber Font Size',
+                            label: 'Change translation font size',
                             child: Transform.translate(
                               offset: const Offset(0, -5),
                               child: Icon(

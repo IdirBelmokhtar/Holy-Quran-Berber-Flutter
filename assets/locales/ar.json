@@ -25,12 +25,12 @@
     "type": "text",
     "placeholders": {}
   },
-  "about_app": "تطبيق «القرآن الكريم بالأمازيغية» يقرّب كتاب الله من الناطقين بالأمازيغية (القبائلية): اقرأ المصحف وافهم كل آية من خلال ترجمتها القبائلية مكتوبةً ومسموعة.",
+  "about_app": "تطبيق «القرآن الكريم بالأمازيغية» يقرّب كتاب الله من الناطقين بالأمازيغية (القبائلية): اقرأ المصحف وافهم كل آية من خلال ترجمتها الأمازيغية مكتوبةً ومسموعة.",
   "@about_app": {
     "type": "text",
     "placeholders": {}
   },
-  "about_app3": "۞ ترجمة قبائلية لكل آية مع قراءة صوتية للترجمة.\n۞ قراءة المصحف صفحةً صفحة أو آيةً آية.\n۞ الاستماع إلى القرآن كاملًا بأصوات نخبة من القرّاء، وتحميل السور للاستماع دون إنترنت.\n۞ التفسير والترجمات لكل آية.\n۞ بحث فوري في آيات القرآن.\n۞ حفظ الصفحات والآيات وتنظيم الختمة.\n۞ عدة مظاهر للقراءة منها المظهر الليلي.\n\nنسأل الله أن ينفع به كل من يقرأ ويستمع ويتدبّر.",
+  "about_app3": "۞ ترجمة أمازيغية لكل آية مع قراءة صوتية للترجمة.\n۞ قراءة المصحف صفحةً صفحة أو آيةً آية.\n۞ الاستماع إلى القرآن كاملًا بأصوات نخبة من القرّاء، وتحميل السور للاستماع دون إنترنت.\n۞ التفسير والترجمات لكل آية.\n۞ بحث فوري في آيات القرآن.\n۞ حفظ الصفحات والآيات وتنظيم الختمة.\n۞ عدة مظاهر للقراءة منها المظهر الليلي.\n\nنسأل الله أن ينفع به كل من يقرأ ويستمع ويتدبّر.",
   "@about_app3": {
     "type": "text",
     "placeholders": {}
@@ -646,7 +646,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "kabyleTranslation": "الترجمة القبائلية",
+  "kabyleTranslation": "الترجمة الأمازيغية",
   "@kabyleTranslation": {
     "description": "kabyleTranslation",
     "type": "text",
@@ -742,7 +742,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "learnArabicThenKabyle": "العربية ثم القبائلية",
+  "learnArabicThenKabyle": "العربية ثم الأمازيغية",
   "@learnArabicThenKabyle": {
     "description": "learnArabicThenKabyle",
     "type": "text",
@@ -754,7 +754,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "learnKabyleOnly": "القبائلية فقط",
+  "learnKabyleOnly": "الأمازيغية فقط",
   "@learnKabyleOnly": {
     "description": "learnKabyleOnly",
     "type": "text",
@@ -790,7 +790,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "kabylePart": "الترجمة القبائلية",
+  "kabylePart": "الترجمة الأمازيغية",
   "@kabylePart": {
     "description": "kabylePart",
     "type": "text",
@@ -808,7 +808,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "shareImageKabyle": "صورة مع الترجمة القبائلية",
+  "shareImageKabyle": "صورة مع الترجمة الأمازيغية",
   "@shareImageKabyle": {
     "description": "shareImageKabyle",
     "type": "text",
@@ -874,7 +874,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "onboardWelcome": "القرآن الكريم مع ترجمة معانيه إلى الأمازيغية (القبائلية)، مكتوبةً ومسموعة.",
+  "onboardWelcome": "القرآن الكريم مع ترجمة معانيه إلى الأمازيغية، مكتوبةً ومسموعة.",
   "@onboardWelcome": {
     "description": "onboardWelcome",
     "type": "text",
@@ -892,13 +892,13 @@
     "type": "text",
     "placeholders": {}
   },
-  "onboardTipTranslation": "شاشة «الترجمة» تعرض كل آية مع ترجمتها القبائلية.",
+  "onboardTipTranslation": "شاشة «الترجمة» تعرض كل آية مع ترجمتها الأمازيغية.",
   "@onboardTipTranslation": {
     "description": "onboardTipTranslation",
     "type": "text",
     "placeholders": {}
   },
-  "onboardTipLearn": "«استماع وتعلّم»: الآية بالعربية ثم ترجمتها القبائلية، مع تكرار كل آية.",
+  "onboardTipLearn": "«استماع وتعلّم»: الآية بالعربية ثم ترجمتها الأمازيغية، مع تكرار كل آية.",
   "@onboardTipLearn": {
     "description": "onboardTipLearn",
     "type": "text",

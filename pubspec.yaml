@@ -1,5 +1,5 @@
 name: quran_berber
-description: Holy Quran in Tamazight (Berber) - القرآن الكريم بالتامازيغت (القبائلية)
+description: Holy Quran Tamazight - القرآن الكريم بالأمازيغية
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
@@ -94,7 +94,7 @@ package_rename_config:
   web:
     app_name: القرآن الكريم بالأمازيغية
     short_app_name: القرآن الكريم بالأمازيغية
-    description: "حمّل تطبيق القرآن الكريم بالأمازيغية - أول تطبيق للقرآن الكريم باللغة الأمازيغية (القبائلية) على متجر Play Store و App Store!" 
+    description: "حمّل تطبيق القرآن الكريم بالأمازيغية - أول تطبيق للقرآن الكريم باللغة الأمازيغية على متجر Play Store و App Store!" 
     
     # macos:
     #   app_name: القرآن الكريم أمازيغية

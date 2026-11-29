@@ -1,5 +1,5 @@
 {
-  "appName": "Saint Coran Amazigh",
+  "appName": "Saint Coran Tamazight",
   "@appName": {
     "description": "appName",
     "type": "text",
@@ -26,12 +26,12 @@
     "type": "text",
     "placeholders": {}
   },
-  "about_app": "Le Saint Coran en amazigh rapproche le Noble Coran des locuteurs amazighs (kabyles) : lisez le Mushaf et comprenez chaque verset grâce à sa traduction kabyle, écrite et lue à voix haute.",
+  "about_app": "Saint Coran Tamazight rapproche le Noble Coran des locuteurs amazighs (kabyles) : lisez le Mushaf et comprenez chaque verset grâce à sa traduction en tamazight, écrite et lue à voix haute.",
   "@about_app": {
     "type": "text",
     "placeholders": {}
   },
-  "about_app3": "۞ Traduction kabyle de chaque verset, avec la traduction lue à voix haute.\n۞ Lecture du Mushaf page par page ou verset par verset.\n۞ Écoute de tout le Coran avec de nombreux récitateurs célèbres, et téléchargement des sourates pour l'écoute hors ligne.\n۞ Tafsir et traductions pour chaque verset.\n۞ Recherche instantanée dans les versets du Coran.\n۞ Enregistrement des pages et des versets, et planification de votre khatma.\n۞ Plusieurs thèmes de lecture, dont un thème de nuit.\n\nQu'Allah le rende profitable à chacun de ceux qui lisent, écoutent et méditent.",
+  "about_app3": "۞ Traduction en tamazight de chaque verset, avec la traduction lue à voix haute.\n۞ Lecture du Mushaf page par page ou verset par verset.\n۞ Écoute de tout le Coran avec de nombreux récitateurs célèbres, et téléchargement des sourates pour l'écoute hors ligne.\n۞ Tafsir et traductions pour chaque verset.\n۞ Recherche instantanée dans les versets du Coran.\n۞ Enregistrement des pages et des versets, et planification de votre khatma.\n۞ Plusieurs thèmes de lecture, dont un thème de nuit.\n\nQu'Allah le rende profitable à chacun de ceux qui lisent, écoutent et méditent.",
   "@about_app3": {
     "type": "text",
     "placeholders": {}
@@ -649,7 +649,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "kabyleTranslation": "Traduction kabyle",
+  "kabyleTranslation": "Traduction en tamazight",
   "@kabyleTranslation": {
     "description": "kabyleTranslation",
     "type": "text",
@@ -661,7 +661,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "voiceNotAvailable": "L'audio kabyle n'est pas encore disponible pour ce verset",
+  "voiceNotAvailable": "L'audio en tamazight n'est pas encore disponible pour ce verset",
   "@voiceNotAvailable": {
     "description": "voiceNotAvailable",
     "type": "text",
@@ -745,7 +745,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "learnArabicThenKabyle": "Arabe puis kabyle",
+  "learnArabicThenKabyle": "Arabe puis tamazight",
   "@learnArabicThenKabyle": {
     "description": "learnArabicThenKabyle",
     "type": "text",
@@ -757,7 +757,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "learnKabyleOnly": "Kabyle seulement",
+  "learnKabyleOnly": "Tamazight seulement",
   "@learnKabyleOnly": {
     "description": "learnKabyleOnly",
     "type": "text",
@@ -793,7 +793,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "kabylePart": "Traduction kabyle",
+  "kabylePart": "Traduction en tamazight",
   "@kabylePart": {
     "description": "kabylePart",
     "type": "text",
@@ -811,7 +811,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "shareImageKabyle": "Image avec la traduction kabyle",
+  "shareImageKabyle": "Image avec la traduction en tamazight",
   "@shareImageKabyle": {
     "description": "shareImageKabyle",
     "type": "text",
@@ -877,7 +877,7 @@
     "type": "text",
     "placeholders": {}
   },
-  "onboardWelcome": "Le Saint Coran avec la traduction de ses sens en tamazight (kabyle), écrite et lue à voix haute.",
+  "onboardWelcome": "Le Saint Coran avec la traduction de ses sens en tamazight, écrite et lue à voix haute.",
   "@onboardWelcome": {
     "description": "onboardWelcome",
     "type": "text",
@@ -895,13 +895,13 @@
     "type": "text",
     "placeholders": {}
   },
-  "onboardTipTranslation": "L'écran « Traduction » montre chaque verset avec sa traduction kabyle.",
+  "onboardTipTranslation": "L'écran « Traduction » montre chaque verset avec sa traduction en tamazight.",
   "@onboardTipTranslation": {
     "description": "onboardTipTranslation",
     "type": "text",
     "placeholders": {}
   },
-  "onboardTipLearn": "« Écouter et apprendre » : chaque verset en arabe, puis sa traduction kabyle, avec répétition.",
+  "onboardTipLearn": "« Écouter et apprendre » : chaque verset en arabe, puis sa traduction en tamazight, avec répétition.",
   "@onboardTipLearn": {
     "description": "onboardTipLearn",
     "type": "text",
