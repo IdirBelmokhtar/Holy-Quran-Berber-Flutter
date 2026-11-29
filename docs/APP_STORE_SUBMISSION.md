@@ -131,16 +131,16 @@ Required sizes: **iPhone 6.9"** (e.g. iPhone 16/17 Pro Max) and **iPad 13"**.
 
 ## 7. Checklist before submitting
 
-- [ ] Bump the build number (last rejected: 5.0.0 (107)).
+- [x] Version 6.0.0 (110) (last rejected: 5.0.0 (107)).
 - [ ] Test on device: Warsh + Hafs reading, long-press menu, Translation screen, Listen & learn, Saved, Index, Share image, onboarding, iPad landscape.
 - [ ] Lock-screen controls while Listen & learn plays (title "سورة … · آية N").
-- [ ] Warsh audio uploaded to Firebase (otherwise Warsh "Listen" shows "not available yet" — acceptable, but better uploaded).
+- [x] Warsh audio uploaded to Firebase (otherwise Warsh "Listen" shows "not available yet" — acceptable, but better uploaded).
 - [ ] Kabyle interface text reviewed (`docs/KABYLE_TRANSLATION_REVIEW.md`).
 - [x] App size: nothing large is bundled any more. Kabyle images and voice (Hafs + Warsh) and the Warsh recitations are hosted on Firebase (`./deploy_web.sh`) and streamed/cached by the app.
-- [ ] Run `./deploy_web.sh` **before** submitting (Warsh images, Warsh Kabyle voice and Warsh recitations are not online yet), then check Warsh Translation/Listen in the app.
+- [x] `./deploy_web.sh` done: all 6 data folders are online (checked 29 Nov 2026). Still to do: check Warsh Translation/Listen in the app.
 - [ ] Firebase plan: ~4 GB hosted; Spark allows 10 GB storage and ~10 GB/month transfer (site disabled when exceeded). Blaze recommended for an audio app (with a budget alert); keep 1–2 Hosting release versions.
 - [x] Privacy audited (section 8): App Privacy → **"Data Not Collected"**, no tracking. Re-check only if an SDK is added (analytics, Firebase Messaging, ads).
-- [ ] Xcode: add `ios/Runner/PrivacyInfo.xcprivacy` to the Runner target (section 8.4) — it is **not** in the build yet.
+- [x] `ios/Runner/PrivacyInfo.xcprivacy` is in the Runner target (Copy Bundle Resources).
 - [ ] After archiving: Organizer → right-click the archive → *Generate Privacy Report*; after upload, check the email for ITMS-91053 / ITMS-90683 warnings.
 - [ ] Test on device that all audio (reciters, Kabyle voice, Listen & learn) and Kabyle images still load — the ATS exception was removed (section 8.1).
 - [ ] Decide the home-screen name (`CFBundleDisplayName`, section 8.1).
