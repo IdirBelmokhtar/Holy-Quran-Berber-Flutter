@@ -9,7 +9,8 @@ class LogoAndTitle extends StatelessWidget {
     return Column(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
-        const AppLogo(size: 100),
+        // Dark green on the light band (same color as the verse badge).
+        AppLogo(size: 100, color: Theme.of(context).colorScheme.primary),
         const Gap(16),
         ContainerWithBorder(
           color: Theme.of(context).colorScheme.primary,
