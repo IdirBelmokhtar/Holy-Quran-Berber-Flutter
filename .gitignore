@@ -64,3 +64,6 @@ app.*.map.json
 # Kabyle images/voice and Warsh recitations: hosted on Firebase (deploy_web.sh),
 # streamed by the apps, never bundled.
 /assets/data/
+
+# Firebase CLI local deploy cache
+.firebase/
